@@ -48,9 +48,11 @@ Les fichiers facultatifs suivant ne sont pas produits actuellement :
 -	feed_info.txt : à produire lors l’automatisation des exports
 -	translations.txt : sans objet pour la Région
 -	attributions.txt : sans objet pour la Région
+
 Fichiers facultatifs produit pour FairTiq :
 -	fare_attributes.txt
 -	fare_rules.txt
+
 Les fichiers fare_* sont exploitables soit pour un calculateur d’itinéraire, soit pour les calculs en post-paiement de FairTiq.
 
 ## 3.2.	Contenu pour les systèmes billettique
