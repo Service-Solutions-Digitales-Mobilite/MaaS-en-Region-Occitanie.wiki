@@ -1,6 +1,6 @@
 
-Date | Version | Modifications
--- | -- | --
+| Date | Version | Modifications
+|--- |--- |---
 01/10/2021 | Alpha | Création du document
 01/12/2021 | A relire | Relecture générale
 13/12/2021 | 1.0 | Première version complète
