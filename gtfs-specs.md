@@ -62,9 +62,9 @@ UBI a besoin de séparer les sous-réseaux liO par l’agency_id.
 
 Fichier spécifique non normalisé à déposer en complément de ceux listés pour l’application liO: 
 -	trips_extensions.txt :  
-o	Objectif : il permet de faire le lien entre une course, un exploitant et un transporteur ou sous-traitant
-o	Format : trip_id,contract_company_id,exec_company_id
-o	Exemple : 
+Objectif : il permet de faire le lien entre une course, un exploitant et un transporteur ou sous-traitant
+Format : trip_id,contract_company_id,exec_company_id
+Exemple : 
 
 ```
 trip_id,contract_company_id,exec_company_id
