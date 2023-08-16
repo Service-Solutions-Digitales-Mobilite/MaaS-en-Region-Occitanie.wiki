@@ -90,15 +90,15 @@ UBI demande 2 flux distincts pour 2Place et 2School
 
 Convention de lecture des tableaux :
 
-| Nom du champ | Obligatoire/Facultatif | Description | Valeur pour la Région Occitanie
--- | -- | -- | --
-Nom normé GTFS | Au sens de la norme GTFS | Au sens de la norme GTFS | Si vide = pas de valeur produite Si indication = valeur à produire telle que définie obligatoirement, même si le champ est optionnel au sens GTFS
+| Nom du champ | Obligatoire/Facultatif | Description | Valeur pour la Région Occitanie |
+| -- | -- | -- | -- |
+Nom normé GTFS | Au sens de la norme GTFS | Au sens de la norme GTFS | Si vide = pas de valeur produite ;  **Si indication** = valeur à produire telle que définie obligatoirement, même si le champ est optionnel au sens GTFS
 
 ## 4.1.	agency.txt
 
 | Nom du champ | Obligatoire/Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
-| agency\_id | _Obligatoire_ | _Indique la marque du réseau de transports en commun (souvent identique au nom de l'agence)._ | Lignes régulières : « 1XX » pour tous les SRM, la SPL81SATPS : « 2XX » pour tous les SRM, la FEDERTEEPXX étant le numéro du secteur (département)« 18 » pour Hérault transport |
+| agency\_id | _Obligatoire_ | _Indique la marque du réseau de transports en commun (souvent identique au nom de l'agence)._ | Lignes régulières : « 1XX » pour tous les SRM et la SPL81 SATPS : « 2XX » pour tous les SRM et la FEDERTEEP ; XX étant le numéro du secteur (département) exception : « 18 » pour Hérault transport |
 | agency\_name | _Obligatoire_ | _Nom complet de l'agence de transports en commun_ | LR ou SATPS : « liO Occitanie »« Hérault transport » pour le 34 |
 | agency\_url | _Obligatoire_ | _URL de l'agence de transports en commun_ | https://www.lio.laregion.fr/ |
 | agency\_timezone | _Obligatoire_ | _Fuseau horaire de la zone où se trouve l'agence de transports en commun._ | Europe/Paris |
