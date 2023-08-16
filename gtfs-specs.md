@@ -130,7 +130,7 @@ Exemple de fichier attendu :
 ``service\_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start\_date,end\_date``
 
 ``6673,1,1,1,1,1,1,1,20211016,20221231``
-## 4.3 calendar\_dates.txt
+## 4.3 calendar_dates.txt
 
 La région Occitanie utilise la méthode recommandée : le fichier calendar\_dates.txt est produit conjointement au fichier [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt) pour créer des exceptions aux formats de service par défaut définis dans le fichier [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt).
 
@@ -172,3 +172,19 @@ Exemple de fichier attendu :
 ``route\_id,agency\_id,route\_short\_name,route\_long\_name,route\_desc,route\_type,route\_url,route\_color,route\_text\_color``
 
 ``881,1,"881","LALBENQUE - CAHORS","",3,,B656A0,000000,0,0``
+
+## 4.5 shapes.txt
+
+| Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
+| --- | --- | --- | --- |
+| shape_id | Obligatoire | Identifie un tracé | Concaténation route_short_name et code itinéraire Axx ou Rxx |
+| shape_pt_lat | Obligatoire | Latitude d'un point du tracé | = stops.txt\_stop\_lat |
+| shape_pt_lon | Obligatoire | Longitude d'un point du tracé | = stops.txt\_stop\_lon |
+| shape_pt_sequence | Obligatoire | Séquence selon laquelle les points du tracé sont reliés les uns aux autres pour former le tracé. | = stop_time.txt_stop\_sequence |
+| shape_dist_traveled | Facultatif | Distance réelle parcourue le long du tracé entre le premier point du tracé jusqu'à celui spécifié dans cet enregistrement | Km en décimal selon calcul du tracé effectué sur un référentiel routier par map maching |
+
+Exemple de fichier attendu :
+
+``shape\_id,shape\_pt\_lat,shape\_pt\_lon,shape\_pt\_sequence, shape\_dist\_traveled``
+
+``881A01,44.449608,1.433413,1,0``
