@@ -213,3 +213,41 @@ Exemple de fichier attendu :
 ``trip_id,arrival_time,departure_time,stop_id,stop_sequence,stop_headsign,pickup_type,drop_off_type,shape_dist_traveled,timepoint``
 
 ``881-A-09:35,06:40:00,06:40:00,4600804,1,,0,0,,,1.8,0``
+
+## 4.7 stops.txt
+
+Il existe une option permettant de faire l'association d'un Point d'arrêt physique avec un autre Point d'arrêt :
+
+| Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
+| --- | --- | --- | --- |
+| stop_id | Obligatoire | Identifie un arrêt, une station ou une entrée de station | Point d'arrêt Physique = préfixe avec code SRM [1..99]-Code arrêt sur 5 chiffres [1..99999]
+Parent_station : préfixe avec code SRM [1..99], puis avec lettre "S" + Code arrêt sur 5 chiffres [1..99999] |
+| stop_code | Facultatif | Texte court ou numéro identifiant l'emplacement pour les usagers. | Si le Point d'arrêt est à côté d'une gare , injecter le code UIC SNCF de la gareNe concerne que les arrêts physiques. Champ vide pour les stations |
+| stop_name | Obligatoire | Nom de l'emplacement. Utilisez un nom compréhensible à la fois pour les habitants de la région et pour les touristes. Lorsque l'emplacement est une zone d'embarquement (avec la valeur location_type=4), incluez le nom de la zone (tel qu'il est indiqué par l'agence) dans le champ stop_name. Il peut s'agir simplement d'une lettre (comme dans certaines gares européennes) ou d'un texte de type "zone d'accès aménagée pour les fauteuils roulants" (comme dans le métro de New York) ou "accès aux voitures avant" (RER de Paris). Obligatoire sous certaines conditions :<ul><li> • Ce champ est obligatoire pour les emplacements qui sont des arrêts (location_type=0), des stations (location_type=1) ou des entrées/sorties (location_type=2).</li><li> • Il est facultatif pour les emplacements qui sont des intersections génériques (location_type=3) ou des zones d'embarquement (location_type=4). | Nom de commune – Nom du PA</li></ul> |
+| stop_desc | Facultatif | Description de l'emplacement. Les informations fournies doivent être utiles et de qualité. Ne vous contentez pas de répéter le nom de l'emplacement. | si agency_id = « 1xx » (LR) alors stop_code = « arrêt commercial » si agency_id = « 2xx » (SATPS) alors stop_code = « arrêt scolaire » Champ renseigné uniquement pour les arrêts physiques. Vide pour les stations |
+| stop_lat | Obligatoire | Latitude de l'emplacement._ | Y du Point d'arrêt en WGS84 |
+| stop_lon | Obligatoire | Longitude de l'emplacement._ | X du Point d'arrêt en WGS84 |
+| zone_id | Obligatoire sous conditions | Définit la zone tarifaire d'un arrêt. Ce champ est obligatoire si vous souhaitez fournir des informations tarifaires dans un fichier [fare_rules.txt](https://developers.google.com/transit/gtfs/reference/#fare_rulestxt) (Obligatoire si origin_id ou destination_id utilisé dans fare_rules.txt). Autrement, il est facultatif. | • Pour le SRM 31 : 13101 pour les pda en zone 1 13102 pour les pda en zone 2 • Autres SRM : vide |
+| stop_url | Facultatif | URL d'une page Web qui décrit l'emplacement. | Vide |
+| location_type | Facultatif | Type d'emplacement : <ul><li>0 ou vide : arrêt ou quai (lieu où les usagers montent dans un véhicule de transport en commun ou en descendent). Le terme "quai" est utilisé lorsque cette valeur est définie au sein d'un champ parent_station.</li><li>1 : station (zone ou structure physique comprenant un ou plusieurs quais)</li><li>2 : entrée ou sortie (lieu où les usagers peuvent entrer dans une station depuis la rue ou en sortir). Si une entrée/sortie appartient à plusieurs stations, tous les chemins correspondants sont indiqués, et le fournisseur de données doit désigner une station en tant que station principale (parente).</li><li>3 : intersection générique (un emplacement dans une station qui ne correspond à aucune autre valeur location_type). Les intersections génériques permettent de relier les chemins définis dans le fichier pathways.txt.</li><li>4 : Zone d'embarquement (un emplacement spécifique sur un quai où les usagers peuvent monter à bord d'un véhicule ou en descendre).</li></ul> | <ul><li>Point d'arrêt physique = 0</li><li>Parent Station = 1</li></ul>En contexte région, les location_type 2, 3, 4 n'existent pas à ce jour. |
+| parent_station | Obligatoire sous conditions | spécifie la hiérarchie entre les différents emplacements définis dans le fichier stops.txt. Contient l'ID de l'emplacement parent, comme suit :<ul><li>Arrêt/quai  (location_type=0) : le champ parent_station contient l'ID d'une station.</li><li>Station (location_type=1) : ce champ doit être vide.</li><li>Entrée/sortie (location_type=2) ou intersection générique(location_type=3) : le champ parent_station contient l'ID d'une station (location_type=1).</li><li>zone d'embarquement  (location_type=4) : le champ parent_station contient l'ID d'un quai.</li></ul> Obligatoire sous certaines conditions :<ul><li>Ce champ est **obligatoire** pour les emplacements qui sont des entrées (location_type=2), des intersections génériques (location_type=3) ou des zones d'embarquement (location_type=4).</li><li>Il est facultatif pour les arrêts/quais (location_type=0).</li><li>Il est interdit pour les stations (location_type=1).</li></ul> | <ul><li>Point d'arrêt physique = code du parent station associée</li><li>Parent Station = vide</li></ul> |
+| stop_timezone | _Facultatif_ | _Fuseau horaire de l'emplacement | vide |
+| wheelchair_boarding | Facultatif | Indique si l'emplacement est aménagé pour les usagers en fauteuil roulant. Les options suivantes sont acceptées :<ol><li>Pour les arrêts sans parents :</li><ul><lil>0 ou vide : aucune information n'est disponible concernant l'accessibilité de l'arrêt.</li><li>1 : certains véhicules à cet arrêt peuvent accueillir un usager en fauteuil roulant.</li><li>2 : les usagers en fauteuil roulant ne peuvent pas monter à bord des véhicules à cet arrêt.</li></ul><li>Pour un arrêt qui fait partie d'une station :</li></ol> 0 ou vide : l'arrêt hérite du comportement wheelchair_boarding de la station parente, s'il est renseigné.
+ 1 : des voies permettent d'accéder en fauteuil roulant à l'arrêt ou au quai en question depuis l'extérieur de la station.
+ 2 : aucune voie ne permet d'accéder en fauteuil roulant à l'arrêt ou au quai en question depuis l'extérieur de la station.
+Pour les entrées/sorties de station :
+ 0 ou vide : l'entrée de la station hérite du comportement wheelchair_boarding de la station principale, s'il est renseigné.
+ 1 : l'entrée de la station est accessible en fauteuil roulant.
+ 2 : aucune voie accessible en fauteuil roulant ne relie l'entrée de la station aux arrêts/quais. | Pour les arrêts avec la valeur location_type = 0 : Par défaut mettre à 0
+Si l'information existe dans le référentiel que l'arrêt est PMR, alors mettre à 1Si l'information existe dans le référentiel que l'arrêt n'est pas PMR alors mettre à 2
+Pour les parents_station (location_type=1) : forcé à "0" |
+| level_id | Facultatif | _Étage auquel l'emplacement se trouve. | vide |
+| platform_code | Facultatif | Identifiant de quai pour un arrêt de type quai (lorsque l'arrêt se trouve dans une station). Il ne doit s'agir que de l'identifiant de la plateforme (par exemple, G ou 3). N'ajoutez pas de mots comme "quai" ou "voie", ou l'équivalent dans la langue du flux. | vide |
+
+Exemple sortie attendue :
+
+stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,location_type,parent_station,stop_timezone,wheelchair_boarding
+
+46S00370,,"LALBENQUE - Place de la bascule","",0.0,0.0,,,1,,,0
+
+4600370,,"LALBENQUE - Place de la bascule","",0.0,0.0,,,0,S4600370,,1
