@@ -22,7 +22,8 @@ La Région génère des GTFS aux usages suivants :
 -	Alimenter en topologie le système FairTiq sur le périmètre régional
 ## 1.3.	Systèmes métier
 -	Alimenter INETUM PEGASE 3 pour le référentiel des lignes régulières et arrêts associés
-Certains champs ou fichiers diffèrent selon les exports en fonction des besoins des réutilisateurs. Le principe affirmé par la Région OCCITANIE est toutefois que la spécification s’impose aux réutilisateurs.
+Certains champs ou fichiers diffèrent selon les exports en fonction des besoins des réutilisateurs.
+Le principe affirmé par la Région OCCITANIE est toutefois que la spécification s’impose aux réutilisateurs.
 ## 1.4.	OpenData
 La Région publie son référentiel en Open Data sur https://data.laregion.fr/pages/accueil/
 
@@ -31,7 +32,6 @@ En janvier 2023 :
 Le GTFS agrégé du réseau liO est produit via les solutions Urbineris et Urbiplan de la société MECATRAN. Les réutilisateurs peuvent accéder aux jeux de données via des URL d’API.
 # 3.	Contenu des jeux de données GTFS
 ## 3.1.	Contenu générique
-C’est un fichier compressé contenant les fichiers texte suivant :
 C’est un fichier compressé contenant les fichiers texte suivant :
 -	agency.txt
 -	calendar.txt
