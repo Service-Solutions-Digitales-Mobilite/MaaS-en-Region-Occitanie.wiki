@@ -112,5 +112,22 @@ Exemple de fichier attendu :
 ``agency\_id,agency\_name,agency\_url,agency\_timezone,agency\_lang,agency\_phone,agency\_fare\_url,agency\_email
 132,"liO Occitanie",[https://www.lio.laregion.fr/](https://www.lio.laregion.fr/),Europe/Paris,fr,0806800350,https://www.mestrajets.lio.laregion.fr/,``
 ## 4.2 Calendar.txt
+| Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
+| --- | --- | --- | --- |
+| service\_id | _Obligatoire_ | _Définit de façon unique les dates auxquelles le service est disponible pour un ou plusieurs itinéraires. Chaque valeur du champ service\_id peut apparaître au maximum une fois dans un fichier calendar.txt._ | préfixe avec code SRM [1..99] + Identifiant de série unique comprenant des caractères alphanumériques et des caractères spéciaux |
+| monday | _Obligatoire_ | _Indique si le service est proposé tous les lundis de la plage de dates spécifiée par les champs start\_date et end\_date. Sachez que vous pouvez répertorier des exceptions pour des dates particulières dans le fichier [calendar\_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt). Les options suivantes sont acceptées : 1 : le service est disponible tous les lundis de la plage de dates. 0 : le service n'est pas disponible les lundis de la plage de dates.  | 1 ou 0 |
+| tuesday | _Obligatoire_ | _Fonctionne comme le champ monday, mais pour les mardis_ | 1 ou 0 |
+| wednesday | _Obligatoire_ | _Fonctionne comme le champ monday, mais pour les mardis_ | 1 ou 0 |
+| thursday | _Obligatoire_ | _Fonctionne comme le champ monday, mais pour les mardis_ | 1 ou 0 |
+| friday | _Obligatoire_ | _Fonctionne comme le champ monday, mais pour les mardis_ | 1 ou 0 |
+| saturday | _Obligatoire_ | _Fonctionne comme le champ monday, mais pour les mardis_ | 1 ou 0 |
+| sunday | _Obligatoire_ | _Fonctionne comme le champ monday, mais pour les mardis_ | 1 ou 0 |
+| start\_date | _Obligatoire_ | _Date de début du service_ | Définir manuellement les dates de validités de l'export dans l'outil de gestion du référentiel.Format : [YYYYMMDD] |
+| end\_date | _Obligatoire_ | _Date de fin du service (date incluse dans la période de service)_ | Définir manuellement les dates de validités de l'export dans l'outils de gestion du référentiel.Format : [YYYYMMDD] |
 
+Exemple de fichier attendu :
+
+``service\_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start\_date,end\_date``
+
+``6673,1,1,1,1,1,1,1,20211016,20221231``
 
