@@ -92,11 +92,11 @@ Convention de lecture des tableaux :
 
 Nom du champ | Obligatoire/Facultatif | Description | Valeur pour la Région Occitanie
 -- | -- | -- | --
-Nom normé GTFS | Au sens de la norme GTFS | Au sens de la norme GTFS | Si vide = pas de valeur produiteSi indication = valeur à produire telle que définie obligatoirement, même si le champ est optionnel au sens GTFS
+Nom normé GTFS | Au sens de la norme GTFS | Au sens de la norme GTFS | Si vide = pas de valeur produite Si indication = valeur à produire telle que définie obligatoirement, même si le champ est optionnel au sens GTFS
 
 ## 4.1.	agency.txt
-Nom du champ	Obligatoire/
-Facultatif	Description	Valeur pour la Région Occitanie
+Nom du champ | Obligatoire/Facultatif | Description | Valeur pour la Région Occitanie
+-- | -- | -- | --
 agency_id	Obligatoire	Indique la marque du réseau de transports en commun (souvent identique au nom de l'agence).	Lignes régulières : « 1XX » pour tous les SRM, la SPL81
 SATPS : « 2XX » pour tous les SRM, la FEDERTEEP
 XX étant le numéro du secteur (département)
