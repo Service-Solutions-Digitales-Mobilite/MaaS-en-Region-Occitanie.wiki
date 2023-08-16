@@ -111,4 +111,6 @@ Exemple de fichier attendu :
 
 ``agency\_id,agency\_name,agency\_url,agency\_timezone,agency\_lang,agency\_phone,agency\_fare\_url,agency\_email
 132,"liO Occitanie",[https://www.lio.laregion.fr/](https://www.lio.laregion.fr/),Europe/Paris,fr,0806800350,https://www.mestrajets.lio.laregion.fr/,``
+## 4.2 Calendar.txt
+
 
