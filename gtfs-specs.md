@@ -98,7 +98,7 @@ Nom normé GTFS | Au sens de la norme GTFS | Au sens de la norme GTFS | <ul><li>
 
 | Nom du champ | Obligatoire/Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
-| agency\_id | _Obligatoire_ | _Indique la marque du réseau de transports en commun (souvent identique au nom de l'agence)._ | Lignes régulières : « 1XX » pour tous les SRM et la SPL81 SATPS : « 2XX » pour tous les SRM et la FEDERTEEP ; XX étant le numéro du secteur (département) exception : « 18 » pour Hérault transport |
+| agency\_id | Obligatoire | Indique la marque du réseau de transports en commun (souvent identique au nom de l'agence). | <ul><li>Lignes régulières : « 1XX » pour tous les SRM et la SPL81</li><li>SATPS : « 2XX » pour tous les SRM et la FEDERTEEP</li><li>nota : XX étant le numéro du secteur liO (département) exception : « 18 » pour Hérault transport |
 | agency\_name | _Obligatoire_ | _Nom complet de l'agence de transports en commun_ | LR ou SATPS : « liO Occitanie »« Hérault transport » pour le 34 |
 | agency\_url | _Obligatoire_ | _URL de l'agence de transports en commun_ | https://www.lio.laregion.fr/ |
 | agency\_timezone | _Obligatoire_ | _Fuseau horaire de la zone où se trouve l'agence de transports en commun._ | Europe/Paris |
