@@ -262,8 +262,8 @@ Exemple sortie attendue :
 
 ``route_id,service_id,trip_id,trip_headsign,trip_short_name,direction_id,block_id,shape_id,wheelchair_accessible,bikes_allowed``
 
-881,5,xxxxxxxx,"Varaire - Cahors",,0,, 881-A1-09:35,0,0
+``881,5,xxxxxxxx,"Varaire - Cahors",,0,, 881-A1-09:35,0,0``
 
-881,6,xxxxxxxx, "Varaire - Cahors",,0,, 881-A1-09:35-1,0,0
+``881,6,xxxxxxxx, "Varaire - Cahors",,0,, 881-A1-09:35-1,0,0``
 
-881,6,xxxxxxxx, " Cahors - Varaire",,0,, 881-R3-15:22,0,0
+``881,6,xxxxxxxx, " Cahors - Varaire",,0,, 881-R3-15:22,0,0``
