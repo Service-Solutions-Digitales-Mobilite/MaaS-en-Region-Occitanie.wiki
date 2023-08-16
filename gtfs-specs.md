@@ -286,3 +286,29 @@ Exemple sortie attendue :
 ``ticket un voyage 2 euros »,2,EUR,0,,166,7200``
 
 ``abonnement 31 jours,40,EUR,165,,1,``
+
+## 4.10 fare_rules.txt
+
+| Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
+| --- | --- | --- | --- |
+| fare_id | Obligatoire | Identifie une classe tarifaire | = fare_attributes.fare_id |
+| route_id | Obligatoire | Identifie un itinéraire associé à la classe tarifaire. S'il existe plusieurs itinéraires présentant les mêmes attributs de tarif, créez un enregistrement dans le fichier fare_rules.txt pour chaque itinéraire. Par exemple, si la classe tarifaire "b" est valide sur les itinéraires "TSW" et "TSE", le fichier fare_rules.txt contiendra ces lignes pour la classe tarifaire : fare_id,route_id b,TSW__b,TSE_ | = routes.route_id |
+| origin_id | | Identifie une zone de provenance. Si une classe tarifaire comprend plusieurs zones de provenance, créez alors un enregistrement dans le fichier fare_rules.txt pour chaque champ origin_id.Si, par exemple, la classe tarifaire "b" est valide pour tous les trajets en provenance de la zone "2" ou "8", le fichier fare_rules.txt contiendra ces lignes pour la classe tarifaire : __fare_id,...,origin_id__ b,...,2__b,...,8_ | = stops.zone_id |
+| destination_id | | Identifie une zone de destination. Si une classe tarifaire comprend plusieurs zones de destination, créez alors un enregistrement dans le fichier fare_rules.txt pour chaque champ destination_id.Par exemple, vous pouvez utiliser un champ origin_id avec un champ destination_id pour préciser que la classe tarifaire "b" est valable pour les trajets entre les zones 3 et 4, et pour les trajets entre les zones 3 et 5. Dans ce cas, le fichier fare_rules.txt contiendra les enregistrements suivants pour la classe tarifaire : __fare_id,...,origin_id,destination_id__ b,...,3,4__b,...,3,5_ | = stops.zone_id |
+| contains_id | Facultatif | Identifie les zones que l'usager traverse pour une classe tarifaire donnée. Dans certains systèmes, la classe tarifaire est calculée selon cette information. Si, par exemple, la classe tarifaire "c" est associée à tous les trajets de l'itinéraire GRT qui traverse les zones 5, 6 et 7, le fichier fare_rules.txt contiendra ces lignes : __fare_id,route_id,...,contains_id__ c,GRT,...,5 __c,GRT,...,6__ c,GRT,...,7__Étant donné que toutes les zones contains_id doivent avoir une correspondance afin que le tarif soit appliqué, un itinéraire qui traverse les zones 5 et 6, sans passer par la zone 7, ne sera pas associé à la classe tarifaire "c". Pour en savoir plus, consultez la page https://code.google.com/p/googletransitdatafeed/wiki/FareExamples dans le wiki de projet GoogleTransitDataFeed._ | Vide |
+
+Exemple sortie attendue :
+
+``fare_id,route_id,origin_id,destination_id``
+
+``Ticket 1 trajet »,906,,``
+
+``Ticket 1 trajet »,511,,``
+
+``abonnement 1 zone »,318,311,311``
+
+``abonnement 1 zone »,318,312,312``
+
+``abonnement 2 zones »,318,311,312``
+
+``abonnement 2 zones »,318,312,311``
