@@ -23,6 +23,7 @@ La Région génère des GTFS aux usages suivants :
 ## 1.3.	Systèmes métier
 -	Alimenter INETUM PEGASE 3 pour le référentiel des lignes régulières et arrêts associés
 Certains champs ou fichiers diffèrent selon les exports en fonction des besoins des réutilisateurs.
+
 Le principe affirmé par la Région OCCITANIE est toutefois que la spécification s’impose aux réutilisateurs.
 ## 1.4.	OpenData
 La Région publie son référentiel en Open Data sur https://data.laregion.fr/pages/accueil/
