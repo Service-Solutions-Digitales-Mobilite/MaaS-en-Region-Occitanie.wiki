@@ -188,3 +188,26 @@ Exemple de fichier attendu :
 ``shape\_id,shape\_pt\_lat,shape\_pt\_lon,shape\_pt\_sequence, shape\_dist\_traveled``
 
 ``881A01,44.449608,1.433413,1,0``
+
+## 4.6 stop_times.txt
+
+| Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
+| --- | --- | --- | --- |
+| trip_id | Obligatoire | Définit un trajet | = trips.txt_trip_id |
+| arrival_time | Obligatoire | Heure d'arrivée à un arrêt donné pour un trajet spécifique inclus dans un itinéraire | Heure de passage du Point d'arrêt dans le service [HH:MM] |
+| departure_time | Obligatoire | Heure de départ depuis un arrêt donné pour un trajet spécifique inclus dans un itinéraire. | = arrival_time [HH:MM] |
+| stop_id | Obligatoire | ID qui fait référence à stops.stop_id | = stops.txt_stops_id |
+| stop_sequence | Obligatoire | Ordre des arrêts desservis lors d'un trajet particulier | Ordre du Point d'arrêt dans la course [1..999] |
+| stop_headsign | Facultatif | Texte qui apparaît sur la signalétique indiquant aux usagers la destination du trajet. Si ce texte s'applique à l'intégralité du trajet, utilisez plutôt le champ trips.trip_headsign. | vide |
+| pickup_type | Facultatif | Indique les possibilités de montée à bord. Les options suivantes sont acceptées : 0 ou vide : les usagers peuvent monter à bord aux horaires standards. 1 : les usagers ne peuvent pas monter à bord. 2 : les usagers doivent téléphoner à l'agence pour pouvoir monter à bord. 3 : les usagers doivent contacter le conducteur pour pouvoir monter. | Champs à renseigner selon les valeurs renseignées dans le référentiel |
+| drop_off_type | Facultatif | Indique les possibilités de descente du véhicule. Les options suivantes sont acceptées : 0 ou vide : les usagers peuvent descendre aux horaires standards. 1 : les usagers ne peuvent pas descendre du véhicule. 2 : les usagers doivent téléphoner à l'agence pour pouvoir descendre du véhicule. 3 : les usagers doivent contacter le conducteur pour pouvoir descendre du véhicule. | Champs à renseigner selon les valeurs renseignées dans le référentiel |
+| continuous_pickup | Facultatif | Indique si un usager peut monter librement à bord du véhicule de transport en commun à tout moment le long du parcours. Le parcours est décrit dans le fichier shapes.txt, entre l'heure stop_time et l'heure stop_time suivante du champ stop_sequence associé au trajet. Les options suivantes sont acceptées : 0 : montée libre à tout moment le long du parcours. 1 ou vide : montée libre non autorisée le long du parcours. 2 : les usagers doivent téléphoner à l'agence pour pouvoir monter à bord librement à tout moment le long du parcours. 3 : les usagers doivent contacter le conducteur pour pouvoir monter à bord librement à tout moment le long du parcours. Le comportement par défaut de montée libre à tout moment le long du parcours, qui est défini dans le fichier stop_times.txt remplace tout comportement défini dans le fichier routes.txt | vide |
+| continuous_drop_off | Facultatif | Indique si un usager peut descendre librement du véhicule en transport en commun à tout moment le long du parcours, comme décrit dans le fichier shapes.txt, entre l'heure stop_time et l'heure stop_time suivante du champ stop_sequence associé au trajet. 0 : descente libre à tout moment le long du parcours. 1 ou vide : descente libre non autorisée le long du parcours. 2 : les usagers doivent téléphoner à l'agence pour pouvoir descendre librement à tout moment le long du parcours. 3 : les usagers doivent contacter le conducteur pour pouvoir descendre librement à tout moment le long du parcours. Le comportement par défaut de descente libre à tout moment le long du parcours, qui est défini dans le fichier stop_times.txt remplace tout comportement défini dans le fichier routes.txt | Vide |
+| shape_dist_traveled | Facultatif | Indique la distance réelle parcourue le long du tracé donné entre le premier arrêt et l'arrêt spécifié dans cet enregistrement._ | Km en décimal positif issu de l'itinéraire ou pattern de tracé dans le référentiel |
+| timepoint | Facultatif | Indique si les heures d'arrivée et de départ spécifiées pour un arrêt sont strictement respectées par le véhicule, ou s'il s'agit plutôt d'heures approximatives et/ou interpolées. Ce champ permet au producteur d'un ensemble de données GTFS de fournir des heures d'arrêt interpolées, tout en indiquant si les heures sont approximatives. Les options suivantes sont acceptées : 0 : les horaires sont considérés comme approximatifs. 1 ou vide : les horaires sont considérés comme exacts. | 0 |
+
+Exemple de fichier attendu :
+
+``trip_id,arrival_time,departure_time,stop_id,stop_sequence,stop_headsign,pickup_type,drop_off_type,shape_dist_traveled,timepoint``
+
+``881-A-09:35,06:40:00,06:40:00,4600804,1,,0,0,,,1.8,0``
