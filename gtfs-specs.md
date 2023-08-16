@@ -99,23 +99,24 @@ Nom normé GTFS | Au sens de la norme GTFS | Au sens de la norme GTFS | <ul><li>
 | Nom du champ | Obligatoire/Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
 | agency\_id | Obligatoire | Indique la marque du réseau de transports en commun (souvent identique au nom de l'agence). | <ul><li>Lignes régulières : « 1XX » pour tous les SRM et la SPL81</li><li>SATPS : « 2XX » pour tous les SRM et la FEDERTEEP</li><li>nota : XX étant le numéro du secteur liO (département) exception : « 18 » pour Hérault transport |
-| agency\_name | _Obligatoire_ | _Nom complet de l'agence de transports en commun_ | LR ou SATPS : « liO Occitanie »« Hérault transport » pour le 34 |
-| agency\_url | _Obligatoire_ | _URL de l'agence de transports en commun_ | https://www.lio.laregion.fr/ |
-| agency\_timezone | _Obligatoire_ | _Fuseau horaire de la zone où se trouve l'agence de transports en commun._ | Europe/Paris |
-| agency\_lang | _Facultatif_ | _Langue principale utilisée par cette agence de transports en commun._ | fr |
-| agency\_phone | _Facultatif_ | _Numéro de téléphone de l'agence spécifiée._ | 0806800350 |
-| agency\_fare\_url | _Facultatif_ | _URL d'une page Web qui permet à un usager d'acheter des tickets ou d'autres titres de transport en ligne auprès de cette agence_ | https://www.mestrajets.lio.laregion.fr/ |
-| agency\_email | _Facultatif_ | _Adresse e-mail consultée régulièrement par le service client de l'agence. Cette adresse e-mail doit constituer un point de contact via lequel les usagers des transports en commun peuvent contacter un conseiller clientèle de l'agence._ | Vide |
+| agency\_name | Obligatoire | Nom complet de l'agence de transports en commun | LR ou SATPS : « liO Occitanie »« Hérault transport » pour le 34 |
+| agency\_url | Obligatoire | URL de l'agence de transports en commun | https://www.lio.laregion.fr/ |
+| agency\_timezone | Obligatoire_ | _Fuseau horaire de la zone où se trouve l'agence de transports en commun. | Europe/Paris |
+| agency\_lang | Facultatif | _Langue principale utilisée par cette agence de transports en commun. | fr |
+| agency\_phone | Facultatif | _Numéro de téléphone de l'agence spécifiée. | 0806800350 |
+| agency\_fare\_url | Facultatif | URL d'une page Web qui permet à un usager d'acheter des tickets ou d'autres titres de transport en ligne auprès de cette agence | https://www.mestrajets.lio.laregion.fr/ |
+| agency\_email | Facultatif | Adresse e-mail consultée régulièrement par le service client de l'agence. Cette adresse e-mail doit constituer un point de contact via lequel les usagers des transports en commun peuvent contacter un conseiller clientèle de l'agence. | Vide |
 
 Exemple de fichier attendu :
 
 ``agency\_id,agency\_name,agency\_url,agency\_timezone,agency\_lang,agency\_phone,agency\_fare\_url,agency\_email
 132,"liO Occitanie",[https://www.lio.laregion.fr/](https://www.lio.laregion.fr/),Europe/Paris,fr,0806800350,https://www.mestrajets.lio.laregion.fr/,``
+
 ## 4.2 Calendar.txt
 | Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
-| service\_id | _Obligatoire_ | _Définit de façon unique les dates auxquelles le service est disponible pour un ou plusieurs itinéraires. Chaque valeur du champ service\_id peut apparaître au maximum une fois dans un fichier calendar.txt._ | préfixe avec code SRM [1..99] + Identifiant de série unique comprenant des caractères alphanumériques et des caractères spéciaux |
-| monday | _Obligatoire_ | _Indique si le service est proposé tous les lundis de la plage de dates spécifiée par les champs start\_date et end\_date. Sachez que vous pouvez répertorier des exceptions pour des dates particulières dans le fichier [calendar\_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt). Les options suivantes sont acceptées : 1 : le service est disponible tous les lundis de la plage de dates. 0 : le service n'est pas disponible les lundis de la plage de dates.  | 1 ou 0 |
+| service_id | Obligatoire | Définit de façon unique les dates auxquelles le service est disponible pour un ou plusieurs itinéraires. Chaque valeur du champ service\_id peut apparaître au maximum une fois dans un fichier calendar.txt. | préfixe avec code SRM [1..99] + Identifiant de série unique comprenant des caractères alphanumériques et des caractères spéciaux |
+| monday | Obligatoire | Indique si le service est proposé tous les lundis de la plage de dates spécifiée par les champs start\_date et end\_date. Sachez que vous pouvez répertorier des exceptions pour des dates particulières dans le fichier [calendar\_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt). Les options suivantes sont acceptées : <ul><li>1 : le service est disponible tous les lundis de la plage de dates.</li><li>0 : le service n'est pas disponible les lundis de la plage de dates.</li></ul>  | 1 ou 0 |
 | tuesday | _Obligatoire_ | _Fonctionne comme le champ monday, mais pour les mardis_ | 1 ou 0 |
 | wednesday | _Obligatoire_ | _Fonctionne comme le champ monday, mais pour les mardis_ | 1 ou 0 |
 | thursday | _Obligatoire_ | _Fonctionne comme le champ monday, mais pour les mardis_ | 1 ou 0 |
@@ -138,7 +139,7 @@ La région Occitanie utilise la méthode recommandée : le fichier calendar\_dat
 | --- | --- | --- | --- |
 | service\_id | _Obligatoire_ | _Définit les dates auxquelles le service est exceptionnellement disponible pour un ou plusieurs itinéraires. Chaque paire (service\_id, date) ne peut apparaître qu'une seule fois dans le fichier [calendar\_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) si vous utilisez conjointement [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt) et [calendar\_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt). Si la même valeur service\_id apparaît dans les fichiers [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt) et [calendar\_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt), les informations contenues dans le fichier [calendar\_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) modifient celles indiquées pour le service dans le fichier [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt)._ | = Calendar.txt\_service\_id |
 | date | _Obligatoire_ | _Date à laquelle le service proposé est différent du service standard._ | YYYMMDD |
-| exception\_type | _Obligatoire_ | _Indique si le service est disponible à la date spécifiée dans le champ date. Les options suivantes sont acceptées : 1 : le service a été ajouté pour la date spécifiée. 2 : le service a été supprimé pour la date spécifiée_ _Prenons l'exemple d'un itinéraire qui propose un ensemble de trajets les jours fériés et un autre ensemble de trajets tous les autres jours. Vous pourriez alors définir un champ service\_id correspondant aux horaires de service standards et un autre champ service\_id correspondant aux horaires pendant les jours fériés. Le fichier [calendar\_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) sera utilisé pour ajouter un jour férié particulier au service\_id des jours fériés et supprimer celui-ci du service\_id des horaires habituels._ | 1 ou 2 En contexte régional à ce jour il n'y a que des exceptions de type 2 |
+| exception\_type | _Obligatoire_ | _Indique si le service est disponible à la date spécifiée dans le champ date. Les options suivantes sont acceptées :<ul><li> 1 : le service a été ajouté pour la date spécifiée.</li><li>2 : le service a été supprimé pour la date spécifiée</li></ul> Prenons l'exemple d'un itinéraire qui propose un ensemble de trajets les jours fériés et un autre ensemble de trajets tous les autres jours. Vous pourriez alors définir un champ service_id correspondant aux horaires de service standards et un autre champ service_id correspondant aux horaires pendant les jours fériés. Le fichier [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) sera utilisé pour ajouter un jour férié particulier au service_id des jours fériés et supprimer celui-ci du servic\_id des horaires habituels._ | 1 ou 2 En contexte régional à ce jour il n'y a que des exceptions de type 2 |
 
 Exemple de fichier attendu :
 
