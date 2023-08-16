@@ -267,3 +267,22 @@ Exemple sortie attendue :
 ``881,6,xxxxxxxx, "Varaire - Cahors",,0,, 881-A1-09:35-1,0,0``
 
 ``881,6,xxxxxxxx, " Cahors - Varaire",,0,, 881-R3-15:22,0,0``
+
+## 4.9 fare_attributes.txt
+
+| Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
+| --- | --- | --- | --- |
+| fare_id | Obligatoire | Identifie une classe tarifaire | Nom du titre codifié en alphanumérique et pouvant contenir des Under scores Id_agency| _|type de titre|_|tarif|_|publicSi impossibilité de traiter le fare_extension.txtEx : 1_TU_2_TP pour Trajet unique 2 euros tout public du réseau Lio |
+| price | Obligatoire | Tarif du titre de transport dans la devise spécifiée dans le champ currency_type. | Nombre à décimal non négatif correspondant au montant du titreEn contexte Région le prix est exprimé en TTC |
+| currency_type | Obligatoire | Devise utilisée pour régler le titre de transport. | EUR |
+| payment_method | Obligatoire | Indique à quel moment le titre de transport doit être réglé.<br>/ Les options suivantes sont acceptées :<ul><li>0 : les usagers achètent le titre de transport lorsqu'ils montent à bord.</li><li>1 : les usagers doivent acheter le titre de transport avant de monter à bord.</li></ul> | <ul><li>0 : Pour les titre Unitaire</li><li>1 : Pour les autres titres</li></ul> |
+| transfers | Obligatoire | Spécifie le nombre de correspondances autorisées pour ce tarif. Contrairement aux autres champs obligatoires, ce champ spécifique peut rester vide. Les options suivantes sont acceptées :<ul><li>0 : aucune correspondance n'est autorisée pour ce tarif.</li><li>1 : une seule correspondance est autorisée.</li><li>2 : deux correspondances sont autorisées.</li><li>Champ vide : le nombre de correspondances autorisées est illimité.</li></ul> | Vide car illimité |
+| agency_id | Obligatoire | Identifie l'agence qui définit le tarif. Ce champ est obligatoire si le fichier agency.txt des ensembles de données comprend plusieurs agences. Autrement, il est facultatif._ | = agency.txt_agency_id |
+| transfer_duration | Facultatif | Durée, en secondes, avant l'expiration d'une correspondance. Si transfers=0, ce champ peut servir à indiquer la durée de validité d'un titre de transport. Il est également possible de laisser ce champ vide._ | Tu : 7200 Autres titres : vide |
+
+Exemple sortie attendue :
+
+``fare_id,price,currency_type,payment_method,transfers,agency_id,transfer_duration``
+``ticket un voyage 2 euros »,2,EUR,0,,166,7200``
+
+``abonnement 31 jours,40,EUR,165,,1,``
