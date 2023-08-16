@@ -130,4 +130,22 @@ Exemple de fichier attendu :
 ``service\_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start\_date,end\_date``
 
 ``6673,1,1,1,1,1,1,1,20211016,20221231``
+## 4.3 calendar\_dates.txt
 
+La région Occitanie utilise la méthode recommandée : le fichier calendar\_dates.txt est produit conjointement au fichier [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt) pour créer des exceptions aux formats de service par défaut définis dans le fichier [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt).
+
+| Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
+| --- | --- | --- | --- |
+| service\_id | _Obligatoire_ | _Définit les dates auxquelles le service est exceptionnellement disponible pour un ou plusieurs itinéraires. Chaque paire (service\_id, date) ne peut apparaître qu'une seule fois dans le fichier [calendar\_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) si vous utilisez conjointement [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt) et [calendar\_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt). Si la même valeur service\_id apparaît dans les fichiers [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt) et [calendar\_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt), les informations contenues dans le fichier [calendar\_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) modifient celles indiquées pour le service dans le fichier [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt)._ | = Calendar.txt\_service\_id |
+| date | _Obligatoire_ | _Date à laquelle le service proposé est différent du service standard._ | YYYMMDD |
+| exception\_type | _Obligatoire_ | _Indique si le service est disponible à la date spécifiée dans le champ date. Les options suivantes sont acceptées : 1 : le service a été ajouté pour la date spécifiée. 2 : le service a été supprimé pour la date spécifiée_ _Prenons l'exemple d'un itinéraire qui propose un ensemble de trajets les jours fériés et un autre ensemble de trajets tous les autres jours. Vous pourriez alors définir un champ service\_id correspondant aux horaires de service standards et un autre champ service\_id correspondant aux horaires pendant les jours fériés. Le fichier [calendar\_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) sera utilisé pour ajouter un jour férié particulier au service\_id des jours fériés et supprimer celui-ci du service\_id des horaires habituels._ | 1 ou 2 En contexte régional à ce jour il n'y a que des exceptions de type 2 |
+
+Exemple de fichier attendu :
+
+``service\_id,date,exception\_type``
+
+``73,20211016,2``
+
+``1,20211017,2``
+
+``1,20211018,2``
