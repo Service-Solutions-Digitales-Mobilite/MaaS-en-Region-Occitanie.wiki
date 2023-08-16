@@ -149,3 +149,26 @@ Exemple de fichier attendu :
 ``1,20211017,2``
 
 ``1,20211018,2``
+## 4.4 routes.txt
+
+| Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
+| --- | --- | --- | --- |
+| route\_id | _Obligatoire_ | _Définit un itinéraire (Ligne ou Service au sens Région)_ | Code ligne [1..99999] |
+| agency\_id | _Obligatoire_ | _Agence pour l'itinéraire spécifié. Ce champ est obligatoire si le fichier [agency.txt](https://developers.google.com/transit/gtfs/reference/#agencytxt) de l'ensemble de données inclut des itinéraires proposés par plusieurs agences. Autrement, il est facultatif_ | = agency.txt\_agency\_id |
+| route\_short\_name | _Obligatoire_ | _Version courte du nom d'un itinéraire. Il s'agit généralement d'un identifiant court, abstrait, comme "32", "100X" ou "vert", que les usagers utilisent pour identifier un itinéraire, sans donner d'indications sur les lieux desservis. Vous devez renseigner soit route\_short\_name, soit route\_long\_name, soit ces deux champs._ |
+= route\_id |
+| route\_long\_name | _Obligatoire_ | _Le nom complet d'un itinéraire. Ce nom est généralement plus descriptif que la version courte indiquée dans le champ route\_short\_name. Il inclut souvent la destination ou le terminus de l'itinéraire. Vous devez renseigner soit route\_short\_name, soit route\_long\_name, soit ces deux champs._ | « nom commercial de la ligne » (nom de communes séparés par des tirets entourés d'espaces) |
+| route\_desc | _Facultatif_ | _Description d'un itinéraire. Les informations fournies doivent être utiles et de qualité. Ne vous contentez pas de répéter le nom de l'itinéraire._ | vide |
+| route\_type | _Obligatoire_ | _écrit le moyen de transport utilisé pour un itinéraire. Les options suivantes sont acceptées : 0 : tramway ou métro léger. Tout système de métro léger ou circulant sur la chaussée dans une zone métropolitaine. 1 : métro. Tout système ferroviaire souterrain circulant au sein d'une zone métropolitaine. 2 : train. Utilisé pour les trajets interurbains ou longue distance. 3 : bus. Utilisé pour les lignes de bus courte et longue distance. 4 : ferry. Utilisé pour le service de bateaux courte et longue distance. 5 : tramway à traction par câble. Utilisé pour les systèmes de tramways au niveau de la chaussée dans lesquels le câble passe sous le véhicule, comme c'est le cas à San Francisco. 6 : téléphérique. Service de transport par câble où les cabines, voitures, télécabines ou sièges sont suspendus à l'aide d'un ou de plusieurs câbles. 7 : funiculaire. Tout système ferroviaire conçu pour les pentes raides. 11 : trolleybus. Autobus électrique alimenté par des lignes aériennes de contact. 12 : monorail. Service de chemin de fer roulant sur une voie constituée d'un rail ou d'une poutre unique. | 3 |
+| route\_url | _Facultatif_ | _URL d'une page Web pour un itinéraire spécifique. Elle doit être différente de celle indiquée dans le champ agency.agency\_url._ | vide |
+| route\_color | _Facultatif_ | _Couleur de l'itinéraire correspondant à celle utilisée dans les supports destinés au public._ | Code hexadécimal de la couleur. Obligatoire en contexte région |
+| route\_text\_color | _Facultatif_ | _Couleur lisible pour le texte à afficher sur la couleur d'arrière-plan route\_color._ | Code hexadécimal de la couleur définie ou valeur forcé à "000000"en l'absence de couleur |
+| route\_sort\_order | _Facultatif_ | _Spécifie l'ordre dans lequel les itinéraires seront présentés aux usagers._ | vide |
+| continuous\_pickup | _Facultatif_ | _Indique si un usager peut monter librement à bord du véhicule de transport en commun à tout moment le long du parcours. Le parcours est décrit dans le fichier [shapes.txt](https://developers.google.com/transit/gtfs/reference#shapestxt) pour chaque trajet qui emprunte l'itinéraire. Les options suivantes sont acceptées : 0 : montée libre à tout moment le long du parcours. 1 ou vide : montée libre non autorisée le long du parcours. 2 : les usagers doivent téléphoner à l'agence pour pouvoir monter à bord librement à tout moment le long du parcours. 3 : les usagers doivent contacter le conducteur pour pouvoir monter à bord librement à tout moment le long du parcours. | 0 |
+| continuous\_drop\_off | _Facultatif_ | _Indique si un usager peut descendre librement du véhicule de transport en commun à tout moment le long du parcours. Le parcours est décrit dans le fichier shapes.txt pour chaque trajet qui emprunte l'itinéraire. Les options suivantes sont acceptées : 0 : descente libre à tout moment le long du parcours. 1 ou vide : descente libre non autorisée le long du parcours. 2 : les usagers doivent téléphoner à l'agence pour pouvoir descendre librement à tout moment le long du parcours. 3 : les usagers doivent contacter le conducteur pour pouvoir descendre librement à tout moment le long du parcours. | 0 |
+
+Exemple de fichier attendu :
+
+``route\_id,agency\_id,route\_short\_name,route\_long\_name,route\_desc,route\_type,route\_url,route\_color,route\_text\_color``
+
+``881,1,"881","LALBENQUE - CAHORS","",3,,B656A0,000000,0,0``
