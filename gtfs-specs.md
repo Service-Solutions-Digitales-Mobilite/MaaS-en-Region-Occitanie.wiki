@@ -86,3 +86,30 @@ Vectalia transport interurbain;7
 
 UBI demande 2 flux distincts pour 2Place et 2School
 
+# 4. Description des fichiers GTFS
+
+Convention de lecture des tableaux :
+
+Nom du champ | Obligatoire/Facultatif | Description | Valeur pour la Région Occitanie
+-- | -- | -- | --
+Nom normé GTFS | Au sens de la norme GTFS | Au sens de la norme GTFS | Si vide = pas de valeur produiteSi indication = valeur à produire telle que définie obligatoirement, même si le champ est optionnel au sens GTFS
+
+## 4.1.	agency.txt
+Nom du champ	Obligatoire/
+Facultatif	Description	Valeur pour la Région Occitanie
+agency_id	Obligatoire	Indique la marque du réseau de transports en commun (souvent identique au nom de l'agence).	Lignes régulières : « 1XX » pour tous les SRM, la SPL81
+SATPS : « 2XX » pour tous les SRM, la FEDERTEEP
+XX étant le numéro du secteur (département)
+« 18 » pour Hérault transport
+agency_name	Obligatoire	Nom complet de l'agence de transports en commun	LR ou SATPS : « liO Occitanie »
+« Hérault transport » pour le 34
+agency_url	Obligatoire	URL de l'agence de transports en commun	https://www.lio.laregion.fr/
+agency_timezone	Obligatoire	Fuseau horaire de la zone où se trouve l'agence de transports en commun.	Europe/Paris
+agency_lang	Facultatif	Langue principale utilisée par cette agence de transports en commun.	fr
+agency_phone	Facultatif	Numéro de téléphone de l'agence spécifiée.	0806800350
+agency_fare_url	Facultatif	URL d'une page Web qui permet à un usager d'acheter des tickets ou d'autres titres de transport en ligne auprès de cette agence	https://www.mestrajets.lio.laregion.fr/ 
+agency_email	Facultatif	Adresse e-mail consultée régulièrement par le service client de l'agence. Cette adresse e-mail doit constituer un point de contact via lequel les usagers des transports en commun peuvent contacter un conseiller clientèle de l'agence.	Vide
+
+Exemple de fichier attendu : 
+agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency_fare_url,agency_email
+132,"liO Occitanie",[https://www.lio.laregion.fr/](https://github.com/Service-Solutions-Digitales-Mobilite/gtfs/wiki/gtfs-specs/_edit),Europe/Paris,fr,0806800350,https://www.mestrajets.lio.laregion.fr/,
