@@ -49,9 +49,9 @@ Pour les réseaux voisins de l'Occitanie, on code également à partir de cette 
 
 Régions | Code
 -- | --
-PACA | FR-PAC:
-Nouvelle Aquitaine | FR-NAC:
-Auvergne-Rhône-Alpes | FR-ARA:
+PACA | FR-PAC:XXX
+Nouvelle Aquitaine | FR-NAC:XXX
+Auvergne-Rhône-Alpes | FR-ARA:XXX
 Catalogne | ES-CT
 
 
