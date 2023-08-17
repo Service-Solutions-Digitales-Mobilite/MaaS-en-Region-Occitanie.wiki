@@ -54,6 +54,9 @@ Fichiers facultatifs produit pour FairTiq :
 -	fare_attributes.txt
 -	fare_rules.txt
 
+Fichier produit si besoin :
+-	transferts.txt : pour des cas locaux spécifiques
+
 Les fichiers fare_* sont exploitables soit pour un calculateur d’itinéraire, soit pour les calculs en post-paiement de FairTiq.
 
 ## 3.2.	Contenu pour les systèmes billettique
