@@ -1,5 +1,15 @@
 Jeux de données collecté depuis transport.data.gouv.fr le 25 avril 2023
 
+# 1. Synthèse 
+
+|  | Nb de Lignes (routes) | Nb de PA | Nb de courses (trips)
+-- | -- | -- | --
+Σ | 739 | 18 166 | 116 848
+Σ 4big | 424 | 9 790 | 95 397
+% 4big | 57,37% | 53,89% | 81,64%
+
+# 2. Détails
+
 inapp liO | liens transport.data.gouv.fr | Secteurs | Nom commercial | AOMU | Tx dispo. | RT publié | payload | Nb de route | Nb de PA | Nb trips | agency.agency_id | agency.agency_name | routes.route_type | routes.route_color | route_text_color | shapes.txt | stops.txt | Autres remarques
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 oui | https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-tango-de-nimes-metropole-gtfs-gtfs-rt | 30 - Gard | TANGO | CA de Nîmes Métropole | 100 | gtfs-rt KO | 5,5 Mo | 85 | 1 142 | 40 538 | non fourni | TANGO | Oui | Non | Non | Non : tracés en ligne droite seulement | espaces avant stop_lat,stop_lon, pb ? |  
