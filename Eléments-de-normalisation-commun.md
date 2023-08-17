@@ -8,12 +8,17 @@ Les valeurs dites "actuelles" sont celles présentent dans les gtfs disponibles 
 
 Principe de normalisation : 
 
-L'agency_id est forgé à partir du code [ISO 3166-2:FR](https://www.iso.org/obp/ui/#iso:code:3166:FR) des Régions, puis de la Collectivité AO concernée.
+L'agency_id est forgé à partir du code [ISO 3166-2:FR](https://www.iso.org/obp/ui/#iso:code:3166:FR) des Régions, puis d'un code de la Collectivité AO concernée.
+
+Il ne semble pas exister de norme pour codifier les EPCI de manière simple comme avec la norme ISO 3166-2 pour les niveaux supérieurs.
+Il serait souhaitable de coder les AO sur une chaine de caractère de longueur constante, 3 ou 4 caractères. La valeur ``agency_id`` n'est jamais exposé au public.
+
+La valeur ``agency_name`` est exposé au public, il semble logique d'injecter dans ce champ de nom commercial des réseaux.
 
 Le caractère séparateur entre le code ISO et le code AO est le double point.
 
 
-Secteurs | AOMU | actuels agency_id | actuel agency_name | normalisation agency_id | normalisation agency_name
+Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id | proposition agency_name
 -- | -- | -- | -- | -- | --
 09 - Ariège | CA Pays Foix-Varilhes | "FOIX URBAIN" | "Foix Urbain" | FR-OCC:PFV | L'Agglo-bus
 11 - Aude | CA Carcassonne Agglo | 1 | RTCA | FR-OCC:CAAG | RTCA
