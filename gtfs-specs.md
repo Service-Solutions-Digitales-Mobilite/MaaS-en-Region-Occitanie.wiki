@@ -96,7 +96,7 @@ Convention de lecture des tableaux :
 
 | Nom du champ | Obligatoire/Facultatif | Description | Valeur pour la Région Occitanie |
 | -- | -- | -- | -- |
-Nom normé GTFS | Au sens de la norme GTFS | Au sens de la norme GTFS | <ul><li>Si vide = pas de valeur produite</li><li>**Si indication** = valeur à produire telle que définie obligatoirement, même si le champ est optionnel au sens GTFS</li></ul>
+Nom normé GTFS | Au sens de la norme GTFS | Celle de la norme GTFS | <ul><li>Si vide = pas de valeur produite</li><li>**Si indication** = valeur à produire telle que définie obligatoirement, même si le champ est optionnel au sens GTFS</li></ul>
 
 ## 4.1.	agency.txt
 
