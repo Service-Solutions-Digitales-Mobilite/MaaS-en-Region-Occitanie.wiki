@@ -8,7 +8,8 @@ Les valeurs dites "actuelles" sont celles présentent dans les gtfs disponibles 
 
 Principe de normalisation : 
 
-L'agency_id est forgé à partir du code [ISO 3166-2:FR](https://www.iso.org/obp/ui/#iso:code:3166:FR) ISO 3166-2:FR des Régions, puis de la Collectivité AO concernée.
+L'agency_id est forgé à partir du code [ISO 3166-2:FR](https://www.iso.org/obp/ui/#iso:code:3166:FR) des Régions, puis de la Collectivité AO concernée.
+
 Le caractère séparateur entre le code ISO et le code AO est le double point.
 
 
