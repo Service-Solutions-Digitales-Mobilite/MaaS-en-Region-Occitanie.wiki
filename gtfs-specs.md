@@ -104,7 +104,7 @@ Nom normé GTFS | Au sens de la norme GTFS | Celle de la norme GTFS | <ul><li>Si
 | --- | --- | --- | --- |
 | agency_id | Obligatoire | Indique la marque du réseau de transports en commun (souvent identique au nom de l'agence). | <ul><li>Lignes régulières : « 1XX » pour tous les SRM et la SPL81</li><li>SATPS : « 2XX » pour tous les SRM et la FEDERTEEP</li><li>nota : XX étant le numéro du secteur liO (département) exception : « 18 » pour Hérault transport |
 | agency_name | Obligatoire | Nom complet de l'agence de transports en commun | LR ou SATPS : « liO Occitanie »« Hérault transport » pour le 34 |
-| agency_url | Obligatoire | URL de l'agence de transports en commun | https://www.lio.laregion.fr/ |
+| agency_url | Obligatoire | URL de l'agence de transports en commun | https://www.lio-occitanie.fr/ |
 | agency_timezone | Obligatoire | Fuseau horaire de la zone où se trouve l'agence de transports en commun. | Europe/Paris |
 | agency_lang | Facultatif | Langue principale utilisée par cette agence de transports en commun. | fr |
 | agency_phone | Facultatif | Numéro de téléphone de l'agence spécifiée. | 0806800350 |
@@ -115,7 +115,7 @@ Exemple de fichier attendu :
 
 ```
 agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency_fare_url,agency_email
-132,"liO Occitanie",[https://www.lio.laregion.fr/](https://www.lio.laregion.fr/),Europe/Paris,fr,0806800350,https://www.mestrajets.lio.laregion.fr/,
+132,"liO Occitanie",[https://www.lio.laregion.fr/](https://www.lio-occitanie.fr/),Europe/Paris,fr,0806800350,https://www.mestrajets.lio.laregion.fr/,
 ```
 
 ## 4.2 Calendar.txt
