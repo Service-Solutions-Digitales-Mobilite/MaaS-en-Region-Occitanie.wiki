@@ -112,8 +112,10 @@ Nom normé GTFS | Au sens de la norme GTFS | Au sens de la norme GTFS | <ul><li>
 
 Exemple de fichier attendu :
 
-``agency\_id,agency\_name,agency\_url,agency\_timezone,agency\_lang,agency\_phone,agency\_fare\_url,agency\_email
-132,"liO Occitanie",[https://www.lio.laregion.fr/](https://www.lio.laregion.fr/),Europe/Paris,fr,0806800350,https://www.mestrajets.lio.laregion.fr/,``
+```
+agency\_id,agency\_name,agency\_url,agency\_timezone,agency\_lang,agency\_phone,agency\_fare\_url,agency\_email
+132,"liO Occitanie",[https://www.lio.laregion.fr/](https://www.lio.laregion.fr/),Europe/Paris,fr,0806800350,https://www.mestrajets.lio.laregion.fr/,
+```
 
 ## 4.2 Calendar.txt
 | Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
@@ -131,9 +133,11 @@ Exemple de fichier attendu :
 
 Exemple de fichier attendu :
 
-``service\_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start\_date,end\_date``
+```
+service\_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start\_date,end\_date
 
-``6673,1,1,1,1,1,1,1,20211016,20221231``
+6673,1,1,1,1,1,1,1,20211016,20221231
+```
 
 ## 4.3 calendar_dates.txt
 
@@ -147,13 +151,15 @@ La région Occitanie utilise la méthode recommandée : le fichier calendar\_dat
 
 Exemple de fichier attendu :
 
-``service\_id,date,exception\_type``
+```
+service\_id,date,exception\_type
 
-``73,20211016,2``
+73,20211016,2
 
-``1,20211017,2``
+1,20211017,2
 
-``1,20211018,2``
+1,20211018,2
+```
 
 ## 4.4 routes.txt
 
@@ -174,9 +180,11 @@ Exemple de fichier attendu :
 
 Exemple de fichier attendu :
 
-``route\_id,agency\_id,route\_short\_name,route\_long\_name,route\_desc,route\_type,route\_url,route\_color,route\_text\_color``
+```
+route\_id,agency\_id,route\_short\_name,route\_long\_name,route\_desc,route\_type,route\_url,route\_color,route\_text\_color
 
-``881,1,"881","LALBENQUE - CAHORS","",3,,B656A0,000000,0,0``
+881,1,"881","LALBENQUE - CAHORS","",3,,B656A0,000000,0,0
+```
 
 ## 4.5 shapes.txt
 
@@ -190,9 +198,11 @@ Exemple de fichier attendu :
 
 Exemple de fichier attendu :
 
-``shape\_id,shape\_pt\_lat,shape\_pt\_lon,shape\_pt\_sequence, shape\_dist\_traveled``
+```
+shape\_id,shape\_pt\_lat,shape\_pt\_lon,shape\_pt\_sequence, shape\_dist\_traveled
 
-``881A01,44.449608,1.433413,1,0``
+881A01,44.449608,1.433413,1,0
+```
 
 ## 4.6 stop_times.txt
 
@@ -213,9 +223,11 @@ Exemple de fichier attendu :
 
 Exemple de fichier attendu :
 
-``trip_id,arrival_time,departure_time,stop_id,stop_sequence,stop_headsign,pickup_type,drop_off_type,shape_dist_traveled,timepoint``
+```
+trip_id,arrival_time,departure_time,stop_id,stop_sequence,stop_headsign,pickup_type,drop_off_type,shape_dist_traveled,timepoint
 
-``881-A-09:35,06:40:00,06:40:00,4600804,1,,0,0,,,1.8,0``
+881-A-09:35,06:40:00,06:40:00,4600804,1,,0,0,,,1.8,0
+```
 
 ## 4.7 stops.txt
 
@@ -240,11 +252,13 @@ Il existe une option permettant de faire l'association d'un Point d'arrêt physi
 
 Exemple sortie attendue :
 
-``stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,location_type,parent_station,stop_timezone,wheelchair_boarding``
+```
+stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,location_type,parent_station,stop_timezone,wheelchair_boarding
 
-``46S00370,,"LALBENQUE - Place de la bascule","",0.0,0.0,,,1,,,0``
+46S00370,,"LALBENQUE - Place de la bascule","",0.0,0.0,,,1,,,0
 
-``4600370,,"LALBENQUE - Place de la bascule","",0.0,0.0,,,0,S4600370,,1``
+4600370,,"LALBENQUE - Place de la bascule","",0.0,0.0,,,0,S4600370,,1
+```
 
 ## 4.8  trips.txt
 
@@ -263,13 +277,15 @@ Exemple sortie attendue :
 
 Exemple sortie attendue :
 
-``route_id,service_id,trip_id,trip_headsign,trip_short_name,direction_id,block_id,shape_id,wheelchair_accessible,bikes_allowed``
+```
+route_id,service_id,trip_id,trip_headsign,trip_short_name,direction_id,block_id,shape_id,wheelchair_accessible,bikes_allowed
 
-``881,5,xxxxxxxx,"Varaire - Cahors",,0,, 881-A1-09:35,0,0``
+881,5,xxxxxxxx,"Varaire - Cahors",,0,, 881-A1-09:35,0,0
 
-``881,6,xxxxxxxx, "Varaire - Cahors",,0,, 881-A1-09:35-1,0,0``
+881,6,xxxxxxxx, "Varaire - Cahors",,0,, 881-A1-09:35-1,0,0
 
-``881,6,xxxxxxxx, " Cahors - Varaire",,0,, 881-R3-15:22,0,0``
+881,6,xxxxxxxx, " Cahors - Varaire",,0,, 881-R3-15:22,0,0
+```
 
 ## 4.9 fare_attributes.txt
 
@@ -285,10 +301,11 @@ Exemple sortie attendue :
 
 Exemple sortie attendue :
 
-``fare_id,price,currency_type,payment_method,transfers,agency_id,transfer_duration``
-``ticket un voyage 2 euros »,2,EUR,0,,166,7200``
-
-``abonnement 31 jours,40,EUR,165,,1,``
+```
+fare_id,price,currency_type,payment_method,transfers,agency_id,transfer_duration
+ticket un voyage 2 euros »,2,EUR,0,,166,7200
+abonnement 31 jours,40,EUR,165,,1,
+```
 
 ## 4.10 fare_rules.txt
 
@@ -302,19 +319,21 @@ Exemple sortie attendue :
 
 Exemple sortie attendue :
 
-``fare_id,route_id,origin_id,destination_id``
+```
+fare_id,route_id,origin_id,destination_id
 
-``Ticket 1 trajet »,906,,``
+Ticket 1 trajet »,906,,
 
-``Ticket 1 trajet »,511,,``
+Ticket 1 trajet »,511,,
 
-``abonnement 1 zone »,318,311,311``
+abonnement 1 zone »,318,311,311
 
-``abonnement 1 zone »,318,312,312``
+abonnement 1 zone »,318,312,312
 
-``abonnement 2 zones »,318,311,312``
+abonnement 2 zones »,318,311,312
 
-``abonnement 2 zones »,318,312,311``
+abonnement 2 zones »,318,312,311
+```
 
 ## 4.11 transfers.txt
 
@@ -329,11 +348,13 @@ Exemple sortie attendue :
 
 Exemple sortie attendue :
 
-``from_stop_id,to_stop_id,from_route_id,to_route_id,transfer_type,min_transfer_time``
+```
+from_stop_id,to_stop_id,from_route_id,to_route_id,transfer_type,min_transfer_time
 
-``S04347,S04347,555,,0,``
+S04347,S04347,555,,0,
 
-``S01135,S01135,,,3,``
+S01135,S01135,,,3,
+```
 
 Note : les champs d'extension du GTFS de base _from_trip_id et to_trip_id_ sont également possibles dans _transfert.txt.
 
