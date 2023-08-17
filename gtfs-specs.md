@@ -42,6 +42,7 @@ C’est un fichier compressé contenant les fichiers texte suivant :
 -	stop_times.txt
 -	stops.txt
 -	trips.txt
+
 Les fichiers facultatifs suivant ne sont pas produits actuellement :
 -	frequencies.txt : sans objet pour la Région
 -	pathways.txt : sans objet pour la Région
@@ -121,12 +122,12 @@ agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency
 | Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
 | service_id | Obligatoire | Définit de façon unique les dates auxquelles le service est disponible pour un ou plusieurs itinéraires. Chaque valeur du champ service_id peut apparaître au maximum une fois dans un fichier calendar.txt. | préfixe avec code SRM [1..99] + Identifiant de série unique comprenant des caractères alphanumériques et des caractères spéciaux |
-| monday | Obligatoire | Indique si le service est proposé tous les lundis de la plage de dates spécifiée par les champs start_date et end_date. Sachez que vous pouvez répertorier des exceptions pour des dates particulières dans le fichier [calendar\_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt). Les options suivantes sont acceptées : <ul><li>1 : le service est disponible tous les lundis de la plage de dates.</li><li>0 : le service n'est pas disponible les lundis de la plage de dates.</li></ul>  | 1 ou 0 |
+| monday | Obligatoire | Indique si le service est proposé tous les lundis de la plage de dates spécifiée par les champs start_date et end_date. Sachez que vous pouvez répertorier des exceptions pour des dates particulières dans le fichier [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt). Les options suivantes sont acceptées : <ul><li>1 : le service est disponible tous les lundis de la plage de dates.</li><li>0 : le service n'est pas disponible les lundis de la plage de dates.</li></ul>  | 1 ou 0 |
 | tuesday | Obligatoire | Fonctionne comme le champ monday, mais pour les mardis | 1 ou 0 |
 | wednesday | Obligatoire | Fonctionne comme le champ monday, mais pour les mercredis | 1 ou 0 |
 | thursday | Obligatoire | Fonctionne comme le champ monday, mais pour les jeudis | 1 ou 0 |
 | friday | Obligatoire | Fonctionne comme le champ monday, mais pour les vendredis | 1 ou 0 |
-| saturday | _Obligatoire | Fonctionne comme le champ monday, mais pour les samedis | 1 ou 0 |
+| saturday | Obligatoire | Fonctionne comme le champ monday, mais pour les samedis | 1 ou 0 |
 | sunday | Obligatoire | Fonctionne comme le champ monday, mais pour les dimanches | 1 ou 0 |
 | start_date | Obligatoire | Date de début du service_ | Définir manuellement les dates de validités de l'export dans l'outil de gestion du référentiel.Format : [YYYYMMDD] |
 | end_date | Obligatoire | Date de fin du service (date incluse dans la période de service) | Définir manuellement les dates de validités de l'export dans l'outils de gestion du référentiel.Format : [YYYYMMDD] |
@@ -145,9 +146,9 @@ La région Occitanie utilise la méthode recommandée : le fichier calendar_date
 
 | Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
-| service_id | Obligatoire | Définit les dates auxquelles le service est exceptionnellement disponible pour un ou plusieurs itinéraires. Chaque paire (service_id, date) ne peut apparaître qu'une seule fois dans le fichier [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) si vous utilisez conjointement [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt) et [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt). Si la même valeur service_id apparaît dans les fichiers [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt) et [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt), les informations contenues dans le fichier [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) modifient celles indiquées pour le service dans le fichier [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt). | = Calendar.txt\_service\_id |
+| service_id | Obligatoire | Définit les dates auxquelles le service est exceptionnellement disponible pour un ou plusieurs itinéraires. Chaque paire (service_id, date) ne peut apparaître qu'une seule fois dans le fichier [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) si vous utilisez conjointement [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt) et [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt). Si la même valeur service_id apparaît dans les fichiers [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt) et [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt), les informations contenues dans le fichier [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) modifient celles indiquées pour le service dans le fichier [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt). | = Calendar.txt_service\_id |
 | date | Obligatoire | Date à laquelle le service proposé est différent du service standard. | YYYMMDD |
-| exception\_type | Obligatoire | Indique si le service est disponible à la date spécifiée dans le champ date. Les options suivantes sont acceptées :<ul><li> 1 : le service a été ajouté pour la date spécifiée.</li><li>2 : le service a été supprimé pour la date spécifiée</li></ul> Prenons l'exemple d'un itinéraire qui propose un ensemble de trajets les jours fériés et un autre ensemble de trajets tous les autres jours. Vous pourriez alors définir un champ service_id correspondant aux horaires de service standards et un autre champ service_id correspondant aux horaires pendant les jours fériés. Le fichier [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) sera utilisé pour ajouter un jour férié particulier au service_id des jours fériés et supprimer celui-ci du service_id des horaires habituels. | 1 ou 2 En contexte régional à ce jour il n'y a que des exceptions de type 2 |
+| exception_type | Obligatoire | Indique si le service est disponible à la date spécifiée dans le champ date. Les options suivantes sont acceptées :<ul><li> 1 : le service a été ajouté pour la date spécifiée.</li><li>2 : le service a été supprimé pour la date spécifiée</li></ul> Prenons l'exemple d'un itinéraire qui propose un ensemble de trajets les jours fériés et un autre ensemble de trajets tous les autres jours. Vous pourriez alors définir un champ service_id correspondant aux horaires de service standards et un autre champ service_id correspondant aux horaires pendant les jours fériés. Le fichier [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) sera utilisé pour ajouter un jour férié particulier au service_id des jours fériés et supprimer celui-ci du service_id des horaires habituels. | 1 ou 2 En contexte régional à ce jour il n'y a que des exceptions de type 2 |
 
 Exemple de fichier attendu :
 
@@ -178,7 +179,7 @@ service_id,date,exception_type
 Exemple de fichier attendu :
 
 ```
-route\_id,agency\_id,route\_short\_name,route\_long\_name,route\_desc,route\_type,route\_url,route\_color,route\_text\_color
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_url,route_color,route_text_color
 881,1,"881","LALBENQUE - CAHORS","",3,,B656A0,000000,0,0
 ```
 
@@ -187,15 +188,15 @@ route\_id,agency\_id,route\_short\_name,route\_long\_name,route\_desc,route\_typ
 | Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
 | shape_id | Obligatoire | Identifie un tracé | Concaténation route_short_name et code itinéraire Axx ou Rxx |
-| shape_pt_lat | Obligatoire | Latitude d'un point du tracé | = stops.txt\_stop\_lat |
-| shape_pt_lon | Obligatoire | Longitude d'un point du tracé | = stops.txt\_stop\_lon |
-| shape_pt_sequence | Obligatoire | Séquence selon laquelle les points du tracé sont reliés les uns aux autres pour former le tracé. | = stop_time.txt_stop\_sequence |
+| shape_pt_lat | Obligatoire | Latitude d'un point du tracé | = stops.txt_stop_lat |
+| shape_pt_lon | Obligatoire | Longitude d'un point du tracé | = stops.txt_stop_lon |
+| shape_pt_sequence | Obligatoire | Séquence selon laquelle les points du tracé sont reliés les uns aux autres pour former le tracé. | = stop_time.txt_stop_sequence |
 | shape_dist_traveled | Facultatif | Distance réelle parcourue le long du tracé entre le premier point du tracé jusqu'à celui spécifié dans cet enregistrement | Km en décimal selon calcul du tracé effectué sur un référentiel routier par map maching |
 
 Exemple de fichier attendu :
 
 ```
-shape\_id,shape\_pt\_lat,shape\_pt\_lon,shape\_pt\_sequence, shape\_dist\_traveled
+shape_id,shape_pt_lat,shape_pt_lon,shape_pt_sequence, shape_dist_traveled
 881A01,44.449608,1.433413,1,0
 ```
 
