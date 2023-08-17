@@ -54,5 +54,17 @@ Nouvelle Aquitaine | FR-NAC:XXX
 Auvergne-Rhône-Alpes | FR-ARA:XXX
 Catalogne | ES-CT
 
+# 2. stops.zone_id
 
+Certains réseaux disposent de zones qui doivent par conséquents être codifier mais au niveau régional.
 
+Proposition : 
+
+On prend l'agency_id normalisé et on ajoute sur trois chiffres le codage des zones. Ainsi, si plusieurs réseaux ont une zone 1 et une zone 2, elles seront bien distinctes dans le plan de zonage commun en Région.
+
+Exemple : 
+
+TISSEO : FR-OCC:TLS:001; FR-OCC:TLS:002
+Ales'Y : FR-OCC:SMA:001; FR-OCC:SMA:002; FR-OCC:SMA:003
+
+L'unicité des zones est conservée.
