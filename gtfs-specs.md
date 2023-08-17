@@ -108,14 +108,14 @@ Nom normé GTFS | Au sens de la norme GTFS | Celle de la norme GTFS | <ul><li>Si
 | agency_timezone | Obligatoire | Fuseau horaire de la zone où se trouve l'agence de transports en commun. | Europe/Paris |
 | agency_lang | Facultatif | Langue principale utilisée par cette agence de transports en commun. | fr |
 | agency_phone | Facultatif | Numéro de téléphone de l'agence spécifiée. | 0806800350 |
-| agency_fare_url | Facultatif | URL d'une page Web qui permet à un usager d'acheter des tickets ou d'autres titres de transport en ligne auprès de cette agence | https://www.mestrajets.lio.laregion.fr/ |
+| agency_fare_url | Facultatif | URL d'une page Web qui permet à un usager d'acheter des tickets ou d'autres titres de transport en ligne auprès de cette agence | https://www.lio-occitanie.fr/ |
 | agency_email | Facultatif | Adresse e-mail consultée régulièrement par le service client de l'agence. Cette adresse e-mail doit constituer un point de contact via lequel les usagers des transports en commun peuvent contacter un conseiller clientèle de l'agence. | Vide |
 
 Exemple de fichier attendu :
 
 ```
 agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency_fare_url,agency_email
-132,"liO Occitanie",[https://www.lio.laregion.fr/](https://www.lio-occitanie.fr/),Europe/Paris,fr,0806800350,https://www.mestrajets.lio.laregion.fr/,
+132,"liO Occitanie",[https://www.lio.laregion.fr/](https://www.lio-occitanie.fr/),Europe/Paris,fr,0806800350,https://www.lio-occitanie.fr/,
 ```
 
 ## 4.2 Calendar.txt
