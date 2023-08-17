@@ -17,6 +17,7 @@ La valeur ``agency_name`` est exposé au public, il semble logique d'injecter da
 
 Le caractère séparateur entre le code ISO et le code AO est le double point.
 
+## 1.1 AOMU
 
 Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id | proposition agency_name
 -- | -- | -- | -- | -- | --
@@ -45,7 +46,9 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 81 - Tarn | CA de l'Albigeois (C2A) | 4 | Grand Albigeois_Périurbain | FR-OCC:C2A | libéA
 82 -   Tarn-et-Garonne | CA Grand Montauban | non fourni | SEMTM | FR-OCC:GDMO | TM
 
-Pour les réseaux voisins de l'Occitanie, on code également à partir de cette norme ISO, soit : 
+## 1.2 Réseaux voisins de l'Occitanie
+
+On code également à partir de cette norme ISO, soit : 
 
 Régions | Code
 -- | --
@@ -53,6 +56,11 @@ PACA | FR-PAC:XXX
 Nouvelle Aquitaine | FR-NAC:XXX
 Auvergne-Rhône-Alpes | FR-ARA:XXX
 Catalogne | ES-CT
+
+## 1.3 Réseau liO
+
+
+
 
 # 2. stops.zone_id
 
