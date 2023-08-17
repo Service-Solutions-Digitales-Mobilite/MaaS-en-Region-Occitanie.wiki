@@ -3,7 +3,7 @@ Jeux de données collecté depuis transport.data.gouv.fr le 25 avril 2023
 # 1. Synthèse 
 
 |  | Nb de Lignes (routes) | Nb de PA | Nb de courses (trips)
--- | -- | -- | --
+-- | --: | --: | --:
 Σ | 739 | 18 166 | 116 848
 Σ 4big | 424 | 9 790 | 95 397
 % 4big | 57,37% | 53,89% | 81,64%
