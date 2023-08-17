@@ -101,63 +101,60 @@ Nom normé GTFS | Au sens de la norme GTFS | Au sens de la norme GTFS | <ul><li>
 
 | Nom du champ | Obligatoire/Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
-| agency\_id | Obligatoire | Indique la marque du réseau de transports en commun (souvent identique au nom de l'agence). | <ul><li>Lignes régulières : « 1XX » pour tous les SRM et la SPL81</li><li>SATPS : « 2XX » pour tous les SRM et la FEDERTEEP</li><li>nota : XX étant le numéro du secteur liO (département) exception : « 18 » pour Hérault transport |
-| agency\_name | Obligatoire | Nom complet de l'agence de transports en commun | LR ou SATPS : « liO Occitanie »« Hérault transport » pour le 34 |
-| agency\_url | Obligatoire | URL de l'agence de transports en commun | https://www.lio.laregion.fr/ |
-| agency\_timezone | Obligatoire | Fuseau horaire de la zone où se trouve l'agence de transports en commun. | Europe/Paris |
-| agency\_lang | Facultatif | Langue principale utilisée par cette agence de transports en commun. | fr |
-| agency\_phone | Facultatif | Numéro de téléphone de l'agence spécifiée. | 0806800350 |
-| agency\_fare\_url | Facultatif | URL d'une page Web qui permet à un usager d'acheter des tickets ou d'autres titres de transport en ligne auprès de cette agence | https://www.mestrajets.lio.laregion.fr/ |
-| agency\_email | Facultatif | Adresse e-mail consultée régulièrement par le service client de l'agence. Cette adresse e-mail doit constituer un point de contact via lequel les usagers des transports en commun peuvent contacter un conseiller clientèle de l'agence. | Vide |
+| agency_id | Obligatoire | Indique la marque du réseau de transports en commun (souvent identique au nom de l'agence). | <ul><li>Lignes régulières : « 1XX » pour tous les SRM et la SPL81</li><li>SATPS : « 2XX » pour tous les SRM et la FEDERTEEP</li><li>nota : XX étant le numéro du secteur liO (département) exception : « 18 » pour Hérault transport |
+| agency_name | Obligatoire | Nom complet de l'agence de transports en commun | LR ou SATPS : « liO Occitanie »« Hérault transport » pour le 34 |
+| agency_url | Obligatoire | URL de l'agence de transports en commun | https://www.lio.laregion.fr/ |
+| agency_timezone | Obligatoire | Fuseau horaire de la zone où se trouve l'agence de transports en commun. | Europe/Paris |
+| agency_lang | Facultatif | Langue principale utilisée par cette agence de transports en commun. | fr |
+| agency_phone | Facultatif | Numéro de téléphone de l'agence spécifiée. | 0806800350 |
+| agency_fare_url | Facultatif | URL d'une page Web qui permet à un usager d'acheter des tickets ou d'autres titres de transport en ligne auprès de cette agence | https://www.mestrajets.lio.laregion.fr/ |
+| agency_email | Facultatif | Adresse e-mail consultée régulièrement par le service client de l'agence. Cette adresse e-mail doit constituer un point de contact via lequel les usagers des transports en commun peuvent contacter un conseiller clientèle de l'agence. | Vide |
 
 Exemple de fichier attendu :
 
 ```
-agency\_id,agency\_name,agency\_url,agency\_timezone,agency\_lang,agency\_phone,agency\_fare\_url,agency\_email
+agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency_fare_url,agency_email
 132,"liO Occitanie",[https://www.lio.laregion.fr/](https://www.lio.laregion.fr/),Europe/Paris,fr,0806800350,https://www.mestrajets.lio.laregion.fr/,
 ```
 
 ## 4.2 Calendar.txt
 | Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
-| service_id | Obligatoire | Définit de façon unique les dates auxquelles le service est disponible pour un ou plusieurs itinéraires. Chaque valeur du champ service\_id peut apparaître au maximum une fois dans un fichier calendar.txt. | préfixe avec code SRM [1..99] + Identifiant de série unique comprenant des caractères alphanumériques et des caractères spéciaux |
-| monday | Obligatoire | Indique si le service est proposé tous les lundis de la plage de dates spécifiée par les champs start\_date et end\_date. Sachez que vous pouvez répertorier des exceptions pour des dates particulières dans le fichier [calendar\_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt). Les options suivantes sont acceptées : <ul><li>1 : le service est disponible tous les lundis de la plage de dates.</li><li>0 : le service n'est pas disponible les lundis de la plage de dates.</li></ul>  | 1 ou 0 |
-| tuesday | _Obligatoire_ | _Fonctionne comme le champ monday, mais pour les mardis_ | 1 ou 0 |
-| wednesday | _Obligatoire_ | _Fonctionne comme le champ monday, mais pour les mardis_ | 1 ou 0 |
-| thursday | _Obligatoire_ | _Fonctionne comme le champ monday, mais pour les mardis_ | 1 ou 0 |
-| friday | _Obligatoire_ | _Fonctionne comme le champ monday, mais pour les mardis_ | 1 ou 0 |
-| saturday | _Obligatoire_ | _Fonctionne comme le champ monday, mais pour les mardis_ | 1 ou 0 |
-| sunday | _Obligatoire_ | _Fonctionne comme le champ monday, mais pour les mardis_ | 1 ou 0 |
-| start\_date | _Obligatoire_ | _Date de début du service_ | Définir manuellement les dates de validités de l'export dans l'outil de gestion du référentiel.Format : [YYYYMMDD] |
-| end\_date | _Obligatoire_ | _Date de fin du service (date incluse dans la période de service)_ | Définir manuellement les dates de validités de l'export dans l'outils de gestion du référentiel.Format : [YYYYMMDD] |
+| service_id | Obligatoire | Définit de façon unique les dates auxquelles le service est disponible pour un ou plusieurs itinéraires. Chaque valeur du champ service_id peut apparaître au maximum une fois dans un fichier calendar.txt. | préfixe avec code SRM [1..99] + Identifiant de série unique comprenant des caractères alphanumériques et des caractères spéciaux |
+| monday | Obligatoire | Indique si le service est proposé tous les lundis de la plage de dates spécifiée par les champs start_date et end_date. Sachez que vous pouvez répertorier des exceptions pour des dates particulières dans le fichier [calendar\_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt). Les options suivantes sont acceptées : <ul><li>1 : le service est disponible tous les lundis de la plage de dates.</li><li>0 : le service n'est pas disponible les lundis de la plage de dates.</li></ul>  | 1 ou 0 |
+| tuesday | Obligatoire | Fonctionne comme le champ monday, mais pour les mardis | 1 ou 0 |
+| wednesday | Obligatoire | Fonctionne comme le champ monday, mais pour les mercredis | 1 ou 0 |
+| thursday | Obligatoire | Fonctionne comme le champ monday, mais pour les jeudis | 1 ou 0 |
+| friday | Obligatoire | Fonctionne comme le champ monday, mais pour les vendredis | 1 ou 0 |
+| saturday | _Obligatoire | Fonctionne comme le champ monday, mais pour les samedis | 1 ou 0 |
+| sunday | Obligatoire | Fonctionne comme le champ monday, mais pour les dimanches | 1 ou 0 |
+| start_date | Obligatoire | Date de début du service_ | Définir manuellement les dates de validités de l'export dans l'outil de gestion du référentiel.Format : [YYYYMMDD] |
+| end_date | Obligatoire | Date de fin du service (date incluse dans la période de service) | Définir manuellement les dates de validités de l'export dans l'outils de gestion du référentiel.Format : [YYYYMMDD] |
 
 Exemple de fichier attendu :
 
 ```
-service\_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start\_date,end\_date
+service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
 
 6673,1,1,1,1,1,1,1,20211016,20221231
 ```
 
 ## 4.3 calendar_dates.txt
 
-La région Occitanie utilise la méthode recommandée : le fichier calendar\_dates.txt est produit conjointement au fichier [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt) pour créer des exceptions aux formats de service par défaut définis dans le fichier [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt).
+La région Occitanie utilise la méthode recommandée : le fichier calendar_dates.txt est produit conjointement au fichier [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt) pour créer des exceptions aux formats de service par défaut définis dans le fichier [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt).
 
 | Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
-| service_id | _Obligatoire_ | _Définit les dates auxquelles le service est exceptionnellement disponible pour un ou plusieurs itinéraires. Chaque paire (service_id, date) ne peut apparaître qu'une seule fois dans le fichier [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) si vous utilisez conjointement [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt) et [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt). Si la même valeur service\_id apparaît dans les fichiers [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt) et [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt), les informations contenues dans le fichier [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) modifient celles indiquées pour le service dans le fichier [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt). | = Calendar.txt\_service\_id |
+| service_id | Obligatoire | Définit les dates auxquelles le service est exceptionnellement disponible pour un ou plusieurs itinéraires. Chaque paire (service_id, date) ne peut apparaître qu'une seule fois dans le fichier [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) si vous utilisez conjointement [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt) et [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt). Si la même valeur service_id apparaît dans les fichiers [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt) et [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt), les informations contenues dans le fichier [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) modifient celles indiquées pour le service dans le fichier [calendar.txt](https://developers.google.com/transit/gtfs/reference/#calendartxt). | = Calendar.txt\_service\_id |
 | date | Obligatoire | Date à laquelle le service proposé est différent du service standard. | YYYMMDD |
 | exception\_type | Obligatoire | Indique si le service est disponible à la date spécifiée dans le champ date. Les options suivantes sont acceptées :<ul><li> 1 : le service a été ajouté pour la date spécifiée.</li><li>2 : le service a été supprimé pour la date spécifiée</li></ul> Prenons l'exemple d'un itinéraire qui propose un ensemble de trajets les jours fériés et un autre ensemble de trajets tous les autres jours. Vous pourriez alors définir un champ service_id correspondant aux horaires de service standards et un autre champ service_id correspondant aux horaires pendant les jours fériés. Le fichier [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt) sera utilisé pour ajouter un jour férié particulier au service_id des jours fériés et supprimer celui-ci du service_id des horaires habituels. | 1 ou 2 En contexte régional à ce jour il n'y a que des exceptions de type 2 |
 
 Exemple de fichier attendu :
 
 ```
-service\_id,date,exception\_type
-
+service_id,date,exception_type
 73,20211016,2
-
 1,20211017,2
-
 1,20211018,2
 ```
 
@@ -166,7 +163,7 @@ service\_id,date,exception\_type
 | Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
 | route_id | Obligatoire | Définit un itinéraire (Ligne ou Service au sens Région) | Code ligne [1..99999] |
-| agency_id | Obligatoire | Agence pour l'itinéraire spécifié. Ce champ est obligatoire si le fichier [agency.txt](https://developers.google.com/transit/gtfs/reference/#agencytxt) de l'ensemble de données inclut des itinéraires proposés par plusieurs agences. Autrement, il est facultatif | = agency.txt\_agency_id |
+| agency_id | Obligatoire | Agence pour l'itinéraire spécifié. Ce champ est obligatoire si le fichier [agency.txt](https://developers.google.com/transit/gtfs/reference/#agencytxt) de l'ensemble de données inclut des itinéraires proposés par plusieurs agences. Autrement, il est facultatif | = agency.txt_agency_id |
 | route_short_name | Obligatoire | Version courte du nom d'un itinéraire. Il s'agit généralement d'un identifiant court, abstrait, comme "32", "100X" ou "vert", que les usagers utilisent pour identifier un itinéraire, sans donner d'indications sur les lieux desservis. Vous devez renseigner soit route_short_name, soit route_long_name, soit ces deux champs. | = route_id |
 | route_long_name | Obligatoire | Le nom complet d'un itinéraire. Ce nom est généralement plus descriptif que la version courte indiquée dans le champ route_short_name. Il inclut souvent la destination ou le terminus de l'itinéraire. Vous devez renseigner soit route_short_name, soit route_long_name, soit ces deux champs. | « nom commercial de la ligne » (nom de communes séparés par des tirets entourés d'espaces) |
 | route_desc | Facultatif | Description d'un itinéraire. Les informations fournies doivent être utiles et de qualité. Ne vous contentez pas de répéter le nom de l'itinéraire. | vide |
@@ -182,7 +179,6 @@ Exemple de fichier attendu :
 
 ```
 route\_id,agency\_id,route\_short\_name,route\_long\_name,route\_desc,route\_type,route\_url,route\_color,route\_text\_color
-
 881,1,"881","LALBENQUE - CAHORS","",3,,B656A0,000000,0,0
 ```
 
@@ -200,7 +196,6 @@ Exemple de fichier attendu :
 
 ```
 shape\_id,shape\_pt\_lat,shape\_pt\_lon,shape\_pt\_sequence, shape\_dist\_traveled
-
 881A01,44.449608,1.433413,1,0
 ```
 
@@ -225,7 +220,6 @@ Exemple de fichier attendu :
 
 ```
 trip_id,arrival_time,departure_time,stop_id,stop_sequence,stop_headsign,pickup_type,drop_off_type,shape_dist_traveled,timepoint
-
 881-A-09:35,06:40:00,06:40:00,4600804,1,,0,0,,,1.8,0
 ```
 
@@ -254,9 +248,7 @@ Exemple sortie attendue :
 
 ```
 stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,location_type,parent_station,stop_timezone,wheelchair_boarding
-
 46S00370,,"LALBENQUE - Place de la bascule","",0.0,0.0,,,1,,,0
-
 4600370,,"LALBENQUE - Place de la bascule","",0.0,0.0,,,0,S4600370,,1
 ```
 
@@ -279,11 +271,8 @@ Exemple sortie attendue :
 
 ```
 route_id,service_id,trip_id,trip_headsign,trip_short_name,direction_id,block_id,shape_id,wheelchair_accessible,bikes_allowed
-
 881,5,xxxxxxxx,"Varaire - Cahors",,0,, 881-A1-09:35,0,0
-
 881,6,xxxxxxxx, "Varaire - Cahors",,0,, 881-A1-09:35-1,0,0
-
 881,6,xxxxxxxx, " Cahors - Varaire",,0,, 881-R3-15:22,0,0
 ```
 
@@ -321,17 +310,11 @@ Exemple sortie attendue :
 
 ```
 fare_id,route_id,origin_id,destination_id
-
 Ticket 1 trajet »,906,,
-
 Ticket 1 trajet »,511,,
-
 abonnement 1 zone »,318,311,311
-
 abonnement 1 zone »,318,312,312
-
 abonnement 2 zones »,318,311,312
-
 abonnement 2 zones »,318,312,311
 ```
 
@@ -350,9 +333,7 @@ Exemple sortie attendue :
 
 ```
 from_stop_id,to_stop_id,from_route_id,to_route_id,transfer_type,min_transfer_time
-
 S04347,S04347,555,,0,
-
 S01135,S01135,,,3,
 ```
 
