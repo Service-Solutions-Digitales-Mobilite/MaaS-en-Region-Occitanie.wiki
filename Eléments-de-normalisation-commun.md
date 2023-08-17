@@ -96,6 +96,7 @@ TS = Transports Scolaires
 
 # 2. stops.zone_id
 
+## 2.1 Zones locales (urbaines/périurbaines)
 Certains réseaux disposent de zones qui doivent par conséquent être codifiées mais en conservant le zonage local tout en garantissant l'unicité des zones au niveau régional.
 
 Proposition : 
@@ -112,3 +113,9 @@ Ales'Y : ``FR-OCC:SMA:001; FR-OCC:SMA:002; FR-OCC:SMA:003``
 Le zéro n'est pas significatif.
 
 L'identité et l'unicité des zones sont conservées.
+
+## 2.2 Zone générique régionale
+
+Si le besoin d'une zone générique hors zones locale est avéré, cette zone sera codée ainsi : 
+
+``FR-OCC:OCC:999``
