@@ -13,7 +13,7 @@ Le contexte de réutilisation du référentiel est celui d’échanges M2M. Dans
 La Région génère des GTFS aux usages suivants : 
 ## 1.1.	Information aux voyageurs
 -	Alimenter l’appli mobile liO, information aux voyageurs, calculateur d’itinéraire
--	Alimenter la solution MOBILINOV de génération automatique de Fiches Horaires et fiches poteaux
+-	Alimenter la solution MOBILINOV (société ESOPE) de génération automatique de Fiches Horaires et fiches poteaux
 -	Alimenter l’info voyageur des panneaux d’affichage multimodaux en gares SNCF
 -	Alimenter SNCF V
 
@@ -81,7 +81,7 @@ La liste des codes transporteurs est fournie à part dans un fichier exp_std.csv
 ```
 Libellé transporteur;Code transporteur
 Régie régionale des transports;2
-Vectalia transport interurbain;7
+Transporteur interurbain abc;7
 ```
 
 UBI demande 2 flux distincts pour 2Place et 2School
