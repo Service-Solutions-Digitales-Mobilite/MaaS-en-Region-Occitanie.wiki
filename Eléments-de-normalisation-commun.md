@@ -102,20 +102,12 @@ TS = Transports Scolaires
 
 TAD : Transport à la demande
 
-1xx = sous-réseau de Ligne Régulières
+* 1xx = sous-réseau de Ligne Régulières
 
-2xx = sous réseau de SATPS
+* 2xx = sous réseau de SATPS
 
-3xx = sous-réseau de TAD (pour usage futur)
+* 3xx = sous-réseau de TAD (pour usage futur)
 
-
-Alternative possible, pertinence à établir : 
-
-agency_id liO actuel | agency_name | agency_id liO futur
--- | -- | --
-109 | liO Occitanie 09 | FR-OCC:FR-09:109
-209 | liO Occitanie 09 TS | FR-OCC:FR-09:209
-xxx | liO Occitanie xx | | xxx
 
 # 2. stops.zone_id
 
