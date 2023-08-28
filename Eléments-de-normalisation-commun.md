@@ -53,9 +53,12 @@ On code également à partir de cette norme ISO, soit :
 Régions | Code
 -- | --
 PACA | FR-PAC:XXX
-Nouvelle Aquitaine | FR-NAC:XXX
-Auvergne-Rhône-Alpes | FR-ARA:XXX
-Catalogne | ES-CT
+Nouvelle Aquitaine | FR-NAC:XXXX
+Auvergne-Rhône-Alpes | FR-ARA:XXXX
+Catalogne | ES-CT:XXXX
+
+Ici XXXX permet de définir des entités sous-régionales, chaque Région fournie sa nomenclature.
+En l'absence d'entité sous-régionales, on code XXXX=0000
 
 ## 1.3 Réseau liO
 
