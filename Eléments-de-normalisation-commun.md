@@ -68,34 +68,54 @@ La Région devra évoluer :
 
 agency_id liO actuel | agency_name | agency_id liO futur
 -- | -- | --
-109 | liO Occitanie 09 | FR-OCC:FR-09:109
-209 | liO Occitanie 09 TS | FR-OCC:FR-09:209
-111 | liO Occitanie 11 | FR-OCC:FR-11:111
-211 | liO Occitanie 11 TS | FR-OCC:FR-11:211
-212 | liO Occitanie 12 | FR-OCC:FR-12:212
-212 | liO Occitanie 12 TS | FR-OCC:FR-12:212
-130 | liO Occitanie 30 | FR-OCC:FR-30:130
-230 | liO Occitanie 30 TS | FR-OCC:FR-30:230
-131 | liO Occitanie 31 | FR-OCC:FR-31:131
-231 | liO Occitanie 31 TS | FR-OCC:FR-31:231
-132 | liO Occitanie 32 | FR-OCC:FR-32:132
-232 | liO Occitanie 32 TS | FR-OCC:FR-32:232
-134 | liO Occitanie 34 | FR-OCC:FR-34:134
-234 | liO Occitanie 34 TS | FR-OCC:FR-34:234
-146 | liO Occitanie 46 | FR-OCC:FR-46:146
-246 | liO Occitanie 46 TS | FR-OCC:FR-46:246
-148 | liO Occitanie 48 | FR-OCC:FR-48:148
-248 | liO Occitanie 48 TS | FR-OCC:FR-48:248
-165 | liO Occitanie 65 | FR-OCC:FR-65:165
-265 | liO Occitanie 65 TS | FR-OCC:FR-65:265
-166 | liO Occitanie 66 | FR-OCC:FR-66:166
-266 | liO Occitanie 66 TS | FR-OCC:FR-66:266
+109 | liO Occitanie 09 | FR-OCC:FR:109
+209 | liO Occitanie 09 TS | FR-OCC:FR:209
+111 | liO Occitanie 11 | FR-OCC:FR:111
+211 | liO Occitanie 11 TS | FR-OCC:FR:211
+212 | liO Occitanie 12 | FR-OCC:FR:212
+212 | liO Occitanie 12 TS | FR-OCC:FR:212
+130 | liO Occitanie 30 | FR-OCC:FR:130
+230 | liO Occitanie 30 TS | FR-OCC:FR:230
+131 | liO Occitanie 31 | FR-OCC:FR:131
+231 | liO Occitanie 31 TS | FR-OCC:FR:231
+132 | liO Occitanie 32 | FR-OCC:FR:132
+232 | liO Occitanie 32 TS | FR-OCC:FR:232
+134 | liO Occitanie 34 | FR-OCC:FR:134
+234 | liO Occitanie 34 TS | FR-OCC:FR:234
+146 | liO Occitanie 46 | FR-OCC:FR:146
+246 | liO Occitanie 46 TS | FR-OCC:FR:246
+148 | liO Occitanie 48 | FR-OCC:FR:148
+248 | liO Occitanie 48 TS | FR-OCC:FR:248
+165 | liO Occitanie 65 | FR-OCC:FR:165
+265 | liO Occitanie 65 TS | FR-OCC:FR:265
+166 | liO Occitanie 66 | FR-OCC:FR:166
+266 | liO Occitanie 66 TS | FR-OCC:FR:266
 181 | liO Occitanie 81 | FR-OCC:FR-81:181
-281 | liO Occitanie 81 TS | FR-OCC:FR-81:281
-182 | liO Occitanie 82 | FR-OCC:FR-82:182
-282 | liO Occitanie 82 TS | FR-OCC:FR-82:282
+281 | liO Occitanie 81 TS | FR-OCC:FR:281
+n'existe pas | liO Occitanie 81 TAD | FR-OCC:FR:381
+182 | liO Occitanie 82 | FR-OCC:FR:182
+282 | liO Occitanie 82 TS | FR-OCC:FR:282
+
+***
 
 TS = Transports Scolaires
+
+TAD : Transport à la demande
+
+1xx = sous-réseau de Ligne Régulières
+
+2xx = sous réseau de SATPS
+
+3xx = sous-réseau de TAD (pour usage futur)
+
+
+Alternative possible, pertinence à établir : 
+
+agency_id liO actuel | agency_name | agency_id liO futur
+-- | -- | --
+109 | liO Occitanie 09 | FR-OCC:FR-09:109
+209 | liO Occitanie 09 TS | FR-OCC:FR-09:209
+xxx | liO Occitanie xx | | xxx
 
 # 2. stops.zone_id
 
@@ -119,6 +139,6 @@ L'identité et l'unicité des zones sont conservées.
 
 ## 2.2 Zone générique régionale
 
-Si le besoin d'une zone générique hors zones locale est avéré, cette zone sera codée ainsi : 
+Si le besoin d'une zone générique hors zones locales est avéré, cette zone sera codée ainsi : 
 
-``FR-OCC:OCC:999``
+``FR-OCC:OCC:000``
