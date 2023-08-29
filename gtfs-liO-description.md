@@ -281,7 +281,7 @@ route_id,service_id,trip_id,trip_headsign,trip_short_name,direction_id,block_id,
 
 | Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
-| fare_id | Obligatoire | Identifie une classe tarifaire | Nom du titre codifié en alphanumérique et pouvant contenir des Under scores Id_agency| _|type de titre|_|tarif|_|publicSi impossibilité de traiter le fare_extension.txtEx : 1_TU_2_TP pour Trajet unique 2 euros tout public du réseau Lio |
+| fare_id | Obligatoire | Identifie une classe tarifaire | Codifié en alphanumérique. <br/> agency.agency_id_type de titre_tarif_public-cible. <br/> Ex : 132_TU_2_TP =  Ticket Unitaire 2€ tout public du réseau liO [A voir : enlever agency_id de fare_id, quelle pertinence ?] <ul><ol>**Valeurs de type de titre :** <ul><li>TU : Ticket Unitaire</li><li>C10 : Carnet de 10 TU</li><li>PJ : Pass Journée</li><li>PH : Pass Hebdomadaire</li><li>ABOM : Abonnement mensuel</li><li>ABOA : Abonnement Annuel</li></ul> </ol><ol>**Valeurs de public-cible :** <ul><li>TP : Tout public</li><li>J : Jeunes</li><li>ADS : Ayant Droit Social</li><li>A définir</li><li></li></ul> </ol></ul> |
 | price | Obligatoire | Tarif du titre de transport dans la devise spécifiée dans le champ currency_type. | Nombre à décimal non négatif correspondant au montant du titreEn contexte Région le prix est exprimé en TTC |
 | currency_type | Obligatoire | Devise utilisée pour régler le titre de transport. | EUR |
 | payment_method | Obligatoire | Indique à quel moment le titre de transport doit être réglé.<br>/ Les options suivantes sont acceptées :<ul><li>0 : les usagers achètent le titre de transport lorsqu'ils montent à bord.</li><li>1 : les usagers doivent acheter le titre de transport avant de monter à bord.</li></ul> | <ul><li>0 : Pour les titre Unitaire</li><li>1 : Pour les autres titres</li></ul> |
@@ -293,8 +293,8 @@ Exemple sortie attendue :
 
 ```
 fare_id,price,currency_type,payment_method,transfers,agency_id,transfer_duration
-ticket un voyage 2 euros »,2,EUR,0,,166,7200
-abonnement 31 jours,40,EUR,165,,1,
+165_C10,15,EUR,0,,165,7200
+130_ABOM,40,EUR,130,,1,
 ```
 
 ## 4.10 fare_rules.txt
