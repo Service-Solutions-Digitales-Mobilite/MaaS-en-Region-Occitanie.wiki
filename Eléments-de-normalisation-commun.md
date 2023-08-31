@@ -137,4 +137,4 @@ Par défaut en l'absence de zone local on code systématiquement stops.zone_id =
 
 Si le besoin d'une zone générique hors zones locales est avéré, cette zone sera codée ainsi : 
 
-stops.zone_id = ``FR-OCC:OCC:000``
+stops.zone_id = ``FR-OCC:OCC:XXX:000``
