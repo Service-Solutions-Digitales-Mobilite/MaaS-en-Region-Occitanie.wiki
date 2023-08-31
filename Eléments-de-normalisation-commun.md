@@ -57,7 +57,7 @@ Nouvelle Aquitaine | FR-NAC:XXXX
 Auvergne-Rhône-Alpes | FR-ARA:XXXX
 Catalogne | ES-CT:XXXX
 
-Ici XXXX permet de définir des entités sous-régionales, chaque Région fournie sa nomenclature.
+Ici XXXX permet de définir des entités sous-régionales (au sens agency, pas zone), chaque Région fournie sa nomenclature.
 En l'absence d'entité sous-régionales, on code XXXX=0000
 
 [point à valider : le codage des entités sous-régionales se fait-elle sur 3 caractères/digit ou quatres ?]
