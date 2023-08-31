@@ -131,7 +131,7 @@ Le zéro n'est pas significatif.
 
 L'identité et l'unicité des zones sont conservées.
 
-Par défaut en l'absence de zone local on code systématiquement stops.zone_id = ``FR-OCC-XXX-0000``
+Par défaut en l'absence de zone local on code systématiquement stops.zone_id = ``FR-OCC-XXX-000``
 
 ## 2.2 Zone générique régionale
 
