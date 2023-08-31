@@ -52,13 +52,15 @@ On code également à partir de cette norme ISO, soit :
 
 Régions | Code
 -- | --
-PACA | FR-PAC:XXX
+PACA | FR-PAC:XXXX
 Nouvelle Aquitaine | FR-NAC:XXXX
 Auvergne-Rhône-Alpes | FR-ARA:XXXX
 Catalogne | ES-CT:XXXX
 
 Ici XXXX permet de définir des entités sous-régionales, chaque Région fournie sa nomenclature.
 En l'absence d'entité sous-régionales, on code XXXX=0000
+
+[point à valider : le codage des entités sous-régionales se fait-elle sur 3 caractères/digit ou quatres ?]
 
 ## 1.3 Réseau liO
 
@@ -128,6 +130,8 @@ Ales'Y : ``FR-OCC:SMA:001; FR-OCC:SMA:002; FR-OCC:SMA:003``
 Le zéro n'est pas significatif.
 
 L'identité et l'unicité des zones sont conservées.
+
+Par défaut en l'absence de zone local on code systématiquement en ``FR-OCC-XXX-0000``
 
 ## 2.2 Zone générique régionale
 
