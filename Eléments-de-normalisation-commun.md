@@ -123,18 +123,18 @@ Le caractère séparateur est le double point.
 
 Exemple : 
 
-TISSEO : ``FR-OCC:TLS:001; FR-OCC:TLS:002``
+Pour TISSEO : stops.zone_id = ``FR-OCC:TLS:001; FR-OCC:TLS:002``
 
-Ales'Y : ``FR-OCC:SMA:001; FR-OCC:SMA:002; FR-OCC:SMA:003``
+Pour Ales'Y : stops.zone_id = ``FR-OCC:SMA:001; FR-OCC:SMA:002; FR-OCC:SMA:003``
 
 Le zéro n'est pas significatif.
 
 L'identité et l'unicité des zones sont conservées.
 
-Par défaut en l'absence de zone local on code systématiquement en ``FR-OCC-XXX-0000``
+Par défaut en l'absence de zone local on code systématiquement stops.zone_id = ``FR-OCC-XXX-0000``
 
 ## 2.2 Zone générique régionale
 
 Si le besoin d'une zone générique hors zones locales est avéré, cette zone sera codée ainsi : 
 
-``FR-OCC:OCC:000``
+stops.zone_id = ``FR-OCC:OCC:000``
