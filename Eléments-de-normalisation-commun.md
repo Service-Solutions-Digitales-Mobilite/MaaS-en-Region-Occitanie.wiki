@@ -138,3 +138,69 @@ Par défaut en l'absence de zone local on code systématiquement stops.zone_id =
 Si le besoin d'une zone générique hors zones locales est avéré, cette zone sera codée ainsi : 
 
 stops.zone_id = ``FR-OCC:OCC:XXX:000``
+
+# 3. Fare_attributes.fare_id
+
+IL est possible de considérer le fare_id comme un identifiant unique brut, sans informations particulières porté par ce champ de donnée.
+
+En contexte régional et en attendant la généralisation de NETEX, on utilisera une Id enrichie afin de faciliter l'interopérabilité des titres.
+
+Ci-dessous les principes candidats : 
+
+Objet | Valeurs autorisées | Signification | Remarque
+-- | -- | -- | --
+Titre | U | Ticket unitaire |  
+  | C | Carnet de ticket |  
+  | J | Pass Journée |  
+  | H | Pass hebdomadaire |  
+  | M | Abonnement mensuel |  
+  | A | Abonnement annuel |  
+  | T | Tourisme | le périmètre de validité est déterminé dans les acceptations à la   validation par réseau/Ligne/point d'entrée
+  |   |   |  
+Validité | D | à décompte |  
+  | C | calendaire | soit de date à date, soit début/fin de période calendaire,   c'est le vendeur qui reste maître de sa politique de vente
+  | G | glissant à la validation | à la 1er validation
+  |   |   |  
+Format | THER | papier thermique |  
+  | NFCE | NFC via support sans contact | Support carte ou émulé
+  | CB2D | CB2D | papier ou écran
+  | TEXT | SMS+ |  
+  | MTIK | m-ticket |  
+  | ETIK | e-ticket | ex : FairTiq
+  | CBB | carte bancaire |  
+  |   |   |  
+Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 pour tous les titres sauf C, J et H
+  |   |   | par défaut à 010 pour les C
+  | 000 | Valeur réservée pour les   canaux de vente TR, OP
+  |   |   |  
+Canal de vente | AB | A bord |  
+  | AG | Agence |  
+  | DP | Dépositaire | dépositaire peut être commerce ou entité touristique. Tout vendeur   externe à un réseau / AO de transport
+  | EB | Télévente | eboutique, SMS+, etc.
+  | TR | Trace GPS | Reconstitution du voyage par GPS/GTFS. En post paiement
+  | OP | Open Payment | en post paiement
+  |   |   |  
+Statut client | TP | Tout Public |  
+  | JE | Jeune |  
+  | AS | Ayant-droit social |  
+  | SE | Sénior |  
+  | AU | Autre |  
+
+Ordre de codage des valeurs : 
+
+``titre:validité:format:colisage:canal de vente:statut``
+
+``t:v:f:c:v:s``
+
+Exemples : 
+fare_id | explication litterale
+-- | --
+U:D:THER:001:AB:TP | 1 ticket unitaire à décompte vendu à bord   sur papier thermique
+U:D:NFCE:001:AG:TP | 1 ticket unitaire à décompte vendu en agence sur carte sans contact
+J:G:THER:001:AG:AS | 1 pass valable un jour à la 1er validation pour les ayant droit sociaux   et vendu en agence
+A:G:ETIK:000:TR:JE | abonnement annuel jeune glissant au premier usage virtuel en post   paiement par reconstitution de voyages par traces GPS (ie : FairTiq)
+
+Une même fare_id peut être commune à n réseaux, fare_attributes porte également la valeur d'agency_id.
+
+
+
