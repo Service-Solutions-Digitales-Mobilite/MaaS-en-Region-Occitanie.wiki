@@ -57,8 +57,8 @@ Nouvelle Aquitaine | FR-NAC:XXXX
 Auvergne-Rhône-Alpes | FR-ARA:XXXX
 Catalogne | ES-CT:XXXX
 
-Ici XXXX permet de définir des entités sous-régionales (au sens agency, pas zone), chaque Région fournie sa nomenclature.
-En l'absence d'entité sous-régionales, on code XXXX=0000
+Ici XXXX permet de définir des entités sous-régionales (au sens agency, pas au sens de "zone"), chaque Région fournie sa nomenclature.
+En l'absence d'entité sous-régionales, on garde uniquement le code ISO 3166-2.
 
 [point à valider : le codage des entités sous-régionales se fait-elle sur 3 caractères/digit ou quatres ?]
 
@@ -70,6 +70,7 @@ La Région devra évoluer :
 
 agency_id liO actuel | agency_name | agency_id liO futur
 -- | -- | --
+000 | n'existe pas | FR-OCC:OCC:000  => correspond a tout le réseau liO
 109 | liO Occitanie 09 | FR-OCC:OCC:109
 209 | liO Occitanie 09 TS | FR-OCC:OCC:209
 111 | liO Occitanie 11 | FR-OCC:OCC:111
@@ -100,9 +101,11 @@ n'existe pas | liO Occitanie 81 TAD | FR-OCC:OCC:381
 
 ***
 
-TS = Transports Scolaires
+Codage actuel à abandonner : 
+* TS = Transports Scolaires
+* TAD : Transport à la demande
 
-TAD : Transport à la demande
+Futur codage : 
 
 * 1xx = sous-réseau de Ligne Régulières
 
@@ -110,6 +113,7 @@ TAD : Transport à la demande
 
 * 3xx = sous-réseau de TAD (pour usage futur)
 
+Ce codage permet d'embarquer dans l'agency_id les types de service.
 
 # 2. stops.zone_id
 
@@ -127,11 +131,11 @@ Pour TISSEO : stops.zone_id = ``FR-OCC:TLS:001; FR-OCC:TLS:002``
 
 Pour Ales'Y : stops.zone_id = ``FR-OCC:SMA:001; FR-OCC:SMA:002; FR-OCC:SMA:003``
 
-Le zéro n'est pas significatif.
+Le zéro n'est pas significatif, mais on écrit bien le numéro de zone sur 3 digits.
 
-L'identité et l'unicité des zones sont conservées.
+Avec cette méthode, l'identité et l'unicité des zones sont conservées.
 
-Par défaut en l'absence de zone local on code systématiquement stops.zone_id = ``FR-OCC-XXX-000``
+Par défaut en l'absence de zone local on code systématiquement avec trois zéro => stops.zone_id = ``FR-OCC-XXX-000``
 
 ## 2.2 Zone générique régionale
 
