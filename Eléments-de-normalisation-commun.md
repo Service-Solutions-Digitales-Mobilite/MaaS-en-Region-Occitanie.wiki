@@ -58,7 +58,7 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 30 - Gard | CA de Nîmes Métropole | non fourni | TANGO | FR-OCC:NIMM | TANGO
 30 - Gard | SM transports publics du bassin d'Alès | non fourni | ville d'Alès | FR-OCC:SMTA | Ales'Y
 30 - Gard | Communauté d'Agglomération du Gard Rhodanien | non fourni | non fourni | FR-OCC:CAGR | UGGO
-31 -   Haute-Garonne | SM des transports en commun de l'agglomération toulousaine | network:1 | Tisséo | FR-OCC:STLS | Tisséo
+31 - Haute-Garonne | SM des transports en commun de l'agglomération toulousaine | network:1 | Tisséo | FR-OCC:STLS | Tisséo
 32 - Gers | CA Grand Auch Coeur de Gascogne | non fourni | Alliance | FR-OCC:GACG | Alliance
 34 - Hérault | Montpellier Méditerranée Métropole | 1 | "TAM" | FR-OCC:MMME | TAM
 34 - Hérault | CA de Béziers-Méditerranée | 1 | beeMob | FR-OCC:BEME | beeMob
@@ -68,12 +68,12 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 46 - Lot | Commune de Figeac | non fourni | Cars Delbos | FR-OCC:CFIG | Le bus Figeac
 46 - Lot | CA du Grand Cahors | 10189408 | Évidence Grand Cahors | FR-OCC:GDCA | Evidence
 48 - Lozère | Commune de Mende | non fourni | TUM | FR-OCC:CMEN | TUM
-66 -   Pyrénées-Orientales | CU Perpignan Méditerranée Métropole | 1 | Sankéo | FR-OCC:CPMM | Sankéo
+66 - Pyrénées-Orientales | CU Perpignan Méditerranée Métropole | 1 | Sankéo | FR-OCC:CPMM | Sankéo
 81 - Tarn | CA de l'Albigeois (C2A) | 1 | Grand Albigeois | FR-OCC:CC2A | libéA
 81 - Tarn | CA de Castres Mazamet | non fourni | Transports publics Libellus | FR-OCC:CAMA | Libellus
 81 - Tarn | CA de l'Albigeois (C2A) | 5 | Grand Albigeois_Navettes | FR-OCC:CC2A | libéA
 81 - Tarn | CA de l'Albigeois (C2A) | 4 | Grand Albigeois_Périurbain | FR-OCC:CC2A | libéA
-82 -   Tarn-et-Garonne | CA Grand Montauban | non fourni | SEMTM | FR-OCC:GDMO | TM
+82 - Tarn-et-Garonne | CA Grand Montauban | non fourni | SEMTM | FR-OCC:GDMO | TM
 
 
 ## 1.3 Réseau liO (Région Occitanie)
@@ -169,11 +169,12 @@ stops.zone_id = ``FR-OCC:OCC:000:000``
 
 Si la Région estime nécessaire de coder des zones par départements, on code avec le numéro de département, soit :  
 
-stops.zone_id = ``FR-OCC:OCC:000:009``, pour l'Ariège
+* stops.zone_id = ``FR-OCC:OCC:000:009``, pour l'Ariège
 
-stops.zone_id = ``FR-OCC:OCC:000:082``, pour le Tarn et Garonne
+* stops.zone_id = ``FR-OCC:OCC:000:082``, pour le Tarn et Garonne
 
-etc.
+Pour des raisons de lisibilité, pour coder les zones sous-régionales on n'utilisera pas l'agency_id avec sous-entité, mais l'agency_id avec le code de sous-entité à ``000``.
+
 
 # 3. Fare_attributes.fare_id
 
