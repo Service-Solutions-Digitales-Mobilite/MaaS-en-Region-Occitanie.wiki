@@ -13,9 +13,12 @@ L'agency_id est forgé à partir du code [ISO 3166-2:FR](https://www.iso.org/obp
 Il ne semble pas exister de norme pour codifier les EPCI de manière simple comme avec la norme ISO 3166-2 pour les niveaux supérieurs.
 Il serait souhaitable de coder les AO sur une chaine de caractère de longueur constante, 3 ou 4 caractères. La valeur ``agency_id`` n'est jamais exposé au public.
 
-La valeur ``agency_name`` est exposée au public, il semble logique d'injecter dans ce champ de nom commercial des réseaux.
+La valeur ``agency_name`` est au contraire exposée au public, il semble logique d'injecter dans ce champ de nom commercial des réseaux.
 
-Le caractère séparateur entre le code ISO et le code AO est le double point.
+
+***
+**Par principe le caractère séparateur entre éléments de codage des valeurs de champ est le double point vertical (code ASCII 58 en décimal ou 3A en hexadécimal.)**
+***
 
 ## 1.1 AOMU
 
@@ -58,7 +61,8 @@ Auvergne-Rhône-Alpes | FR-ARA:XXX
 Catalogne | ES-CT:XXX
 
 Ici XXX permet de définir des entités sous-régionales (au sens agency, pas au sens de "zone"), chaque Région fournie sa nomenclature.
-En l'absence d'entité sous-régionales connues ou déclarées, on code XXX par ``000``, soit par exemple agency_id = ``FR-NAC:000``.
+
+En l'absence d'entité sous-régionales connues ou déclarées, on code XXX avec ``000``, soit par exemple agency_id = ``FR-NAC:000``.
 
 
 ## 1.3 Réseau liO
