@@ -66,7 +66,7 @@ En l'absence d'entité sous-régionales, on garde uniquement le code ISO 3166-2.
 
 Actuellement (08/2023) la Région Occitanie ne code pas ses agency_id selon la future norme commune.
 
-La Région devra évoluer :  
+La Région devra évoluer selon ce tableau :  
 
 agency_id liO actuel | agency_name | agency_id liO futur
 -- | -- | --
@@ -135,11 +135,13 @@ Le zéro n'est pas significatif, mais on écrit bien le numéro de zone sur 3 di
 
 Avec cette méthode, l'identité et l'unicité des zones sont conservées.
 
-Par défaut en l'absence de zone local on code systématiquement avec trois zéro => stops.zone_id = ``FR-OCC-XXX-000``
+Par défaut en l'absence de zone intra locale on code systématiquement avec trois zéro => stops.zone_id = ``FR-OCC-XXX-000``
+
+Pour le réseau BeeMob, cela donne ``FR-OCC:BEME:000``
 
 ## 2.2 Zone générique régionale
 
-Si le besoin d'une zone générique hors zones locales est avéré, cette zone sera codée ainsi : 
+L'espace hors zones locales, considéré comme espace "Région" est codé ainsi : 
 
 stops.zone_id = ``FR-OCC:OCC:XXX:000``
 
