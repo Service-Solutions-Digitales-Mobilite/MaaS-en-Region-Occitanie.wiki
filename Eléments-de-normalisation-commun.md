@@ -137,13 +137,21 @@ Avec cette méthode, l'identité et l'unicité des zones sont conservées.
 
 Par défaut en l'absence de zone intra locale on code systématiquement avec trois zéro => stops.zone_id = ``FR-OCC-XXX-000``
 
-Pour le réseau BeeMob, cela donne ``FR-OCC:BEME:000``
+Pour le réseau BeeMob, cela donne : stops.zone_id = ``FR-OCC:BEME:000``
 
 ## 2.2 Zone générique régionale
 
 L'espace hors zones locales, considéré comme espace "Région" est codé ainsi : 
 
-stops.zone_id = ``FR-OCC:OCC:XXX:000``
+stops.zone_id = ``FR-OCC:OCC:000:000``
+
+Si la Région estime nécessaire de coder des zones par départements, on code avec le numéro de département, soit :  
+
+stops.zone_id = ``FR-OCC:OCC:000:009``, pour l'Ariège
+
+stops.zone_id = ``FR-OCC:OCC:000:082``, pour le Tarn et Garonne
+
+etc.
 
 # 3. Fare_attributes.fare_id
 
