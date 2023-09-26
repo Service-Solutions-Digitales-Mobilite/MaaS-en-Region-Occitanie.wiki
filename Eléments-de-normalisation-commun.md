@@ -65,7 +65,7 @@ En l'absence d'entité sous-régionales connues ou déclarées, on code XXX par 
 
 Actuellement (08/2023) la Région Occitanie ne code pas ses agency_id selon la future norme commune.
 
-La Région devra évoluer selon ce tableau :  
+La Région devra évoluer selon ce tableau, avec un codage de sous-entités régionale comme exposé au point 1.2 précédent :  
 
 agency_id liO actuel | agency_name | agency_id liO futur
 -- | -- | --
