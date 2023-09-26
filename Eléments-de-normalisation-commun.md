@@ -20,7 +20,29 @@ La valeur ``agency_name`` est au contraire exposée au public, il semble logique
 **Par principe le caractère séparateur entre éléments de codage des valeurs de champ est le double point vertical (code ASCII 58 en décimal ou 3A en hexadécimal.)**
 ***
 
-## 1.1 AOMU
+## 1.1 Régions Françaises et étrangères
+
+Régions | Code
+-- | --
+Occitanie | FR-OCC:XXX
+PACA | FR-PAC:XXX
+Nouvelle Aquitaine | FR-NAC:XXX
+Auvergne-Rhône-Alpes | FR-ARA:XXX
+Catalogne | ES-CT:XXX
+
+Pour définir une Région en tant que telle, on code XXX soit avec, à nouveau le code régional normalisé, soit avec``000``.
+
+Par exemple soit agency_id = ``FR-NAC:NAC``ou ``FR-NAC:000``. Le codage alphabétique semble plus lisible et non susceptible de mauvaise interprétation lors des opérations de traitement informatique.
+
+Au sein d'une Région, en l'absence d'entité sous-régionales connues ou déclarées, le code agency_id reste codé en ``FR-ARA:ARA`` par exemple.
+
+Si un codage sous-régional doit être porté dans le code, on ajoute 3 digits de ``001`` à ``999``.
+
+Par exemple : agency_id = ``FR-OCC:OCC:130`` => sous entité 130 de la Région Occitanie.
+
+On peut envisager de coder avec ``000`` toute les agency_id sans sous-entités, soit par exemple : ``FR-PAC:PAC:000``
+
+## 1.2 AOMU
 
 Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id | proposition agency_name
 -- | -- | -- | -- | -- | --
@@ -49,25 +71,13 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 81 - Tarn | CA de l'Albigeois (C2A) | 4 | Grand Albigeois_Périurbain | FR-OCC:CC2A | libéA
 82 -   Tarn-et-Garonne | CA Grand Montauban | non fourni | SEMTM | FR-OCC:GDMO | TM
 
-## 1.2 Réseaux voisins de l'Occitanie
-
-On code également à partir de cette norme ISO, soit : 
-
-Régions | Code
--- | --
-PACA | FR-PAC:XXX
-Nouvelle Aquitaine | FR-NAC:XXX
-Auvergne-Rhône-Alpes | FR-ARA:XXX
-Catalogne | ES-CT:XXX
-
-Ici XXX permet de définir des entités sous-régionales (au sens agency, pas au sens de "zone"), chaque Région fournie sa nomenclature.
-
-En l'absence d'entité sous-régionales connues ou déclarées, on code XXX avec ``000``, soit par exemple agency_id = ``FR-NAC:000``.
-
 
 ## 1.3 Réseau liO
 
 Actuellement (08/2023) la Région Occitanie ne code pas ses agency_id selon la future norme commune.
+
+On prend le code ISO 3166-2 = ``FR-OCC`` comme racine.
+On ajoute à nouveau la valeur ``OCC`` comme donnée complémentaire
 
 La Région devra évoluer selon ce tableau, avec un codage de sous-entités régionale comme exposé au point 1.2 précédent :  
 
