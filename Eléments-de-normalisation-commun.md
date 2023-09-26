@@ -175,6 +175,9 @@ Si la Région estime nécessaire de coder des zones par départements, on code a
 
 Pour des raisons de lisibilité, pour coder les zones sous-régionales on n'utilisera pas l'agency_id avec sous-entité, mais l'agency_id avec le code de sous-entité à ``000``.
 
+Schéma explicatif du codage des zones : 
+
+
 
 # 3. Fare_attributes.fare_id
 
