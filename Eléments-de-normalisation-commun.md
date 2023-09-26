@@ -40,9 +40,13 @@ Si un codage sous-régional doit être porté dans le code, on ajoute 3 digits d
 
 Par exemple : agency_id = ``FR-OCC:OCC:130`` => sous entité 130 de la Région Occitanie.
 
+A priori la Région Occitanie utilisera ce codage de sous-entité, voir plus bas.
+
 On peut envisager de coder avec ``000`` toute les agency_id sans sous-entités, soit par exemple : ``FR-PAC:PAC:000``
 
 ## 1.2 AOMU
+
+Le tableau suivant porte une proposition de codage des AOMU sur 4 lettres.
 
 Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id | proposition agency_name
 -- | -- | -- | -- | -- | --
@@ -72,14 +76,11 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 82 -   Tarn-et-Garonne | CA Grand Montauban | non fourni | SEMTM | FR-OCC:GDMO | TM
 
 
-## 1.3 Réseau liO
+## 1.3 Réseau liO (Région Occitanie)
 
 Actuellement (08/2023) la Région Occitanie ne code pas ses agency_id selon la future norme commune.
 
-On prend le code ISO 3166-2 = ``FR-OCC`` comme racine.
-On ajoute à nouveau la valeur ``OCC`` comme donnée complémentaire
-
-La Région devra évoluer selon ce tableau, avec un codage de sous-entités régionale comme exposé au point 1.2 précédent :  
+La Région devra évoluer selon ce tableau, avec un codage de sous-entités régionale comme exposé plus haut :  
 
 agency_id liO actuel | agency_name | agency_id liO futur
 -- | -- | --
@@ -122,11 +123,19 @@ Futur codage :
 
 * 1xx = sous-réseau de Ligne Régulières
 
-* 2xx = sous réseau de SATPS
+* 2xx = sous réseau de SATPS ou équivalent
 
 * 3xx = sous-réseau de TAD (pour usage futur)
 
-Ce codage permet d'embarquer dans l'agency_id les types de service.
+* 4xx = sous-réseau de Covoiturage (pour usage futur)
+
+Et xx = numéro du département.
+
+Par conséquent ``248`` signifie : sous entité géographique du 48, réseau scolaire.
+
+Ce codage permet donc également d'embarquer dans l'agency_id les types de service pour la Région.
+
+Le réseau du Grand Albigeois peut utiliser ce codage pour spécifier ses niveaux de service.
 
 # 2. stops.zone_id
 
