@@ -81,11 +81,11 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 
 Il s'agit des AO dont une partie du territoire est sur l'Occitanie, ou strictement limitrophe.
 
-Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id | proposition agency_name
--- | -- | -- | -- | -- | --
-84 - Vaucluse | CA du Grand Avignon | -- | -- | FR-PAC:CAGA | Orizo
-13 - Bouches du Rhône | CA Arles-Crau-Camargue-Montagnette | -- | -- | FR-PAC:ACCM | Envia
-xx - xx | -- | -- | -- | FR-xxx:xxxx | --
+Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id | proposition agency_name | Spécificité
+-- | -- | -- | -- | -- | -- | --
+84 - Vaucluse | CA du Grand Avignon | -- | -- | FR-PAC:CAGA | Orizo | partie du territoire en Occitanie
+13 - Bouches du Rhône | CA Arles-Crau-Camargue-Montagnette | -- | -- | FR-PAC:ACCM | Envia | Arles terminus de LR liO
+xx - xx | -- | -- | -- | FR-xxx:xxxx | -- |--
 
 ## 1.3 Réseau liO (Région Occitanie)
 
