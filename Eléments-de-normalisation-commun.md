@@ -83,8 +83,8 @@ Il s'agit des AO dont une partie du territoire est sur l'Occitanie, ou stricteme
 
 Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id | proposition agency_name
 -- | -- | -- | -- | -- | --
-84 - Vaucluse | -- | -- | -- | FR-PAC:COGA | Orizo
-13 - Bouches du Rhône | --| -- | -- | FR-PAC:ACCM | Envia
+84 - Vaucluse | CA du Grand Avignon | -- | -- | FR-PAC:CAGA | Orizo
+13 - Bouches du Rhône | CA Arles-Crau-Camargue-Montagnette | -- | -- | FR-PAC:ACCM | Envia
 xx - xx | -- | -- | -- | FR-xxx:xxxx | --
 
 ## 1.3 Réseau liO (Région Occitanie)
