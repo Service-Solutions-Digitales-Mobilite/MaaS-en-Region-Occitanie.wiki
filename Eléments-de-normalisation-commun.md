@@ -83,9 +83,9 @@ Il s'agit des AO dont une partie du territoire est sur l'Occitanie, ou stricteme
 
 Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id | proposition agency_name | Spécificité
 -- | -- | -- | -- | -- | -- | --
-84 - Vaucluse | CA du Grand Avignon | -- | -- | FR-PAC:CAGA | Orizo | partie du territoire en Occitanie
-13 - Bouches du Rhône | CA Arles-Crau-Camargue-Montagnette | -- | -- | FR-PAC:ACCM | Envia | terminus de LR liO
-64 - Pyrénées Atlantiques | SM Pau Béarn Pyrénées mobilités | -- | -- | FR-NAC:PBPM | -- | terminus de LR liO
+84 - Vaucluse | CA du Grand Avignon | 1 | CAA | FR-PAC:CAGA | Orizo | partie du territoire en Occitanie
+13 - Bouches du Rhône | CA Arles-Crau-Camargue-Montagnette | 1 | ENVIA | FR-PAC:ACCM | Envia | terminus de LR liO
+64 - Pyrénées Atlantiques | SM Pau Béarn Pyrénées mobilités | IDE_PlEsp1 | IDELIS (Pau) | FR-NAC:PBPM | Idelis | terminus de LR liO
 40 - Landes  | CA Mont de Marsan Agglomération | -- | -- | FR-NAC:MDMA | -- | terminus de LR liO
 47 - Lot et Garonne | CA Agglomération d'Agen | -- | -- | FR-NAC:CAAG | -- | terminus de LR liO
 15 - Cantal | CA du Bassin d'Aurillac | -- | -- | FR-ARA:CABA | -- | terminus de LR liO
