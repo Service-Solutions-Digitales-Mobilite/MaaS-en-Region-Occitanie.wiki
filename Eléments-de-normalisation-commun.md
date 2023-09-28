@@ -191,7 +191,7 @@ Si la Région estime nécessaire de coder des zones par départements, on code a
 Pour des raisons de lisibilité, pour coder les zones sous-régionales on n'utilisera pas l'agency_id avec sous-entité déclarée, mais l'agency_id avec le code de sous-entité générique à ``000``.
 
 Schéma explicatif du codage des zones : 
-![Schéma du zonage](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/18fa2276-67a9-4ca7-be77-6e16d390ecef)
+![Schéma du zonage](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/57d74559-f31c-4c24-bb2f-53c34d137f66)
 
 
 # 3. Fare_attributes.fare_id
