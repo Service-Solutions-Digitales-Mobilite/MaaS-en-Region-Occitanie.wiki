@@ -84,8 +84,15 @@ Il s'agit des AO dont une partie du territoire est sur l'Occitanie, ou stricteme
 Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id | proposition agency_name | Spécificité
 -- | -- | -- | -- | -- | -- | --
 84 - Vaucluse | CA du Grand Avignon | -- | -- | FR-PAC:CAGA | Orizo | partie du territoire en Occitanie
-13 - Bouches du Rhône | CA Arles-Crau-Camargue-Montagnette | -- | -- | FR-PAC:ACCM | Envia | Arles terminus de LR liO
-xx - xx | -- | -- | -- | FR-xxx:xxxx | -- |--
+13 - Bouches du Rhône | CA Arles-Crau-Camargue-Montagnette | -- | -- | FR-PAC:ACCM | Envia | terminus de LR liO
+xx - xx | -- | -- | -- | FR-xxx:xxxx | -- | --
+
+
+64 - SM   "Pau Béarn Pyrénées mobilités"
+40 - CA Mont de Marsan Agglomération
+47 - CA Agglomération d'Agen
+15-  CA du Bassin d'Aurillac
+43 - CA du Puy-en-Velay
 
 ## 1.3 Réseau liO (Région Occitanie)
 
