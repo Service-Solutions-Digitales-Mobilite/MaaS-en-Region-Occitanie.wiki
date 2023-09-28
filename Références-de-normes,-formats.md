@@ -20,7 +20,7 @@ Suivre des travaux qui répondent déjà à bien des problématiques.
 
 # 6. Matawan ex. UBI 
 
-Pas vraiment une normalisation, mais c'est l'actuel format d'import de donnée client de cet industriel.
+Format d'import des clients de cet industriel.
 
 http://ubitransports.github.io/gpfs/
 
