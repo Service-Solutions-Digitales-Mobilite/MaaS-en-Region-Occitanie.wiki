@@ -46,7 +46,9 @@ On peut envisager de coder avec ``000`` toute les agency_id sans sous-entités, 
 
 ## 1.2 AOMU
 
-Le tableau suivant porte une proposition de codage des AOMU sur 4 lettres.
+Les tableaux suivants portent une proposition de codage des AOMU sur 4 lettres.
+
+### 1.2.1 AOMU en Région Occitanie
 
 Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id | proposition agency_name
 -- | -- | -- | -- | -- | --
@@ -75,6 +77,15 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 81 - Tarn | CA de l'Albigeois (C2A) | 4 | Grand Albigeois_Périurbain | FR-OCC:CC2A | libéA
 82 - Tarn-et-Garonne | CA Grand Montauban | non fourni | SEMTM | FR-OCC:GDMO | TM
 
+### 1.2.2 AOMU hors Région Occitanie
+
+Il s'agit des AO dont une partie du territoire est sur l'Occitanie, ou strictement limitrophe.
+
+Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id | proposition agency_name
+-- | -- | -- | -- | -- | --
+84 - Vaucluse | -- | -- | -- | FR-PAC:COGA | Orizo
+13 - Bouches du Rhône | --| -- | -- | FR-PAC: | 
+xx - xx | -- | -- | -- | FR-xxx:xxxx | --
 
 ## 1.3 Réseau liO (Région Occitanie)
 
