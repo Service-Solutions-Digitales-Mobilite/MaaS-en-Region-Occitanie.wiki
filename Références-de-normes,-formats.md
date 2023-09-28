@@ -12,7 +12,9 @@ Suivre des travaux qui répondent déjà à bien des problématiques.
 
 [Schémas Etalab](https://schema.data.gouv.fr/schemas.html)
 
-# 5. FABMOB
+[publier.etalab.studio](https://publier.etalab.studio/fr#search-bar)
+
+# 5. Fabmob
 
 [Compte Mobilité Standardisé](https://github.com/fabmob/CMS)
 
