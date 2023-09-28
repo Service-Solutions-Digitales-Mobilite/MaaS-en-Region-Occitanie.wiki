@@ -2,7 +2,11 @@ Suivre des travaux qui répondent déjà à bien des problématiques.
 
 # 1. ISO
 
-# 2. NETEX
+# 2. NetEX
+
+[data4pt](https://data4pt-project.eu/)
+
+[netex-cen](https://www.netex-cen.eu/)
 
 # 3. GTFS
 
