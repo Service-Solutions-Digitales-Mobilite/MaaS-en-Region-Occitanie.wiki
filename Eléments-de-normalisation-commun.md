@@ -85,11 +85,11 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 -- | -- | -- | -- | -- | -- | --
 84 - Vaucluse | CA du Grand Avignon | -- | -- | FR-PAC:CAGA | Orizo | partie du territoire en Occitanie
 13 - Bouches du Rhône | CA Arles-Crau-Camargue-Montagnette | -- | -- | FR-PAC:ACCM | Envia | terminus de LR liO
-64 - SM Pau Béarn Pyrénées mobilités | -- | -- | -- | FR-xxx:xxxx | -- | terminus de LR liO
-40 - CA Mont de Marsan Agglomération | -- | -- | -- | FR-xxx:xxxx | -- | terminus de LR liO
-47 - CA Agglomération d'Agen | -- | -- | -- | FR-xxx:xxxx | -- | terminus de LR liO
-15 -  CA du Bassin d'Aurillac | -- | -- | -- | FR-xxx:xxxx | -- | terminus de LR liO
-43 - CA du Puy-en-Velay | -- | -- | -- | FR-xxx:xxxx | -- | terminus de LR liO
+64 - Pyrénées Atlantiques | SM Pau Béarn Pyrénées mobilités | -- | -- | FR-NAC:xxxx | -- | terminus de LR liO
+40 - Landes  | CA Mont de Marsan Agglomération | -- | -- | FR-NAC:xxxx | -- | terminus de LR liO
+47 - Lot et Garonne | CA Agglomération d'Agen | -- | -- | FR-NAC:xxxx | -- | terminus de LR liO
+15 - Cantal | CA du Bassin d'Aurillac | -- | -- | FR-ARA:xxxx | -- | terminus de LR liO
+43 - Haute-Loire | CA du Puy-en-Velay | -- | -- | FR-ARA:xxxx | -- | terminus de LR liO
 
 ## 1.3 Réseau liO (Région Occitanie)
 
