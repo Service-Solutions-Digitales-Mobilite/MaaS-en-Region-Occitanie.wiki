@@ -14,7 +14,7 @@ Apprendre à utiliser GitHub en mode projet collaboratif : [tuto du PAN](https:/
 
 # 3. GTFS
 
-[gtfs.org](https://gtfs.org/)
+* [gtfs.org](https://gtfs.org/)
 
 # 4. Etalab
 
@@ -26,13 +26,11 @@ Apprendre à utiliser GitHub en mode projet collaboratif : [tuto du PAN](https:/
 
 * [Compte Mobilité Standardisé](https://github.com/fabmob/CMS)
 
-* [Wiki du CMS](https://wiki.lafabriquedesmobilites.fr/wiki/Standard_Compte_Mobilit%C3%A9_Standardis%C3%A9_(CMS))
+* [Wiki du Compte Mobilité Standardisé](https://wiki.lafabriquedesmobilites.fr/wiki/Standard_Compte_Mobilit%C3%A9_Standardis%C3%A9_(CMS))
 
 # 6. Matawan ex. UBI 
 
-Format d'import des clients de cet industriel.
-
-http://ubitransports.github.io/gpfs/
+* Format d'import des clients de cet industriel. http://ubitransports.github.io/gpfs/
 
 # 7. .data.gouv.fr
 
