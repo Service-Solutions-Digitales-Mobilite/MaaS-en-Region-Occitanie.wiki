@@ -2,7 +2,7 @@ La Région Occitanie emploie le standard GTFS pour décrire son référentiel r�
  
 Ce document a pour vocation la définition précise du contenu du jeu de données vis-à-vis des ré utilisateurs de ce jeu de données. C’est la seule documentation à laquelle les ré utilisateurs doivent se référer.
 
-La seule référence au GTFS utilisée par la Région est la référence en ligne en langue anglaise :[gtfs.org](https://gtfs.org/). L'url de Google n'est plus à jour.
+La seule référence au GTFS utilisée par la Région est la référence en ligne : [gtfs.org](https://gtfs.org/). L'url de Google n'est plus à jour.
 
 Ce document est conçu pour être indépendant de tout système de production du référentiel réseau métier.
 Le contexte de réutilisation du référentiel est celui d’échanges M2M. Dans certains cas, des champs de données sont lus au travers d’une IHM et doivent donc être humainement et directement compréhensible.
