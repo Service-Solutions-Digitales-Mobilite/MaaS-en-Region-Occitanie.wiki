@@ -1,5 +1,9 @@
 Suivre des travaux qui répondent déjà à bien des problématiques.
 
+# 0. GitHub
+
+Apprendre à utiliser GitHub en mode projet collaboratif : [tuto du PAN](https://doc.transport.data.gouv.fr/le-point-d-acces-national/evolutions-techniques/evolution-des-schemas-nationaux)
+
 # 1. ISO
 
 # 2. NetEX
