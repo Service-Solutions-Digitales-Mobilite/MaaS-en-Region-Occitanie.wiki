@@ -8,9 +8,9 @@ Apprendre à utiliser GitHub en mode projet collaboratif : [tuto du PAN](https:/
 
 # 2. NetEX
 
-[data4pt](https://data4pt-project.eu/)
+* [data4pt](https://data4pt-project.eu/)
 
-[netex-cen](https://www.netex-cen.eu/)
+* [netex-cen](https://www.netex-cen.eu/)
 
 # 3. GTFS
 
@@ -18,15 +18,15 @@ Apprendre à utiliser GitHub en mode projet collaboratif : [tuto du PAN](https:/
 
 # 4. Etalab
 
-[Schémas Etalab](https://schema.data.gouv.fr/schemas.html)
+* [Schémas Etalab](https://schema.data.gouv.fr/schemas.html)
 
-[publier.etalab.studio](https://publier.etalab.studio/fr#search-bar)
+* [publier.etalab.studio](https://publier.etalab.studio/fr#search-bar)
 
 # 5. Fabmob
 
-[Compte Mobilité Standardisé](https://github.com/fabmob/CMS)
+* [Compte Mobilité Standardisé](https://github.com/fabmob/CMS)
 
-[Wiki du CMS](https://wiki.lafabriquedesmobilites.fr/wiki/Standard_Compte_Mobilit%C3%A9_Standardis%C3%A9_(CMS))
+* [Wiki du CMS](https://wiki.lafabriquedesmobilites.fr/wiki/Standard_Compte_Mobilit%C3%A9_Standardis%C3%A9_(CMS))
 
 # 6. Matawan ex. UBI 
 
@@ -36,8 +36,12 @@ http://ubitransports.github.io/gpfs/
 
 # 7. .data.gouv.fr
 
-[base nationale consolidée des lieux de covoiturage - BNLC](https://github.com/etalab/lieux-covoiturage)
+* [base nationale consolidée des lieux de covoiturage - BNLC](https://github.com/etalab/lieux-covoiturage)
 
-[Schéma stationnement vélo](https://schema.data.gouv.fr/etalab/schema-stationnement-cyclable/)
+* [Schéma stationnement vélo](https://schema.data.gouv.fr/etalab/schema-stationnement-cyclable/)
+
+* [Schéma stationnement (VL) hors voirie](https://transport.data.gouv.fr/datasets?type=private-parking)
+
+
 
 
