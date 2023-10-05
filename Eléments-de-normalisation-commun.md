@@ -157,6 +157,10 @@ Le réseau du Grand Albigeois peut utiliser ce codage pour spécifier ses niveau
 
 # 2. stops.zone_id
 
+GTFS | NeTEx
+-- | --
+stops.zone_id <br /> ou <br /> areas.area_id | Area ( à confirmer en relecture)
+
 ## 2.1 Zones locales (urbaines/périurbaines)
 Certains réseaux disposent de zones qui doivent par conséquent être codifiées mais en conservant le zonage local tout en garantissant l'unicité des zones au niveau régional.
 
