@@ -205,7 +205,7 @@ Schéma explicatif du codage des zones :
 
 IL est possible de considérer le fare_id comme un identifiant unique brut, sans informations particulières porté par ce champ de donnée.
 
-En contexte régional et en attendant la généralisation de NETEX, on utilisera une Id enrichie afin de faciliter l'interopérabilité des titres.
+En contexte régional et en attendant (et pour faciliter) la généralisation de NETEX, du Compte Mobilité Standardisé et d'autres éléments de standardisation/normalisation on utilisera une Id enrichie afin de faciliter l'interopérabilité des titres.
 
 Ci-dessous les principes candidats : 
 
