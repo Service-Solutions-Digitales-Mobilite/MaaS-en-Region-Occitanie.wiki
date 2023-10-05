@@ -15,6 +15,9 @@ Il serait souhaitable de coder les AO sur une chaine de caractère de longueur c
 
 La valeur ``agency_name`` est au contraire exposée au public, il semble logique d'injecter dans ce champ de nom commercial des réseaux.
 
+GTFS | NeTEx
+-- | --
+agency_ | Authority <br /> ou <br /> Operator <br /> Dans notre contexte une agency = Authority
 
 ***
 **Par principe le caractère séparateur entre éléments de codage des valeurs de champ est le double point vertical (code ASCII 58 en décimal ou 3A en hexadécimal.)**
