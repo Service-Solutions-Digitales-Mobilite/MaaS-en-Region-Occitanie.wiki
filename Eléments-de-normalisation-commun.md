@@ -10,16 +10,18 @@ Principe de normalisation :
 
 L'agency_id est forgé à partir du code [ISO 3166-2:FR](https://www.iso.org/obp/ui/#iso:code:3166:FR) des Régions, puis d'un code de la Collectivité AO concernée.
 
-Il ne semble pas exister de norme pour codifier les EPCI de manière simple comme avec la norme ISO 3166-2 pour les niveaux supérieurs.
+La codification ISO des EPCI ne semble pas exister.
+Existence de la norme NF P 99-502  dont la dernière version serait de 2020 est disponible, à consulter.
+
 Il serait souhaitable de coder les AO sur une chaine de caractère de longueur constante, 3 ou 4 caractères. La valeur ``agency_id`` n'est jamais exposé au public.
 
 La valeur ``agency_name`` est au contraire exposée au public, il semble logique d'injecter dans ce champ de nom commercial des réseaux.
 
 GTFS | NeTEx
 -- | --
-``agency_`` | ``Authority`` <br /> ou <br /> ``Operator`` <br /> Dans notre contexte une agency = Authority
+``agency_`` | ``OrganisationType:Authority`` <br /> ou <br /> ``OrganisationType:Operator`` <br /> Dans notre contexte une agency = Authority
 
-sujet : en l'absence d'usage général de NeTex, comment transmettre l'information du transporteur (Operator) si cette information est nécessaire ?
+sujet : en l'absence d'usage général de NeTex, comment transmettre l'information du transporteur/exploitant (Operator) si cette information est nécessaire ?
 
 ***
 **Par principe le caractère séparateur entre éléments de codage des valeurs de champ est le double point vertical (code ASCII 58 en décimal ou 3A en hexadécimal.)**
