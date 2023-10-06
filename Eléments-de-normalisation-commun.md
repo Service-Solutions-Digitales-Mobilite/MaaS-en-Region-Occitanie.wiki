@@ -11,7 +11,8 @@ Principe de normalisation :
 L'agency_id est forgé à partir du code [ISO 3166-2:FR](https://www.iso.org/obp/ui/#iso:code:3166:FR) des Régions, puis d'un code de la Collectivité AO concernée.
 
 La codification ISO des EPCI ne semble pas exister.
-Existence de la norme NF P 99-502  dont la dernière version serait de 2020 est disponible, à consulter.
+
+Existence de la norme NF P 99-502 dont la dernière version serait de 2020 est disponible, à consulter. A noter que le CEREMA qui recence les AO en France n'utilise pas cette norme.
 
 Il serait souhaitable de coder les AO sur une chaine de caractère de longueur constante, 3 ou 4 caractères. La valeur ``agency_id`` n'est jamais exposé au public.
 
