@@ -22,7 +22,7 @@ GTFS | NeTEx
 -- | --
 ``agency_`` | ``OrganisationType:Authority`` <br /> ou <br /> ``OrganisationType:Operator`` <br /> Dans notre contexte une agency = Authority
 
-sujet : en l'absence d'usage général de NeTex, comment transmettre l'information du transporteur/exploitant (Operator) si cette information est nécessaire ?
+Question :En l'absence d'usage général de NeTex, comment transmettre l'information du transporteur/exploitant (Operator) si cette information est nécessaire ? Voir en fin de chapitre pour les possibilités.
 
 ***
 **Par principe le caractère séparateur entre éléments de codage des valeurs de champ est le double point vertical (code ASCII 58 en décimal ou 3A en hexadécimal.)**
@@ -159,6 +159,23 @@ Par conséquent ``248`` signifie : sous entité géographique du 48, réseau sco
 Ce codage permet donc également d'embarquer dans l'agency_id les types de service pour la Région.
 
 Le réseau du Grand Albigeois peut utiliser ce codage pour spécifier ses niveaux de service.
+
+## 1.4 Sujet des exploitants
+
+Le GTFS ne fait pas de différence entre Autority et Operator au sens Netex.
+
+Si on convient que le codage des AO se fait tel que décrit dans ce chapitre, on peut imaginer le codage suivant : 
+Prendre le code agency et ajouter la balise operator de la manière suivante : 
+
+``agency_id`` = ``FR-OCC:CMEN:OperatorIs:Exploitant``
+
+A noter par exemple que AURA code de la manière suivante dans son gtfs agrégé : 
+
+``agency_id`` = ``ANNEMASSE:Operator:1``
+
+A valider.
+
+
 
 # 2. stops.zone_id
 
