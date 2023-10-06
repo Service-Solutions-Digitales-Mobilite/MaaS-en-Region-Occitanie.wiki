@@ -17,7 +17,9 @@ La valeur ``agency_name`` est au contraire exposée au public, il semble logique
 
 GTFS | NeTEx
 -- | --
-agency_ | Authority <br /> ou <br /> Operator <br /> Dans notre contexte une agency = Authority
+``agency_`` | ``Authority`` <br /> ou <br /> ``Operator`` <br /> Dans notre contexte une agency = Authority
+
+sujet : en l'absence d'usage général de NeTex, comment transmettre l'information du transporteur (Operator) si cette information est nécessaire ?
 
 ***
 **Par principe le caractère séparateur entre éléments de codage des valeurs de champ est le double point vertical (code ASCII 58 en décimal ou 3A en hexadécimal.)**
@@ -159,7 +161,7 @@ Le réseau du Grand Albigeois peut utiliser ce codage pour spécifier ses niveau
 
 GTFS | NeTEx
 -- | --
-stops.zone_id <br /> ou <br /> areas.area_id | Area ( à confirmer en relecture)
+``stops.zone_id`` <br /> ou <br /> ``areas.area_id`` | ``Area`` ( à confirmer en relecture)
 
 ## 2.1 Zones locales (urbaines/périurbaines)
 Certains réseaux disposent de zones qui doivent par conséquent être codifiées mais en conservant le zonage local tout en garantissant l'unicité des zones au niveau régional.
