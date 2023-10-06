@@ -181,7 +181,9 @@ A valider.
 
 GTFS | NeTEx
 -- | --
-``stops.zone_id`` <br /> ou <br /> ``areas.area_id`` | ``Area`` ( à confirmer en relecture)
+``stops.zone_id`` | ``Zone:TariffZone:``
+``areas.area_id`` | 
+n'existe pas | ``TopographicPlace:`` en Netex c'est une zone administrative, comme ``conurbation`` pour Groupement de commune
 
 ## 2.1 Zones locales (urbaines/périurbaines)
 Certains réseaux disposent de zones qui doivent par conséquent être codifiées mais en conservant le zonage local tout en garantissant l'unicité des zones au niveau régional.
