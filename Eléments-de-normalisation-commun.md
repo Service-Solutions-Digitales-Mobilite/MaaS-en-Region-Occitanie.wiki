@@ -274,9 +274,8 @@ Format | THER | papier thermique |  
   | NFCE | NFC via support sans contact | Support carte ou émulé
   | CB2D | CB2D | papier ou écran
   | TEXT | SMS+ |  
-  | MTIK | m-ticket |  
-  | ETIK | e-ticket | ex : FairTiq
-  | CBB | carte bancaire |  
+  | MTIK | m-ticket | toutes formes de ticketing mobile non normalisé (ex. AirWeb, FairTiq, etc.) 
+  | CB | carte bancaire |  CB en tant que support de titre en OpenPaiement
   |   |   |  
 Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 pour tous les titres sauf C, J et H
   |   |   | par défaut à 010 pour les C
