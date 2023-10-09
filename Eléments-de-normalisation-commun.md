@@ -79,12 +79,11 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 46 - Lot | CA du Grand Cahors | 10189408 | Évidence Grand Cahors | FR-OCC:132:GDCA | Evidence
 48 - Lozère | Commune de Mende | non fourni | TUM | FR-OCC:282:CMEN | TUM
 66 - Pyrénées-Orientales | CU Perpignan Méditerranée Métropole | 1 | Sankéo | FR-OCC:075:CPMM | Sankéo
-
-81 - Tarn | CA de l'Albigeois (C2A) | 1 | Grand Albigeois | FR-OCC:CC2A | libéA
-81 - Tarn | CA de Castres Mazamet | non fourni | Transports publics Libellus | FR-OCC:CAMA | Libellus
-81 - Tarn | CA de l'Albigeois (C2A) | 5 | Grand Albigeois_Navettes | FR-OCC:CC2A | libéA
-81 - Tarn | CA de l'Albigeois (C2A) | 4 | Grand Albigeois_Périurbain | FR-OCC:CC2A | libéA
-82 - Tarn-et-Garonne | CA Grand Montauban | non fourni | SEMTM | FR-OCC:GDMO | TM
+81 - Tarn | CA de l'Albigeois (C2A) | 1 | Grand Albigeois | FR-OCC:004:CC2A | libéA
+81 - Tarn | CA de Castres Mazamet | non fourni | Transports publics Libellus | FR-OCC:126:CAMA | Libellus
+81 - Tarn | CA de l'Albigeois (C2A) | 5 | Grand Albigeois_Navettes | FR-OCC:004:CC2A | libéA
+81 - Tarn | CA de l'Albigeois (C2A) | 4 | Grand Albigeois_Périurbain | FR-OCC:004:CC2A | libéA
+82 - Tarn-et-Garonne | CA Grand Montauban | non fourni | SEMTM | FR-OCC:128:GDMO | TM
 
 ### 1.2.2 AOMU hors Région Occitanie
 
