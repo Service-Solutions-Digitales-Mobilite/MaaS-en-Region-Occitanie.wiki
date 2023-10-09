@@ -107,34 +107,34 @@ La Région devra évoluer selon ce tableau, avec un codage de sous-entités rég
 
 agency_id liO actuel | agency_name | agency_id liO futur
 -- | -- | --
-000 | n'existe pas | FR-OCC:924:000  => correspond a tout le réseau liO
-109 | liO Occitanie 09 | FR-OCC:924:109
-209 | liO Occitanie 09 TS | FR-OCC:924:209
-111 | liO Occitanie 11 | FR-OCC:924:111
-211 | liO Occitanie 11 TS | FR-OCC:924:211
-212 | liO Occitanie 12 | FR-OCC:924:212
-212 | liO Occitanie 12 TS | FR-OCC:924:212
-130 | liO Occitanie 30 | FR-OCC:924:130
-230 | liO Occitanie 30 TS | FR-OCC:924:230
-131 | liO Occitanie 31 | FR-OCC:924:131
-231 | liO Occitanie 31 TS | FR-OCC:924:231
-132 | liO Occitanie 32 | FR-OCC:924:132
-232 | liO Occitanie 32 TS | FR-OCC:924:232
-134 | liO Occitanie 34 | FR-OCC:924:134
-234 | liO Occitanie 34 TS | FR-OCC:924:234
-146 | liO Occitanie 46 | FR-OCC:924:146
-246 | liO Occitanie 46 TS | FR-OCC:924:246
-148 | liO Occitanie 48 | FR-OCC:924:148
-248 | liO Occitanie 48 TS | FR-OCC:924:248
-165 | liO Occitanie 65 | FR-OCC:924:165
-265 | liO Occitanie 65 TS | FR-OCC:924:265
-166 | liO Occitanie 66 | FR-OCC:924:166
-266 | liO Occitanie 66 TS | FR-OCC:924:266
-181 | liO Occitanie 81 | FR-OCC:924:181
-281 | liO Occitanie 81 TS | FR-OCC:924:281
-n'existe pas | liO Occitanie 81 TAD | FR-OCC:924:381
-182 | liO Occitanie 82 | FR-OCC:924:182
-282 | liO Occitanie 82 TS | FR-OCC:924:282
+000 | n'existe pas | FR-OCC:924:0000  => correspond a tout le réseau liO
+109 | liO Occitanie 09 | FR-OCC:924:0109
+209 | liO Occitanie 09 TS | FR-OCC:924:0209
+111 | liO Occitanie 11 | FR-OCC:924:0111
+211 | liO Occitanie 11 TS | FR-OCC:924:0211
+212 | liO Occitanie 12 | FR-OCC:924:0212
+212 | liO Occitanie 12 TS | FR-OCC:924:0212
+130 | liO Occitanie 30 | FR-OCC:924:0130
+230 | liO Occitanie 30 TS | FR-OCC:924:0230
+131 | liO Occitanie 31 | FR-OCC:924:0131
+231 | liO Occitanie 31 TS | FR-OCC:924:0231
+132 | liO Occitanie 32 | FR-OCC:924:0132
+232 | liO Occitanie 32 TS | FR-OCC:924:0232
+134 | liO Occitanie 34 | FR-OCC:924:0134
+234 | liO Occitanie 34 TS | FR-OCC:924:0234
+146 | liO Occitanie 46 | FR-OCC:924:0146
+246 | liO Occitanie 46 TS | FR-OCC:924:0246
+148 | liO Occitanie 48 | FR-OCC:924:0148
+248 | liO Occitanie 48 TS | FR-OCC:924:0248
+165 | liO Occitanie 65 | FR-OCC:924:0165
+265 | liO Occitanie 65 TS | FR-OCC:924:0265
+166 | liO Occitanie 66 | FR-OCC:924:0166
+266 | liO Occitanie 66 TS | FR-OCC:924:0266
+181 | liO Occitanie 81 | FR-OCC:924:0181
+281 | liO Occitanie 81 TS | FR-OCC:924:0281
+n'existe pas | liO Occitanie 81 TAD | FR-OCC:924:0381
+182 | liO Occitanie 82 | FR-OCC:924:0182
+282 | liO Occitanie 82 TS | FR-OCC:924:0282
 
 ***
 
@@ -144,19 +144,21 @@ Codage actuel à abandonner :
 
 Futur codage : 
 
-* 1xx = sous-réseau de Ligne Régulières
+* 01xx = sous-réseau de Ligne Régulières
 
-* 2xx = sous réseau de SATPS ou équivalent
+* 02xx = sous réseau de SATPS ou équivalent
 
-* 3xx = sous-réseau de TAD (pour usage futur)
+* 03xx = sous-réseau de TAD (pour usage futur)
 
-* 4xx = sous-réseau de Covoiturage (pour usage futur)
+* 04xx = sous-réseau de Covoiturage (pour usage futur)
 
 Et xx = numéro du département.
 
-Par conséquent ``248`` signifie : sous entité géographique du 48, réseau scolaire.
+Par conséquent ``0248`` signifie : sous entité géographique du 48, réseau scolaire.
 
 Ce codage permet donc également d'embarquer dans l'agency_id les types de service pour la Région.
+
+A noter que ce code de sous-entité pour la Région Occitanie permettra lors du parsing GTFS>>NETEX de passer du code de sous-entité à ``OrganisationPart>organisationnalUnit``
 
 Le réseau du Grand Albigeois peut utiliser ce codage pour spécifier ses niveaux de service.
 
