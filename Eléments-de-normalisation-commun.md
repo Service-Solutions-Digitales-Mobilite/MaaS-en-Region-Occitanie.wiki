@@ -164,17 +164,25 @@ Le réseau du Grand Albigeois peut utiliser ce codage pour spécifier ses niveau
 
 Le GTFS ne fait pas de différence entre Autority et Operator au sens Netex.
 
-Si on convient que le codage des AO se fait tel que décrit dans ce chapitre, on peut imaginer le codage suivant : 
-Prendre le code agency et ajouter la balise operator de la manière suivante : 
+Dans les autres Régions : 
 
-``agency_id`` = ``FR-OCC:CMEN:OperatorIs:Exploitant``
-
-A noter par exemple que AURA code de la manière suivante dans son gtfs agrégé : 
+AURA code de la manière suivante dans son agrégat : 
 
 ``agency_id`` = ``ANNEMASSE:Operator:1``
 
-A valider.
+NAQ Code ainsi : 
+* ``GRAND_POITIERS:Operator:1``
+* ``GRAND_POITIERS:Operator:2``
 
+Si on convient que le codage des AO se fait tel que décrit dans ce chapitre, on peut imaginer suivre cette méthode déjà utilisée par d'autres Régions : 
+Prendre le code agency_id et ajouter la balise operator de la manière suivante : 
+
+``agency_id`` = ``FR-OCC:449:CPFV:Operator:Exploitant``
+
+Reste à normaliser le codage  des operators, le mélange chiffre et texte au sein d'un m^me agrégat ne semble pas la meilleure option.
+Un codage chiffré nécessite par ailleurs une table de correspondance.
+
+OBJECTIF : normaliser au niveau régional une base des transporteurs. A FAIRE
 
 
 # 2. stops.zone_id
