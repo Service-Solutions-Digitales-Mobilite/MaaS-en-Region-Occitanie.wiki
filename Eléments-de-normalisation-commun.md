@@ -12,9 +12,9 @@ L'agency_id est forgé à partir du code [ISO 3166-2:FR](https://www.iso.org/obp
 
 La codification ISO des EPCI ne semble pas exister.
 
-Il existe la norme NF P 99-502 dont la dernière version serait celle de 2020. Cette norme est étroitement liée à l'écosystème des standards de billettique Français (au sens billettiques sur cartes porteuses Calypso). Cette norme attribue à chaque AO un code **NAO** (Numéro d'identification des Autorités Organisatrices de la mobilité et des bassins d'interopérabilité)  A noter que le CEREMA qui recence les AO en France n'utilise pas cette norme. 
+Il existe la norme NF P 99-502 dont la dernière version serait celle de 2020. Cette norme est étroitement liée à l'écosystème des standards de billettique Français (au sens billettiques avec contrat écrit dans la carte porteuse i.e. Calypso). Cette norme attribue à chaque AO un code **NAO** (Numéro d'identification des Autorités Organisatrices de la mobilité et des bassins d'interopérabilité). 
 
-A des fins de rétro-compatibilité on pourrait injecter dans l'agency_id les codes NAO des AO, comme le code 924 pour l'Occitanie ou 267 pour Adge par exemple. La norme contient le tableau complet des AO. 
+A des fins de rétro-compatibilité on pourrait injecter en plus de ce qui est proposé ci-dessous dans l'agency_id les codes NAO des AO, comme le code ``924`` pour l'Occitanie ou ``267`` pour Adge par exemple. La norme contient le tableau complet des AO. 
 
 Hormis cela il serait souhaitable de coder les AO sur une chaine de caractère de longueur constante de 4 caractères. La valeur ``agency_id`` n'est jamais exposé au public.
 
