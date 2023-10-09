@@ -217,31 +217,32 @@ Le caractère séparateur est le double point.
 
 Exemple : 
 
-Pour TISSEO : stops.zone_id = ``FR-OCC:TLS:001; FR-OCC:TLS:002``
+Pour TISSEO : stops.zone_id = ``FR-OCC:095:STLS:001; FR-OCC:095:STLS:002``
 
-Pour Ales'Y : stops.zone_id = ``FR-OCC:SMA:001; FR-OCC:SMA:002; FR-OCC:SMA:003``
+Pour Ales'Y : stops.zone_id = ``FR-OCC:111:SMTA:001; FR-OCC:111:SMTA:002; FR-OCC:111:SMTA:003``
 
 Le zéro n'est pas significatif, mais on écrit bien le numéro de zone sur 3 digits.
 
 Avec cette méthode, l'identité et l'unicité des zones sont conservées.
 
-Par défaut en l'absence de zone intra locale on code systématiquement avec trois zéro => stops.zone_id = ``FR-OCC-XXX-000``
+Par défaut en l'absence de zone intra locale on code systématiquement avec trois zéro 
 
-Pour le réseau BeeMob, cela donne : stops.zone_id = ``FR-OCC:BEME:000``
+* Région Occitanie : stops.zone_id = ``FR-OCC:924:0000:000``
+
+* Réseau BeeMob : stops.zone_id = ``FR-OCC:019:BEME:000``
 
 ## 2.2 Zone générique régionale
 
 L'espace hors zones locales, considéré comme espace "Région" est codé ainsi : 
 
-stops.zone_id = ``FR-OCC:OCC:000:000``
+stops.zone_id = ``FR-OCC:924:0000:000``
 
-Si la Région estime nécessaire de coder des zones par départements, on code avec le numéro de département, soit :  
+Si la Région estime nécessaire de coder des zones par départements, on code avec le numéro de département, maisour des raisons de lisibilité, on n'utilisera pas la racine d'agency_id avec sous-entité déclarée, mais celle avec le code de sous-entité générique à ``0000``, soit :  
 
-* stops.zone_id = ``FR-OCC:OCC:000:009``, pour l'Ariège
+* stops.zone_id = ``FR-OCC:924:0000:009``, pour l'Ariège
 
-* stops.zone_id = ``FR-OCC:OCC:000:082``, pour le Tarn et Garonne
+* stops.zone_id = ``FR-OCC:924:0000:082``, pour le Tarn et Garonne
 
-Pour des raisons de lisibilité, pour coder les zones sous-régionales on n'utilisera pas l'agency_id avec sous-entité déclarée, mais l'agency_id avec le code de sous-entité générique à ``000``.
 
 Schéma explicatif du codage des zones : 
 ![Schéma du zonage](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/57d74559-f31c-4c24-bb2f-53c34d137f66)
