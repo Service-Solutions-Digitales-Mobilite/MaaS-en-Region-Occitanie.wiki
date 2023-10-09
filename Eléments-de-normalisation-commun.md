@@ -107,34 +107,34 @@ La Région devra évoluer selon ce tableau, avec un codage de sous-entités rég
 
 agency_id liO actuel | agency_name | agency_id liO futur
 -- | -- | --
-000 | n'existe pas | FR-OCC:OCC:000  => correspond a tout le réseau liO
-109 | liO Occitanie 09 | FR-OCC:OCC:109
-209 | liO Occitanie 09 TS | FR-OCC:OCC:209
-111 | liO Occitanie 11 | FR-OCC:OCC:111
-211 | liO Occitanie 11 TS | FR-OCC:OCC:211
-212 | liO Occitanie 12 | FR-OCC:OCC:212
-212 | liO Occitanie 12 TS | FR-OCC:OCC:212
-130 | liO Occitanie 30 | FR-OCC:OCC:130
-230 | liO Occitanie 30 TS | FR-OCC:OCC:230
-131 | liO Occitanie 31 | FR-OCC:OCC:131
-231 | liO Occitanie 31 TS | FR-OCC:OCC:231
-132 | liO Occitanie 32 | FR-OCC:OCC:132
-232 | liO Occitanie 32 TS | FR-OCC:OCC:232
-134 | liO Occitanie 34 | FR-OCC:OCC:134
-234 | liO Occitanie 34 TS | FR-OCC:OCC:234
-146 | liO Occitanie 46 | FR-OCC:OCC:146
-246 | liO Occitanie 46 TS | FR-OCC:OCC:246
-148 | liO Occitanie 48 | FR-OCC:OCC:148
-248 | liO Occitanie 48 TS | FR-OCC:OCC:248
-165 | liO Occitanie 65 | FR-OCC:OCC:165
-265 | liO Occitanie 65 TS | FR-OCC:OCC:265
-166 | liO Occitanie 66 | FR-OCC:OCC:166
-266 | liO Occitanie 66 TS | FR-OCC:OCC:266
-181 | liO Occitanie 81 | FR-OCC:OCC:181
-281 | liO Occitanie 81 TS | FR-OCC:OCC:281
-n'existe pas | liO Occitanie 81 TAD | FR-OCC:OCC:381
-182 | liO Occitanie 82 | FR-OCC:OCC:182
-282 | liO Occitanie 82 TS | FR-OCC:OCC:282
+000 | n'existe pas | FR-OCC:924:000  => correspond a tout le réseau liO
+109 | liO Occitanie 09 | FR-OCC:924:109
+209 | liO Occitanie 09 TS | FR-OCC:924:209
+111 | liO Occitanie 11 | FR-OCC:924:111
+211 | liO Occitanie 11 TS | FR-OCC:924:211
+212 | liO Occitanie 12 | FR-OCC:924:212
+212 | liO Occitanie 12 TS | FR-OCC:924:212
+130 | liO Occitanie 30 | FR-OCC:924:130
+230 | liO Occitanie 30 TS | FR-OCC:924:230
+131 | liO Occitanie 31 | FR-OCC:924:131
+231 | liO Occitanie 31 TS | FR-OCC:924:231
+132 | liO Occitanie 32 | FR-OCC:924:132
+232 | liO Occitanie 32 TS | FR-OCC:924:232
+134 | liO Occitanie 34 | FR-OCC:924:134
+234 | liO Occitanie 34 TS | FR-OCC:924:234
+146 | liO Occitanie 46 | FR-OCC:924:146
+246 | liO Occitanie 46 TS | FR-OCC:924:246
+148 | liO Occitanie 48 | FR-OCC:924:148
+248 | liO Occitanie 48 TS | FR-OCC:924:248
+165 | liO Occitanie 65 | FR-OCC:924:165
+265 | liO Occitanie 65 TS | FR-OCC:924:265
+166 | liO Occitanie 66 | FR-OCC:924:166
+266 | liO Occitanie 66 TS | FR-OCC:924:266
+181 | liO Occitanie 81 | FR-OCC:924:181
+281 | liO Occitanie 81 TS | FR-OCC:924:281
+n'existe pas | liO Occitanie 81 TAD | FR-OCC:924:381
+182 | liO Occitanie 82 | FR-OCC:924:182
+282 | liO Occitanie 82 TS | FR-OCC:924:282
 
 ***
 
