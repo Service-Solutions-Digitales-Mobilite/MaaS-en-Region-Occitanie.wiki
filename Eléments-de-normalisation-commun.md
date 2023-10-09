@@ -60,21 +60,22 @@ Même logique que pour les Régions, mais on ajoute un codage alphabétique sur 
 
 Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id | proposition agency_name
 -- | -- | -- | -- | -- | --
-09 - Ariège | CA Pays Foix-Varilhes | "FOIX URBAIN" | "Foix Urbain" | FR-OCC:CPFV | L'Agglo-bus
-11 - Aude | CA Carcassonne Agglo | 1 | RTCA | FR-OCC:CAAG | RTCA
-11 - Aude | CA Le Grand Narbonne | TAN | Keolis NArbonne | FR-OCC:GDNA | Citibus
-12 - Aveyron | CA Rodez Agglomération | 1 | SATAR | FR-OCC:ROAG | Agglobus
-12 - Aveyron | CC Decazeville Communauté | TUB | "Transports Urbains du Bassin" | FR-OCC:DECO | TUB
-30 - Gard | CA de Nîmes Métropole | non fourni | TANGO | FR-OCC:NIMM | TANGO
-30 - Gard | SM transports publics du bassin d'Alès | non fourni | ville d'Alès | FR-OCC:SMTA | Ales'Y
-30 - Gard | Communauté d'Agglomération du Gard Rhodanien | non fourni | non fourni | FR-OCC:CAGR | UGGO
-31 - Haute-Garonne | SM des transports en commun de l'agglomération toulousaine | network:1 | Tisséo | FR-OCC:STLS | Tisséo
-32 - Gers | CA Grand Auch Coeur de Gascogne | non fourni | Alliance | FR-OCC:GACG | Alliance
-34 - Hérault | Montpellier Méditerranée Métropole | 1 | "TAM" | FR-OCC:MMME | TAM
-34 - Hérault | CA de Béziers-Méditerranée | 1 | beeMob | FR-OCC:BEME | beeMob
-34 - Hérault | CA Sète Agglopôle Méditerranée | 01 | Keolis Bassin de Thau | FR-OCC:CSAM | SAM
-34 - Hérault | CA du Pays de l'Or | TRANSPOR | Transp'Or | FR-OCC:PAOR | Transp'Or
-34 - Hérault | CA Hérault-Méditerranée | non fourni | Carpostal Agde | FR-OCC:HEME | CapBus
+09 - Ariège | CA Pays Foix-Varilhes | "FOIX URBAIN" | "Foix Urbain" | FR-OCC:449:CPFV | L'Agglo-bus
+11 - Aude | CA Carcassonne Agglo | 1 | RTCA | FR-OCC:113:CAAG | RTCA
+11 - Aude | CA Le Grand Narbonne | TAN | Keolis NArbonne | FR-OCC:121:GDNA | Citibus
+12 - Aveyron | CA Rodez Agglomération | 1 | SATAR | FR-OCC:130:ROAG | Agglobus
+12 - Aveyron | CC Decazeville Communauté | TUB | "Transports Urbains du Bassin" | FR-OCC:355:DECO | TUB
+30 - Gard | CA de Nîmes Métropole | non fourni | TANGO | FR-OCC:070:NIMM | TANGO
+30 - Gard | SM transports publics du bassin d'Alès | non fourni | ville d'Alès | FR-OCC:111:SMTA | Ales'Y
+30 - Gard | Communauté d'Agglomération du Gard Rhodanien | non fourni | non fourni | FR-OCC:424:CAGR | UGGO
+31 - Haute-Garonne | SM des transports en commun de l'agglomération toulousaine | network:1 | Tisséo | FR-OCC:095:STLS | Tisséo
+32 - Gers | CA Grand Auch Coeur de Gascogne | non fourni | Alliance | FR-OCC:112:GACG | Alliance
+34 - Hérault | Montpellier Méditerranée Métropole | 1 | "TAM" | FR-OCC:064:MMME | TAM
+34 - Hérault | CA de Béziers-Méditerranée | 1 | beeMob | FR-OCC:019:BEME | beeMob
+34 - Hérault | CA Sète Agglopôle Méditerranée | 01 | Keolis Bassin de Thau | FR-OCC:090:CSAM | SAM
+34 - Hérault | CA du Pays de l'Or | TRANSPOR | Transp'Or | FR-OCC:408:PAOR | Transp'Or
+34 - Hérault | CA Hérault-Méditerranée | non fourni | Carpostal Agde | FR-OCC:267:HEME | CapBus
+
 46 - Lot | Commune de Figeac | non fourni | Cars Delbos | FR-OCC:CFIG | Le bus Figeac
 46 - Lot | CA du Grand Cahors | 10189408 | Évidence Grand Cahors | FR-OCC:GDCA | Evidence
 48 - Lozère | Commune de Mende | non fourni | TUM | FR-OCC:CMEN | TUM
