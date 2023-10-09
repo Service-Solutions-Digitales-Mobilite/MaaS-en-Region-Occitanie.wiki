@@ -32,27 +32,24 @@ Question : En l'absence d'usage général de NeTex, comment transmettre l'inform
 
 ## 1.1 Régions Françaises et étrangères
 
+
+Pour définir une Région en tant que telle, on concatène donc le code ISO 3166 avec le code NAO et un code d'entité sous-régionale facultatif.
+
+Ce qui donne : 
+
 Régions | Code
 -- | --
-Occitanie | FR-OCC:XXX
-PACA | FR-PAC:XXX
-Nouvelle Aquitaine | FR-NAC:XXX
-Auvergne-Rhône-Alpes | FR-ARA:XXX
-Catalogne | ES-CT:XXX
+Occitanie | FR-OCC:924:000
+PACA | FR-PAC:920:000
+Nouvelle Aquitaine | FR-NAC:921
+Auvergne-Rhône-Alpes | FR-ARA:502:000
+Catalogne | ES-CT:000:000
 
-Pour définir une Région en tant que telle, on code XXX soit avec, à nouveau le code régional normalisé, soit avec``000``.
-
-Par exemple soit agency_id = ``FR-NAC:NAC``ou ``FR-NAC:000``. Le codage alphabétique semble plus lisible et non susceptible de mauvaise interprétation lors des opérations de traitement informatique.
-
-Au sein d'une Région, en l'absence d'entité sous-régionales connues ou déclarées, le code agency_id reste codé en ``FR-ARA:ARA`` par exemple.
-
-Si un codage sous-régional doit être porté dans le code, on ajoute 3 digits de ``001`` à ``999``.
-
-Par exemple : agency_id = ``FR-OCC:OCC:130`` => sous entité 130 de la Région Occitanie.
+Au sein d'une Région, en l'absence d'entité sous-régionales connues ou déclarées, le code est de sous-entité est ``000``.
 
 A priori la Région Occitanie utilisera ce codage de sous-entité, voir plus bas.
 
-On peut envisager de coder avec ``000`` toute les agency_id sans sous-entités, soit par exemple : ``FR-PAC:PAC:000``
+Limite de la norme NF P 99-502 : pas de code pour la Catalogne, dans l'attente on laisse la valeur NAO à ``000``
 
 ## 1.2 AOMU
 
