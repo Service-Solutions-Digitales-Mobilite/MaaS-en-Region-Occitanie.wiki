@@ -91,13 +91,13 @@ Il s'agit des AO dont une partie du territoire est sur l'Occitanie, ou stricteme
 
 Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id | proposition agency_name | Spécificité
 -- | -- | -- | -- | -- | -- | --
-84 - Vaucluse | CA du Grand Avignon | 1 | CAA | FR-PAC:CAGA | Orizo | partie du territoire en Occitanie
-13 - Bouches du Rhône | CA Arles-Crau-Camargue-Montagnette | 1 | ENVIA | FR-PAC:ACCM | Envia | terminus de LR liO
-64 - Pyrénées Atlantiques | SM Pau Béarn Pyrénées mobilités | IDE_PlEsp1 | IDELIS (Pau) | FR-NAC:PBPM | Idelis | terminus de LR liO
-40 - Landes  | CA Mont de Marsan Agglomération | nd | TMA | FR-NAC:MDMA | -- | terminus de LR liO
-47 - Lot et Garonne | CA Agglomération d'Agen | Urbain | Urbain | FR-NAC:CAAG | Tempobus | terminus de LR liO
-15 - Cantal | CA du Bassin d'Aurillac | AURILLAC:Operator:1 | STABUS | FR-ARA:CABA | -- | terminus de LR liO. gtfs dans le dataset ARA
-43 - Haute-Loire | CA du Puy-en-Velay | PUY_EN_VELAY:Operator:1 | RTCA URBAIN MOBILITE EN VELAY | FR-ARA:CAPV | -- | terminus de LR liO. gtfs dans le dataset ARA
+84 - Vaucluse | CA du Grand Avignon | 1 | CAA | FR-PAC:013:CAGA | Orizo | partie du territoire en Occitanie
+13 - Bouches du Rhône | CA Arles-Crau-Camargue-Montagnette | 1 | ENVIA | FR-PAC:236:ACCM | Envia | terminus de LR liO
+64 - Pyrénées Atlantiques | SM Pau Béarn Pyrénées mobilités | IDE_PlEsp1 | IDELIS (Pau) | FR-NAC:073:PBPM | Idelis | terminus de LR liO
+40 - Landes  | CA Mont de Marsan Agglomération | nd | TMA | FR-NAC:129:MDMA | -- | terminus de LR liO
+47 - Lot et Garonne | CA Agglomération d'Agen | Urbain | Urbain | FR-NAC:301:CAAG | Tempobus | terminus de LR liO
+15 - Cantal | CA du Bassin d'Aurillac | AURILLAC:Operator:1 | STABUS | FR-ARA:137:CABA | -- | terminus de LR liO. gtfs dans le dataset ARA
+43 - Haute-Loire | CA du Puy-en-Velay | PUY_EN_VELAY:Operator:1 | RTCA URBAIN MOBILITE EN VELAY | FR-ARA:148:CAPV | -- | terminus de LR liO. gtfs dans le dataset ARA
 
 ## 1.3 Réseau liO (Région Occitanie)
 
