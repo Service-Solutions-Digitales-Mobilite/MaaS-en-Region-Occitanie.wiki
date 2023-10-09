@@ -39,13 +39,13 @@ Ce qui donne :
 
 Régions | Code
 -- | --
-Occitanie | FR-OCC:924:000
-PACA | FR-PAC:920:000
-Nouvelle Aquitaine | FR-NAC:921
-Auvergne-Rhône-Alpes | FR-ARA:502:000
-Catalogne | ES-CT:000:000
+Occitanie | FR-OCC:924:0000
+PACA | FR-PAC:920:0000
+Nouvelle Aquitaine | FR-NAC:921:0000
+Auvergne-Rhône-Alpes | FR-ARA:502:0000
+Catalogne | ES-CT:000:0000
 
-Au sein d'une Région, en l'absence d'entité sous-régionales connues ou déclarées, le code est de sous-entité est ``000``.
+Au sein d'une Région, en l'absence d'entité sous-régionales connues ou déclarées, le code de sous-entité est ``0000``.
 
 A priori la Région Occitanie utilisera ce codage de sous-entité, voir plus bas.
 
@@ -53,7 +53,8 @@ Limite de la norme NF P 99-502 : pas de code pour la Catalogne, dans l'attente o
 
 ## 1.2 AOMU
 
-Les tableaux suivants portent une proposition de codage des AOMU sur 4 lettres.
+Les tableaux suivants portent une proposition de codage des AOMU. 
+Même logique que pour les Régions, mais on ajoute un codage alphabétique sur 4 lettres en fin de valeur.
 
 ### 1.2.1 AOMU en Région Occitanie
 
