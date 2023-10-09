@@ -75,11 +75,11 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 34 - Hérault | CA Sète Agglopôle Méditerranée | 01 | Keolis Bassin de Thau | FR-OCC:090:CSAM | SAM
 34 - Hérault | CA du Pays de l'Or | TRANSPOR | Transp'Or | FR-OCC:408:PAOR | Transp'Or
 34 - Hérault | CA Hérault-Méditerranée | non fourni | Carpostal Agde | FR-OCC:267:HEME | CapBus
+46 - Lot | Commune de Figeac | non fourni | Cars Delbos | FR-OCC:283:CFIG | Le bus Figeac
+46 - Lot | CA du Grand Cahors | 10189408 | Évidence Grand Cahors | FR-OCC:132:GDCA | Evidence
+48 - Lozère | Commune de Mende | non fourni | TUM | FR-OCC:282:CMEN | TUM
+66 - Pyrénées-Orientales | CU Perpignan Méditerranée Métropole | 1 | Sankéo | FR-OCC:075:CPMM | Sankéo
 
-46 - Lot | Commune de Figeac | non fourni | Cars Delbos | FR-OCC:CFIG | Le bus Figeac
-46 - Lot | CA du Grand Cahors | 10189408 | Évidence Grand Cahors | FR-OCC:GDCA | Evidence
-48 - Lozère | Commune de Mende | non fourni | TUM | FR-OCC:CMEN | TUM
-66 - Pyrénées-Orientales | CU Perpignan Méditerranée Métropole | 1 | Sankéo | FR-OCC:CPMM | Sankéo
 81 - Tarn | CA de l'Albigeois (C2A) | 1 | Grand Albigeois | FR-OCC:CC2A | libéA
 81 - Tarn | CA de Castres Mazamet | non fourni | Transports publics Libellus | FR-OCC:CAMA | Libellus
 81 - Tarn | CA de l'Albigeois (C2A) | 5 | Grand Albigeois_Navettes | FR-OCC:CC2A | libéA
