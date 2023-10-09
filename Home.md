@@ -4,4 +4,6 @@ Cette documentation expose la spécification des jeux de données GTFS de la Ré
 
 L'objectif est également la recherche d'une convergence des pratiques lors de la production des référentiels, c'est à dire la définition des espaces sémantiques communs dans le cadre d'un langage structuré de description imposé (typiquement GTFS).
 
+Objectif parallèle, anticiper le passage au Netex en établissant des structures de données utiles au data parsing gtfs → netex.
+
 C'est un travail préparatoire en mode brouillon.
