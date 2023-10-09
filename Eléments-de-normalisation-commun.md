@@ -14,9 +14,11 @@ La codification ISO des EPCI ne semble pas exister.
 
 Il existe la norme NF P 99-502 dont la dernière version serait celle de 2020. Cette norme est étroitement liée à l'écosystème des standards de billettique Français (au sens billettiques avec contrat écrit dans la carte porteuse i.e. Calypso). Cette norme attribue à chaque AO un code **NAO** (Numéro d'identification des Autorités Organisatrices de la mobilité et des bassins d'interopérabilité). 
 
-A des fins de rétro-compatibilité on pourrait injecter en plus de ce qui est proposé ci-dessous dans l'agency_id les codes NAO des AO, comme le code ``924`` pour l'Occitanie ou ``267`` pour Adge par exemple. La norme contient le tableau complet des AO. 
+A des fins de rétro-compatibilité on injecte dans l'agency_id les codes NAO des AO, comme le code ``924`` pour l'Occitanie ou ``267`` pour Adge par exemple. La norme contient le tableau complet des AO Françaises. 
 
-Hormis cela il serait souhaitable de coder les AO sur une chaine de caractère de longueur constante de 4 caractères. La valeur ``agency_id`` n'est jamais exposé au public.
+Hormis cela il serait souhaitable de coder les AO sur une chaine de caractère de longueur constante de 4 caractères.
+
+La valeur ``agency_id`` n'est jamais exposé au public.
 
 La valeur ``agency_name`` est au contraire exposée au public, il semble logique d'injecter dans ce champ de nom commercial des réseaux.
 
@@ -27,7 +29,7 @@ GTFS | NeTEx
 Question : En l'absence d'usage général de NeTex, comment transmettre l'information du transporteur/exploitant (Operator) si cette information est nécessaire ? Voir en fin de chapitre pour les possibilités.
 
 ***
-**Par principe le caractère séparateur entre éléments de codage des valeurs de champ est le double point vertical (code ASCII 58 en décimal ou 3A en hexadécimal.)**
+**Par principe le caractère séparateur entre éléments de codage des valeurs de champ est le double point vertical (code ASCII 58 en décimal ou 3A en hexadécimal).**
 ***
 
 ## 1.1 Régions Françaises et étrangères
@@ -158,7 +160,7 @@ Par conséquent ``0248`` signifie : sous entité géographique du 48, réseau sc
 
 Ce codage permet donc également d'embarquer dans l'agency_id les types de service pour la Région.
 
-A noter que ce code de sous-entité pour la Région Occitanie permettra lors du parsing GTFS>>NETEX de passer du code de sous-entité à ``OrganisationPart>organisationnalUnit``
+A noter que ce code de sous-entité pour la Région Occitanie permettra lors du parsing GTFS → NETEX de passer du code de sous-entité à ``OrganisationPart:organisationnalUnit``
 
 Le réseau du Grand Albigeois peut utiliser ce codage pour spécifier ses niveaux de service.
 
@@ -198,6 +200,7 @@ La table devra être le plus proche possible de celle prévue en Netex pour les 
 
 # 2. stops.zone_id
 
+→ data parsing
 GTFS | NeTEx
 -- | --
 ``stops.zone_id`` | ``Zone:TariffZone:``
