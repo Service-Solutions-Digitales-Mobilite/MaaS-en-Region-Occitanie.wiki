@@ -245,7 +245,7 @@ Si la Région estime nécessaire de coder des zones par départements, on code a
 
 
 Schéma explicatif du codage des zones : 
-![Schéma du zonage](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/57d74559-f31c-4c24-bb2f-53c34d137f66)
+![Schéma du zonage](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/9715a368-41ef-4b7b-b8da-00970f456f3b)
 
 
 # 3. Fare_attributes.fare_id
