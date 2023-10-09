@@ -171,18 +171,24 @@ AURA code de la manière suivante dans son agrégat :
 ``agency_id`` = ``ANNEMASSE:Operator:1``
 
 NAQ Code ainsi : 
+* ``CA_DU_MARSAN:Operator:M2M``
+* ``CA_DU_NIORTAIS:Operator:TAN``
 * ``GRAND_POITIERS:Operator:1``
 * ``GRAND_POITIERS:Operator:2``
 
-Si on convient que le codage des AO se fait tel que décrit dans ce chapitre, on peut imaginer suivre cette méthode déjà utilisée par d'autres Régions : 
+Si on convient que le codage des AO se fait tel que décrit dans ce chapitre, on peut imaginer suivre cette méthode déjà utilisée par d'autres Régions.
+ 
 Prendre le code agency_id et ajouter la balise operator de la manière suivante : 
 
-``agency_id`` = ``FR-OCC:449:CPFV:Operator:Exploitant``
+``agency_id`` = ``FR-OCC:449:CPFV:Operator:xxxxxxxxxxx``
 
-Reste à normaliser le codage  des operators, le mélange chiffre et texte au sein d'un m^me agrégat ne semble pas la meilleure option.
-Un codage chiffré nécessite par ailleurs une table de correspondance.
+Reste à normaliser le codage  des operators, le mélange chiffre et texte au sein d'un même agrégat ne semble pas la meilleure option.
+Un codage chiffré nécessite par ailleurs une table de correspondance et des valeurs textuelles probablement aussi, afin de garantir la compatibilité ascendance vers Netex.
+A ma connaissance cette table n'existe pas en référence GTFS, pas même en extensions candidates.
 
-OBJECTIF : normaliser au niveau régional une base des transporteurs. A FAIRE
+La table devra être le plus proche possible de celle prévue en Netex pour les organisations avec la valeur ``OrganisationType = operator``
+
+**OBJECTIF : normaliser au niveau régional une base des transporteurs. A FAIRE**
 
 
 # 2. stops.zone_id
