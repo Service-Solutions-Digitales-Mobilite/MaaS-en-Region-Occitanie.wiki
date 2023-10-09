@@ -168,7 +168,10 @@ Dans les autres Régions :
 
 AURA code de la manière suivante dans son agrégat : 
 
-``agency_id`` = ``ANNEMASSE:Operator:1``
+* ``ANNEMASSE:Operator:1``
+* ``ANNONAY:Operator:default``
+* ``ARDECHE:Company:0``
+* ``ARLYSERE:Operator:ARB``
 
 NAQ Code ainsi : 
 * ``CA_DU_MARSAN:Operator:M2M``
