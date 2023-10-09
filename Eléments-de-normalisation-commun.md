@@ -252,7 +252,9 @@ Schéma explicatif du codage des zones :
 
 IL est possible de considérer le fare_id comme un identifiant unique brut, sans informations particulières porté par ce champ de donnée.
 
-En contexte régional et en attendant (et pour faciliter) la généralisation de NETEX, du Compte Mobilité Standardisé et d'autres éléments de standardisation/normalisation on utilisera une Id enrichie afin de faciliter l'interopérabilité des titres.
+En contexte régional et en attendant (et pour faciliter) la généralisation de NETEX, du Compte Mobilité Standardisé (CMS) et d'autres éléments de standardisation/normalisation on utilisera une Id enrichie afin de faciliter l'interopérabilité des titres.
+
+A noter que le projet de normalisation CMS ne porte pas (ou pas encore ?) de notions ni de statut client ni de définition de titre de transport (en considérant la notion de titre comme très largement plus vaste que le seul titre traditionnel).
 
 Ci-dessous les principes candidats : 
 
