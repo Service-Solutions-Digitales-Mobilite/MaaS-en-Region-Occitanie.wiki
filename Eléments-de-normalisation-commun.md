@@ -24,7 +24,7 @@ GTFS | NeTEx
 -- | --
 ``agency_`` | ``OrganisationType:Authority`` <br /> ou <br /> ``OrganisationType:Operator`` <br /> Dans notre contexte une agency = Authority
 
-Question :En l'absence d'usage général de NeTex, comment transmettre l'information du transporteur/exploitant (Operator) si cette information est nécessaire ? Voir en fin de chapitre pour les possibilités.
+Question : En l'absence d'usage général de NeTex, comment transmettre l'information du transporteur/exploitant (Operator) si cette information est nécessaire ? Voir en fin de chapitre pour les possibilités.
 
 ***
 **Par principe le caractère séparateur entre éléments de codage des valeurs de champ est le double point vertical (code ASCII 58 en décimal ou 3A en hexadécimal.)**
