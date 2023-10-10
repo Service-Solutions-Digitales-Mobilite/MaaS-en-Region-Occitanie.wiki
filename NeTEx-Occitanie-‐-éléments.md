@@ -6,8 +6,8 @@ Mode brouillon dans tous les sens du terme.
 <!-- ***CODESPACE*** -->
 <codespace>
 <Codespace id="FR-OCC-924">
-<Xmlns>OCC</Xmlns>
-<XmlnsUrl>https://lio-occitanie.fr</XmlnsUrl>
+<Xmlns>FR-OCC-924</Xmlns>
+<XmlnsUrl>https://www.lio-occitanie.fr</XmlnsUrl>
 <Description>Région Occitanie Midi-Pyrénées</Description>
 </Codespace>
 </codespace>
