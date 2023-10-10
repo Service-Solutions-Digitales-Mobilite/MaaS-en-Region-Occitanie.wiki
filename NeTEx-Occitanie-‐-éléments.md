@@ -18,4 +18,16 @@ La valeur [CODESPACE]``FR-OCC`` servira donc systématiquement de valeur de déb
 
 ### Organisation
 
+```XML
+<Authority version="any" id="FR-OCC:Authority:1:ISO3166-2">
+        <PublicCode>liO Occitanie</PublicCode>
+          <CompanyNumber>NAO924</CompanyNumber>
+          <Name>Région Occitanie</Name>
+          <Description>Réseau interurbain de transport routier et ferré de la Région Occitanie</Description>
+          <ContactDetails>
+            <Url>https://www.lio-occitanie.fr/</Url>
+          </ContactDetails>
+          <OrganisationType>authority</OrganisationType>
+        </Authority>
+```
 
