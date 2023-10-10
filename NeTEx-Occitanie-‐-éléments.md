@@ -2,7 +2,7 @@ Mode brouillon dans tous les sens du terme.
 
 ### Codespace
 
-```
+```XML
 <!-- ***CODESPACE*** -->
 <codespace>
 <Codespace id="FR-OCC-924">
