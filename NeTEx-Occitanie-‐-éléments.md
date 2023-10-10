@@ -12,3 +12,8 @@ Mode brouillon dans tous les sens du terme.
 </Codespace>
 </codespace>
 ```
+La valeur [CODESPACE]``FR-OCC-924`` servira donc systématiquement de valeur de début pour tous les identifiants (exception des arrêts, à voir).
+
+### Organisation
+
+
