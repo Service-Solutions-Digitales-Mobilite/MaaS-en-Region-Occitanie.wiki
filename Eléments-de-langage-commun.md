@@ -1,4 +1,6 @@
-Afin de garantir la cohérence des données entre les référentiels de réseau, il semble indispensable de normaliser certaines données, ce qui facilitera par ailleurs l'agrégation régionale des réseaux (en GTFS dans un premier temps) et la transposition ultérieure vers NETEX.
+Afin de garantir la cohérence des données entre les référentiels de réseau, il semble indispensable de "normaliser" certaines données, ce qui facilitera par ailleurs l'agrégation régionale des réseaux (en GTFS dans un premier temps) et la transposition ultérieure vers NETEX.
+
+Dans certains cas le data parsing gtfs vers Netex sera proposé afin de lever toute ambiguïté.
 
 On expose ainsi ces sujets ici.
 
