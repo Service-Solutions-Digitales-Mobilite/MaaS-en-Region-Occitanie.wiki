@@ -26,9 +26,11 @@ Penser à déclarer également en Codespace un référentiel de projection géog
           <Name>Région Occitanie</Name>
           <Description>Réseau interurbain de transport routier et ferré de la Région Occitanie</Description>
           <ContactDetails>
-            <Url>https://www.lio-occitanie.fr/</Url>
+           <Email></Email>
+           <Phone>+33806800350</Phone>
+           <Url>https://www.lio-occitanie.fr/</Url>
           </ContactDetails>
           <OrganisationType>authority</OrganisationType>
-        </Authority>
+        </Authority>       
 ```
 
