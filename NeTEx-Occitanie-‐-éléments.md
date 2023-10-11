@@ -13,6 +13,8 @@ Pour la Région, comme en GTFS on prend le code ISO 3166-2.
 ```
 La valeur [CODESPACE]``FR-OCC`` servira donc systématiquement de valeur de début de chaine de caractère pour tous les identifiants (exception des arrêts, à voir).
 
+Penser à déclarer également en Codespace un référentiel de projection géographique 'ex : OSM, IGN etc.)
+
 ### Organisation
 
 ```XML
