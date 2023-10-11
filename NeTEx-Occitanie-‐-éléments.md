@@ -1,5 +1,7 @@
 Mode brouillon dans tous les sens du terme.
 
+La référence normative pour ce travail est NeTEX - Profil Français de NeTEx V2.2
+
 ### Codespace
 
 Pour la Région, comme en GTFS on prend le code ISO 3166-2.
