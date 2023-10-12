@@ -302,12 +302,12 @@ Statut client | TP | Tout Public |  
 
 Ordre de codage des valeurs : 
 
-``titre:validité:format:colisage:canal de vente:statut``
+``titre:validité:format:colisage:canal de vente:statut client``
 
 ``t:v:f:c:v:s``
 
 Exemples : 
-fare_id | explication litterale
+fare_id | explication littérale
 -- | --
 U:D:THER:001:AB:TP | 1 ticket unitaire à décompte vendu à bord   sur papier thermique
 U:D:NFCE:001:AG:TP | 1 ticket unitaire à décompte vendu en agence sur carte sans contact
