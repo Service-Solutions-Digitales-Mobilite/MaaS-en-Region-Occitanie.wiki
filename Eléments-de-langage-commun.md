@@ -278,24 +278,24 @@ Validité | D | à décompte |  
   | C | calendaire | soit de date à date, soit début/fin de période calendaire,   c'est le vendeur qui reste maître de sa politique de vente
   | G | glissant à la validation | à la 1er validation
   |   |   |  
-Format | PAP | papier (thermique) | 
-  | NFC | NFC via support sans contact | Support carte physique ou émulé en wallet. Hors Calypso_Intercode  
-  | CB2D | CB2D | papier ou écran  
-  | CARD | SmartCard | Carte à puce ou sans contact Calypso  
-  | TEXT | SMS+ |  
-  | MTIK | mobile-ticket | toutes formes de ticketing mobile non normalisé (ex. AirWeb, FairTiq, etc.) 
-  | CB | carte bancaire |  CB en tant que support de titre en OpenPaiement
+Format | paperTicket | papier (thermique) | 
+  | nfc | NFC via support sans contact | Support carte physique ou émulé en wallet. Hors Calypso_Intercode  
+  | cb2d | CB2D | papier ou écran. Le profil Netex tarifs FR v1.3 ne traite que du code barre.
+  | smartCard | SmartCard | Carte à puce ou sans contact Calypso  
+  | sms | SMS+ |  
+  | mobileApp | mobile-ticket | toutes formes de ticketing mobile non normalisé (ex. AirWeb, FairTiq, etc.) 
+  | card | carte bancaire |  CB en tant que support de titre en OpenPaiement
   |   |   |  
 Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 pour tous les titres sauf C <br />par défaut à 010 pour les C
   | 000 | Valeur réservée pour les   canaux de vente TR, OP
   |   |   |  
-Canal de vente | AB | A bord |  
+Canal de vente | onBoard | A bord |  
   | agency | Agence |  
   | other | Dépositaire, etc. | dépositaire peut être commerce ou entité touristique. Tout vendeur externe à un réseau / AO de transport
-  | onlineAccount | Télévente | eboutique
-  | mobileDevice | sur terminal mobile | m-ticket, SMS+, etc.
-  | journeyTrack | Trace GPS | Reconstitution du voyage par GPS/GTFS. le profil Netex tarifs FR v1.3 ne traite pas ce cas.
-  | openPayment | Open Payment | le profil Netex tarifs FR v1.3 ne traite pas de l'OP (sauf erreur).
+  | onlineAccount | Télévente | eboutique 
+  | mobileDevice | sur terminal mobile | m-ticket, SMS+, etc. 
+  | journeyTrack | Trace GPS | Reconstitution du voyage par GPS/GTFS. Le profil Netex tarifs FR v1.3 ne traite pas ce cas. 
+  | openPayment | Open Payment | Le profil Netex tarifs FR v1.3 ne traite pas de l'OP (sauf erreur). 
   |   |   |  
 Statut client | TP | Tout Public |  
   | JE | Jeune |  
