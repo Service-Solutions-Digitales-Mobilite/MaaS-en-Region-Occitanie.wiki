@@ -312,12 +312,11 @@ _  | onlineAccount | Télévente | eboutique avec compte client | DistributionCh
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
-Statut client | TP | Tout Public |  |
-  | JE | Jeune |  |
-  | AS | Ayant-droit social |  |
-  | SE | Sénior |  |
-  | AU | Autre |  |
-
+Statut client | anyone | Tout Public |  | tarifs FR v1.3 A.2.4 UserProfile::UserType
+  | youngPerson | Jeune | En contexte réseau liO, moins de 26 ans | tarifs FR v1.3 A.2.4 UserProfile::UserType <br /> nécessitera de coder UserProfileQualificationGroup::Minium age et ::MaximumAge
+  | jobSeeker | Ayant-droit social |  | formellement en netex jobSeeker= chômeur, la notion d'ayant-droit social est différente et globale mais n'existe pas en netex
+  | senior | Sénior | n'existe pas en contexte réseau liO | tarifs FR v1.3 A.2.4 UserProfile::UserType
+  
 Ordre de codage des valeurs : 
 
 ``titre:validité:format:colisage:canal de vente:statut client``
