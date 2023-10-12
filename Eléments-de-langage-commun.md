@@ -266,11 +266,11 @@ Ci-dessous les principes candidats :
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
-Titre | U | Ticket unitaire |  |
+Titre | singleTrip | Ticket unitaire | Tarifs FR v1.3 6.7 PreassignedFareProduct::ProductType   |
   | C | Carnet de ticket |  |
-  | J | Pass Journée |  |
+  | dayPass | Pass Journée |  |
   | H | Pass hebdomadaire | | 
-  | M | Abonnement mensuel | | 
+  | periodPass | Abonnement sur une période | | 
   | A | Abonnement annuel |  |
   | T | Tourisme | le périmètre de validité est déterminé dans les acceptations à la validation ou d'usage |
   |   |   |  |
@@ -284,20 +284,23 @@ Validité | D | à décompte |  |
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
-Format | paperTicket | ticket papier | En contexte réseau liO :  papier thermique  | TypeOfTravelDocument::MediaType
+Format | paperTicket | ticket papier | En contexte réseau liO :  papier thermique  | Tarifs FR v1.3 6.8.2 TypeOfTravelDocument::MediaType
   | nfc | NFC via support sans contact | Support carte physique ou émulé en wallet. Hors Calypso_Intercode | Netex considère le nfc comme TypeOfTravelDocument::Machine-Readable et non MediaType
   | cb2d | CB2D | papier ou écran. | Le profil Netex tarifs FR v1.3 ne traite que du code barre. <br /> **Nlle valeur de MediaType** 
-_  | smartCard | SmartCard | Carte à puce ou sans contact Calypso | TypeOfTravelDocument::MediaType
-  | sms | SMS+ |  | TypeOfTravelDocument::MediaType
-  | mobileApp | mobile-ticket | toutes formes de ticketing mobile non normalisé (ex. AirWeb, FairTiq, etc.) | TypeOfTravelDocument::MediaType
-  | card | carte bancaire |  CB en tant que support de titre en OpenPaiement | TypeOfTravelDocument::MediaType
+_  | smartCard | SmartCard | Carte à puce ou sans contact Calypso | Tarifs FR v1.3 6.8.2 TypeOfTravelDocument::MediaType
+  | sms | SMS+ |  | Tarifs FR v1.3 6.8.2 TypeOfTravelDocument::MediaType
+  | mobileApp | mobile-ticket | toutes formes de ticketing mobile non normalisé (ex. AirWeb, FairTiq, etc.) | Tarifs FR v1.3 6.8.2 TypeOfTravelDocument::MediaType
+  | card | carte bancaire |  CB en tant que support de titre en OpenPaiement | Tarifs FR v1.3 6.8.2 TypeOfTravelDocument::MediaType
   |   |   |  |
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
 Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 pour tous les titres sauf C <br />par défaut à 010 pour les C |
   | 000 | Valeur réservée pour les   canaux de vente TR, OP |
-  |   |   |  
+  | M  | Valeur réservée pour les periodPass mensuels  | en clair : ``periodPass:M`` = ABO mensuel |
+  | A | Valeur réservée pour les periodPass annuels | en clair : ``periodPass:A`` = ABO mensuel |
+  | W | Valeur réservée pour les periodPass hebdomadaire | en clair : ``periodPass:w`` = pass hebdomadaire |
+
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
@@ -314,8 +317,9 @@ Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
 Statut client | anyone | Tout Public |  | tarifs FR v1.3 A.2.4 UserProfile::UserType
   | youngPerson | Jeune | En contexte réseau liO, moins de 26 ans | tarifs FR v1.3 A.2.4 UserProfile::UserType <br /> nécessitera de coder UserProfileQualificationGroup::Minium age et ::MaximumAge
-  | jobSeeker | Ayant-droit social |  | formellement en netex jobSeeker= chômeur, la notion d'ayant-droit social est différente et globale mais n'existe pas en netex
+  | jobSeeker | Ayant-droit social |  | formellement en netex jobSeeker= chômeur, la notion d'ayant-droit social est différente et plus large mais n'existe pas en netex
   | senior | Sénior | n'existe pas en contexte réseau liO | tarifs FR v1.3 A.2.4 UserProfile::UserType
+
   
 Ordre de codage des valeurs : 
 
