@@ -278,8 +278,8 @@ Validité | D | à décompte |  
   | C | calendaire | soit de date à date, soit début/fin de période calendaire,   c'est le vendeur qui reste maître de sa politique de vente
   | G | glissant à la validation | à la 1er validation
   |   |   |  
-Format | THER | papier thermique |  
-  | NFC | NFC via support sans contact | Support carte physique ou émulé en wallet. Hors Calypso+Intercode
+Format | PAP | papier (thermique) |  
+  | NFC | NFC via support sans contact | Support carte physique ou émulé en wallet. Hors Calypso+Intercode 
   | CARD | SmartCard | Carte à puce ou sans contact Calypso
   | CB2D | CB2D | papier ou écran
   | TEXT | SMS+ |  
