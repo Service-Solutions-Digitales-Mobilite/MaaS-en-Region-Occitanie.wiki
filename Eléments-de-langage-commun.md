@@ -283,8 +283,7 @@ Format | THER | papier thermique |  
   | MTIK | mobile-ticket | toutes formes de ticketing mobile non normalisé (ex. AirWeb, FairTiq, etc.) 
   | CB | carte bancaire |  CB en tant que support de titre en OpenPaiement
   |   |   |  
-Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 pour tous les titres sauf C, J et H
-  |   |   | par défaut à 010 pour les C
+Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 pour tous les titres sauf C <br />par défaut à 010 pour les C
   | 000 | Valeur réservée pour les   canaux de vente TR, OP
   |   |   |  
 Canal de vente | AB | A bord |  
