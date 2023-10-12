@@ -268,9 +268,9 @@ Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
 Titre | singleTrip | Ticket unitaire | Tarifs FR v1.3 6.7 PreassignedFareProduct::ProductType   |
   | C | Carnet de ticket |  |
-  | dayPass | Pass Journée |  |
+  | dayPass | Pass Journée |  | Tarifs FR v1.3 6.7 PreassignedFareProduct::ProductType
   | H | Pass hebdomadaire | | 
-  | periodPass | Abonnement sur une période | | 
+  | periodPass | Abonnement sur une période | netex ne fait pas structurellement la distinction entre abonnemenst de durée variables. | Tarifs FR v1.3 6.7 PreassignedFareProduct::ProductType
   | A | Abonnement annuel |  |
   | T | Tourisme | le périmètre de validité est déterminé dans les acceptations à la validation ou d'usage |
   |   |   |  |
@@ -298,8 +298,8 @@ Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 pour tous les titres sauf C <br />par défaut à 010 pour les C |
   | 000 | Valeur réservée pour les   canaux de vente TR, OP |
   | M  | Valeur réservée pour les periodPass mensuels  | en clair : ``periodPass:M`` = ABO mensuel |
-  | A | Valeur réservée pour les periodPass annuels | en clair : ``periodPass:A`` = ABO mensuel |
-  | W | Valeur réservée pour les periodPass hebdomadaire | en clair : ``periodPass:w`` = pass hebdomadaire |
+_  | A  | Valeur réservée pour les periodPass annuels  | en clair : ``periodPass:A`` = ABO mensuel |
+_  | W  | Valeur réservée pour les periodPass hebdomadaire  | en clair : ``periodPass:w`` = pass hebdomadaire |
 
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
