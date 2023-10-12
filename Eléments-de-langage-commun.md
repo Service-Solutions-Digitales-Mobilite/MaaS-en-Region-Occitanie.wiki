@@ -260,43 +260,55 @@ IL est possible de considérer le fare_id comme un identifiant unique brut, sans
 
 En contexte régional et en attendant (et pour faciliter) la généralisation de NETEX, du Compte Mobilité Standardisé (CMS) et d'autres éléments de standardisation/normalisation on utilisera une Id enrichie afin de faciliter l'interopérabilité des titres.
 
-A noter que le projet de normalisation CMS ne porte pas (ou pas encore ?) de notions ni de statut client ni de définition de titre de transport (en considérant la notion de titre comme très largement plus vaste que le seul titre traditionnel).
+A noter que le projet de normalisation CMS ne porte pas (ou pas encore ?) de notions de statut client.
 
 Ci-dessous les principes candidats : 
 
-Objet | Valeurs autorisées | Signification | Remarque
--- | -- | -- | --
-Titre | U | Ticket unitaire |  
-  | C | Carnet de ticket |  
-  | J | Pass Journée |  
-  | H | Pass hebdomadaire |  
-  | M | Abonnement mensuel |  
-  | A | Abonnement annuel |  
-  | T | Tourisme | le périmètre de validité est déterminé dans les acceptations à la validation ou d'usage
+Objet | Valeurs autorisées | Signification | Remarque | référence Netex
+-- | -- | -- | -- | --
+Titre | U | Ticket unitaire |  |
+  | C | Carnet de ticket |  |
+  | J | Pass Journée |  |
+  | H | Pass hebdomadaire | | 
+  | M | Abonnement mensuel | | 
+  | A | Abonnement annuel |  |
+  | T | Tourisme | le périmètre de validité est déterminé dans les acceptations à la validation ou d'usage |
+  |   |   |  |
+
+Objet | Valeurs autorisées | Signification | Remarque | référence Netex
+-- | -- | -- | -- | --
+Validité | D | à décompte |  |
+  | C | calendaire | soit de date à date, soit début/fin de période calendaire, c'est le vendeur qui reste maître de sa politique de vente |
+  | G | glissant à la validation | à la 1er validation |
+  |   |   |  |
+
+Objet | Valeurs autorisées | Signification | Remarque | référence Netex
+-- | -- | -- | -- | --
+Format | paperTicket | papier (thermique) | |
+  | nfc | NFC via support sans contact | Support carte physique ou émulé en wallet. Hors Calypso_Intercode | 
+  | cb2d | CB2D | papier ou écran. | Le profil Netex tarifs FR v1.3 ne traite que du code barre
+  | smartCard | SmartCard | Carte à puce ou sans contact Calypso |
+  | sms | SMS+ |  |
+  | mobileApp | mobile-ticket | toutes formes de ticketing mobile non normalisé (ex. AirWeb, FairTiq, etc.) |
+  | card | carte bancaire |  CB en tant que support de titre en OpenPaiement |
+  |   |   |  |
+
+Objet | Valeurs autorisées | Signification | Remarque | référence Netex
+-- | -- | -- | -- | --
+Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 pour tous les titres sauf C <br />par défaut à 010 pour les C |
+  | 000 | Valeur réservée pour les   canaux de vente TR, OP |
   |   |   |  
-Validité | D | à décompte |  
-  | C | calendaire | soit de date à date, soit début/fin de période calendaire,   c'est le vendeur qui reste maître de sa politique de vente
-  | G | glissant à la validation | à la 1er validation
-  |   |   |  
-Format | paperTicket | papier (thermique) | 
-  | nfc | NFC via support sans contact | Support carte physique ou émulé en wallet. Hors Calypso_Intercode  
-  | cb2d | CB2D | papier ou écran. Le profil Netex tarifs FR v1.3 ne traite que du code barre.
-  | smartCard | SmartCard | Carte à puce ou sans contact Calypso  
-  | sms | SMS+ |  
-  | mobileApp | mobile-ticket | toutes formes de ticketing mobile non normalisé (ex. AirWeb, FairTiq, etc.) 
-  | card | carte bancaire |  CB en tant que support de titre en OpenPaiement
-  |   |   |  
-Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 pour tous les titres sauf C <br />par défaut à 010 pour les C
-  | 000 | Valeur réservée pour les   canaux de vente TR, OP
-  |   |   |  
-Canal de vente | onBoard | A bord |  
-  | agency | Agence |  
-  | other | Dépositaire, etc. | dépositaire peut être commerce ou entité touristique. Tout vendeur externe à un réseau / AO de transport
-  | onlineAccount | Télévente | eboutique 
-  | mobileDevice | sur terminal mobile | m-ticket, SMS+, etc. 
-  | journeyTrack | Trace GPS | Reconstitution du voyage par GPS/GTFS. Le profil Netex tarifs FR v1.3 ne traite pas ce cas. 
-  | openPayment | Open Payment | Le profil Netex tarifs FR v1.3 ne traite pas de l'OP (sauf erreur). 
-  |   |   |  
+
+Objet | Valeurs autorisées | Signification | Remarque | référence Netex
+-- | -- | -- | -- | --
+Canal de vente | onBoard | A bord |  |
+  | agency | Agence |  |
+  | other | Dépositaire, etc. | dépositaire peut être commerce ou entité touristique. Tout vendeur externe à un réseau / AO de transport |
+  | onlineAccount | Télévente | eboutique |
+  | mobileDevice | sur terminal mobile | m-ticket, SMS+, etc. |
+  | journeyTrack | Trace GPS | Reconstitution du voyage par GPS/GTFS. | Le profil Netex tarifs FR v1.3 ne traite pas ce cas. 
+  | openPayment | Open Payment |  | Le profil Netex tarifs FR v1.3 ne traite pas de l'OP (sauf erreur). 
+  |   |   |  |
 Statut client | TP | Tout Public |  
   | JE | Jeune |  
   | AS | Ayant-droit social |  
