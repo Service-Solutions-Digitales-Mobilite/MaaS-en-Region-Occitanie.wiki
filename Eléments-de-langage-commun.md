@@ -284,13 +284,13 @@ Validité | D | à décompte |  |
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
-Format | paperTicket | papier (thermique) | |
-  | nfc | NFC via support sans contact | Support carte physique ou émulé en wallet. Hors Calypso_Intercode | 
-  | cb2d | CB2D | papier ou écran. | Le profil Netex tarifs FR v1.3 ne traite que du code barre
-  | smartCard | SmartCard | Carte à puce ou sans contact Calypso |
-  | sms | SMS+ |  |
-  | mobileApp | mobile-ticket | toutes formes de ticketing mobile non normalisé (ex. AirWeb, FairTiq, etc.) |
-  | card | carte bancaire |  CB en tant que support de titre en OpenPaiement |
+Format | paperTicket | ticket papier | En contexte réseau liO :  papier thermique  | TypeOfTravelDocument::MediaType
+  | nfc | NFC via support sans contact | Support carte physique ou émulé en wallet. Hors Calypso_Intercode | Netex considère le nfc comme TypeOfTravelDocument::Machine-Readable et non MediaType
+  | cb2d | CB2D | papier ou écran. | Le profil Netex tarifs FR v1.3 ne traite que du code barre. **Nlle valeur de MediaType** 
+  | smartCard | SmartCard | Carte à puce ou sans contact Calypso | TypeOfTravelDocument::MediaType
+  | sms | SMS+ |  | TypeOfTravelDocument::MediaType
+  | mobileApp | mobile-ticket | toutes formes de ticketing mobile non normalisé (ex. AirWeb, FairTiq, etc.) | TypeOfTravelDocument::MediaType
+  | card | carte bancaire |  CB en tant que support de titre en OpenPaiement | TypeOfTravelDocument::MediaType
   |   |   |  |
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
