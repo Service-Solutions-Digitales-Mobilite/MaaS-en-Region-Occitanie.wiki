@@ -270,17 +270,17 @@ Titre | U | Ticket unitaire |  
   | H | Pass hebdomadaire |  
   | M | Abonnement mensuel |  
   | A | Abonnement annuel |  
-  | T | Tourisme | le périmètre de validité est déterminé dans les acceptations à la   validation par réseau/Ligne/point d'entrée
+  | T | Tourisme | le périmètre de validité est déterminé dans les acceptations à la validation ou d'usage
   |   |   |  
 Validité | D | à décompte |  
   | C | calendaire | soit de date à date, soit début/fin de période calendaire,   c'est le vendeur qui reste maître de sa politique de vente
   | G | glissant à la validation | à la 1er validation
   |   |   |  
 Format | THER | papier thermique |  
-  | NFCE | NFC via support sans contact | Support carte ou émulé
+  | NFC | NFC via support sans contact | Support carte physique ou émulé en wallet
   | CB2D | CB2D | papier ou écran
   | TEXT | SMS+ |  
-  | MTIK | m-ticket | toutes formes de ticketing mobile non normalisé (ex. AirWeb, FairTiq, etc.) 
+  | MTIK | mobile-ticket | toutes formes de ticketing mobile non normalisé (ex. AirWeb, FairTiq, etc.) 
   | CB | carte bancaire |  CB en tant que support de titre en OpenPaiement
   |   |   |  
 Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 pour tous les titres sauf C, J et H
