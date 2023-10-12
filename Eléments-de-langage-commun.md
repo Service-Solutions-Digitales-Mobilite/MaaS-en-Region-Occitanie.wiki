@@ -278,10 +278,10 @@ Validité | D | à décompte |  
   | C | calendaire | soit de date à date, soit début/fin de période calendaire,   c'est le vendeur qui reste maître de sa politique de vente
   | G | glissant à la validation | à la 1er validation
   |   |   |  
-Format | PAP | papier (thermique) |  
-  | NFC | NFC via support sans contact | Support carte physique ou émulé en wallet. Hors Calypso+Intercode 
-  | CARD | SmartCard | Carte à puce ou sans contact Calypso
-  | CB2D | CB2D | papier ou écran
+Format | PAP | papier (thermique) | 
+  | NFC | NFC via support sans contact | Support carte physique ou émulé en wallet. Hors Calypso_Intercode  
+  | CB2D | CB2D | papier ou écran  
+  | CARD | SmartCard | Carte à puce ou sans contact Calypso  
   | TEXT | SMS+ |  
   | MTIK | mobile-ticket | toutes formes de ticketing mobile non normalisé (ex. AirWeb, FairTiq, etc.) 
   | CB | carte bancaire |  CB en tant que support de titre en OpenPaiement
@@ -311,10 +311,10 @@ Ordre de codage des valeurs :
 Exemples : 
 fare_id | explication littérale
 -- | --
-U:D:THER:001:AB:TP | 1 ticket unitaire à décompte vendu à bord   sur papier thermique
-U:D:NFCE:001:AG:TP | 1 ticket unitaire à décompte vendu en agence sur carte sans contact
-J:G:THER:001:AG:AS | 1 pass valable un jour à la 1er validation pour les ayant droit sociaux   et vendu en agence
-A:G:ETIK:000:TR:JE | abonnement annuel jeune glissant au premier usage virtuel en post   paiement par reconstitution de voyages par traces GPS (ie : FairTiq)
+U:D:PAP:001:AB:TP | 1 ticket unitaire à décompte vendu à bord   sur papier thermique
+U:D:NFC:001:AG:TP | 1 ticket unitaire à décompte vendu en agence sur carte sans contact
+J:G:PAP:001:AG:AS | 1 pass valable un jour à la 1er validation pour les ayant droit sociaux et vendu en agence
+A:G:MTIK:000:TR:JE | abonnement annuel jeune glissant au premier usage virtuel en post paiement par reconstitution de voyages par traces GPS (ie : FairTiq +=)
 
 Une même fare_id peut être commune à n réseaux, fare_attributes porte également la valeur d'agency_id.
 
