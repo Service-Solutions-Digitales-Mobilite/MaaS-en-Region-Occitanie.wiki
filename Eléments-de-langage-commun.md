@@ -295,9 +295,9 @@ Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
 Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 pour les singleTrip <br />par défaut à 010 pour les tripCarnet |
   | 000 | Valeur réservée pour les canaux de vente TR, OP |
-  | month  | Valeur réservée pour les periodPass mensuels  | en clair : ``periodPass:month`` = ABO mensuel | Tarfis FR v1.3 A.1.7 UsageValidityPeriod::ValidityType
-_  | annual  | Valeur réservée pour les periodPass annuels  | en clair : ``periodPass:annual`` = ABO mensuel |
-_  | week  | Valeur réservée pour les periodPass hebdomadaire  | en clair : ``periodPass:week`` = pass hebdomadaire |
+  | month  | Valeur réservée pour les periodPass mensuels  | en clair : ``periodPass:month`` = ABO mensuel | Tarifs FR v1.3 A.1.7 UsageValidityPeriod::ValidityType
+_  | annual  | Valeur réservée pour les periodPass annuels  | en clair : ``periodPass:annual`` = ABO mensuel | Tarifs FR v1.3 A.1.7 UsageValidityPeriod::ValidityType
+_  | week  | Valeur réservée pour les periodPass hebdomadaire  | en clair : ``periodPass:week`` = pass hebdomadaire | Tarifs FR v1.3 A.1.7 UsageValidityPeriod::ValidityType
 
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
