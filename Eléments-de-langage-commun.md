@@ -266,13 +266,11 @@ Ci-dessous les principes candidats :
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
-Titre | singleTrip | Ticket unitaire | Tarifs FR v1.3 6.7 PreassignedFareProduct::ProductType   |
-  | C | Carnet de ticket |  |
+Titre | singleTrip | Ticket unitaire |    | Tarifs FR v1.3 6.7 PreassignedFareProduct::ProductType
+  | tripCarnet | Carnet de ticket |  | Tarifs FR v1.3 6.7 table 57 AmountOfPriceUnitProduct::ProductType
   | dayPass | Pass Journée |  | Tarifs FR v1.3 6.7 PreassignedFareProduct::ProductType
-  | H | Pass hebdomadaire | | 
-  | periodPass | Abonnement sur une période | netex ne fait pas structurellement la distinction entre abonnemenst de durée variables. | Tarifs FR v1.3 6.7 PreassignedFareProduct::ProductType
-  | A | Abonnement annuel |  |
-  | T | Tourisme | le périmètre de validité est déterminé dans les acceptations à la validation ou d'usage |
+  | periodPass | Abonnement sur une période | netex ne fait pas structurellement la distinction entre abonnements de durée variables. On passe donc provisoirement par les valeurs de colissage | Tarifs FR v1.3 6.7 PreassignedFareProduct::ProductType
+  | T | Tourisme | le périmètre de validité est déterminé dans les acceptations à la validation ou d'usage | en netex le sujet sera plus complexe avec la notion de ```<ThirdPartyProduct>```
   |   |   |  |
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
@@ -295,11 +293,11 @@ _  | smartCard | SmartCard | Carte à puce ou sans contact Calypso | Tarifs FR v
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
-Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 pour tous les titres sauf C <br />par défaut à 010 pour les C |
-  | 000 | Valeur réservée pour les   canaux de vente TR, OP |
-  | M  | Valeur réservée pour les periodPass mensuels  | en clair : ``periodPass:M`` = ABO mensuel |
-_  | A  | Valeur réservée pour les periodPass annuels  | en clair : ``periodPass:A`` = ABO mensuel |
-_  | W  | Valeur réservée pour les periodPass hebdomadaire  | en clair : ``periodPass:w`` = pass hebdomadaire |
+Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 pour les singleTrip <br />par défaut à 010 pour les tripCarnet |
+  | 000 | Valeur réservée pour les canaux de vente TR, OP |
+  | month  | Valeur réservée pour les periodPass mensuels  | en clair : ``periodPass:month`` = ABO mensuel | Tarfis FR v1.3 A.1.7 UsageValidityPeriod::ValidityType
+_  | annual  | Valeur réservée pour les periodPass annuels  | en clair : ``periodPass:annual`` = ABO mensuel |
+_  | week  | Valeur réservée pour les periodPass hebdomadaire  | en clair : ``periodPass:week`` = pass hebdomadaire |
 
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
