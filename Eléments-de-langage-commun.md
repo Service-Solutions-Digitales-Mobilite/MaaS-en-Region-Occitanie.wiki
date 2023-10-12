@@ -309,11 +309,14 @@ Canal de vente | onBoard | A bord |  |
   | journeyTrack | Trace GPS | Reconstitution du voyage par GPS/GTFS. | Le profil Netex tarifs FR v1.3 ne traite pas ce cas. 
   | openPayment | Open Payment |  | Le profil Netex tarifs FR v1.3 ne traite pas de l'OP (sauf erreur). 
   |   |   |  |
-Statut client | TP | Tout Public |  
-  | JE | Jeune |  
-  | AS | Ayant-droit social |  
-  | SE | Sénior |  
-  | AU | Autre |  
+
+Objet | Valeurs autorisées | Signification | Remarque | référence Netex
+-- | -- | -- | -- | --
+Statut client | TP | Tout Public |  |
+  | JE | Jeune |  |
+  | AS | Ayant-droit social |  |
+  | SE | Sénior |  |
+  | AU | Autre |  |
 
 Ordre de codage des valeurs : 
 
