@@ -279,7 +279,8 @@ Validité | D | à décompte |  
   | G | glissant à la validation | à la 1er validation
   |   |   |  
 Format | THER | papier thermique |  
-  | NFC | NFC via support sans contact | Support carte physique ou émulé en wallet
+  | NFC | NFC via support sans contact | Support carte physique ou émulé en wallet. Hors Calypso+Intercode
+  | CARD | SmartCard | Carte à puce ou sans contact Calypso
   | CB2D | CB2D | papier ou écran
   | TEXT | SMS+ |  
   | MTIK | mobile-ticket | toutes formes de ticketing mobile non normalisé (ex. AirWeb, FairTiq, etc.) 
