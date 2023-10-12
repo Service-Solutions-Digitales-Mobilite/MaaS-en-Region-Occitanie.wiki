@@ -290,11 +290,12 @@ Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 
   | 000 | Valeur réservée pour les   canaux de vente TR, OP
   |   |   |  
 Canal de vente | AB | A bord |  
-  | AG | Agence |  
-  | DP | Dépositaire | dépositaire peut être commerce ou entité touristique. Tout vendeur   externe à un réseau / AO de transport
-  | EB | Télévente | eboutique, SMS+, etc.
-  | TR | Trace GPS | Reconstitution du voyage par GPS/GTFS. En post paiement
-  | OP | Open Payment | en post paiement
+  | agency | Agence |  
+  | other | Dépositaire, etc. | dépositaire peut être commerce ou entité touristique. Tout vendeur externe à un réseau / AO de transport
+  | onlineAccount | Télévente | eboutique
+  | mobileDevice | sur terminal mobile | m-ticket, SMS+, etc.
+  | journeyTrack | Trace GPS | Reconstitution du voyage par GPS/GTFS. le profil Netex tarifs FR v1.3 ne traite pas ce cas.
+  | openPayment | Open Payment | le profil Netex tarifs FR v1.3 ne traite pas de l'OP (sauf erreur).
   |   |   |  
 Statut client | TP | Tout Public |  
   | JE | Jeune |  
