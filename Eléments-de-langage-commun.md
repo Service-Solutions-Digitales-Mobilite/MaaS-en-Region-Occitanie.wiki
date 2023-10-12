@@ -286,8 +286,8 @@ Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
 Format | paperTicket | ticket papier | En contexte réseau liO :  papier thermique  | TypeOfTravelDocument::MediaType
   | nfc | NFC via support sans contact | Support carte physique ou émulé en wallet. Hors Calypso_Intercode | Netex considère le nfc comme TypeOfTravelDocument::Machine-Readable et non MediaType
-  | cb2d | CB2D | papier ou écran. | Le profil Netex tarifs FR v1.3 ne traite que du code barre. **Nlle valeur de MediaType** 
-  | smartCard | SmartCard | Carte à puce ou sans contact Calypso | TypeOfTravelDocument::MediaType
+  | cb2d | CB2D | papier ou écran. | Le profil Netex tarifs FR v1.3 ne traite que du code barre. <br /> **Nlle valeur de MediaType** 
+_  | smartCard | SmartCard | Carte à puce ou sans contact Calypso | TypeOfTravelDocument::MediaType
   | sms | SMS+ |  | TypeOfTravelDocument::MediaType
   | mobileApp | mobile-ticket | toutes formes de ticketing mobile non normalisé (ex. AirWeb, FairTiq, etc.) | TypeOfTravelDocument::MediaType
   | card | carte bancaire |  CB en tant que support de titre en OpenPaiement | TypeOfTravelDocument::MediaType
@@ -301,13 +301,13 @@ Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
-Canal de vente | onBoard | A bord |  |
-  | agency | Agence |  |
-  | other | Dépositaire, etc. | dépositaire peut être commerce ou entité touristique. Tout vendeur externe à un réseau / AO de transport |
-  | onlineAccount | Télévente | eboutique |
-  | mobileDevice | sur terminal mobile | m-ticket, SMS+, etc. |
-  | journeyTrack | Trace GPS | Reconstitution du voyage par GPS/GTFS. | Le profil Netex tarifs FR v1.3 ne traite pas ce cas. 
-  | openPayment | Open Payment |  | Le profil Netex tarifs FR v1.3 ne traite pas de l'OP (sauf erreur). 
+Canal de vente | onBoard | A bord |   |  DistributionChannel::Distribution-ChannelType
+  | agency | Agence |  | DistributionChannel::Distribution-ChannelType
+  | other | Dépositaire, etc. | dépositaire peut être commerce ou entité touristique. Tout vendeur externe à un réseau / AO de transport | DistributionChannel::Distribution-ChannelType. On verra si'il faut traiter les dépositaires comme Part de Agency
+_  | onlineAccount | Télévente | eboutique avec compte client | DistributionChannel::Distribution-ChannelType
+  | mobileDevice | sur terminal mobile | m-ticket, SMS+, etc. | DistributionChannel::Distribution-ChannelType
+  | journeyTrack | Trace GPS | Reconstitution du voyage par GPS/GTFS. | Le profil Netex tarifs FR v1.3 ne traite pas ce cas. <br /> **Nlle valeur de MediaType**
+  | openPayment | Open Payment |  | Le profil Netex tarifs FR v1.3 ne traite pas de l'OP (sauf erreur). <br /> **Nlle valeur de MediaType**
   |   |   |  |
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
