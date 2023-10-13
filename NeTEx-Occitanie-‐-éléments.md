@@ -35,6 +35,16 @@ etc.  |  |  |
 
 On déclarera également les référentiels de projection géographique si besoin.
 
+### Convention sur la structure des identifiants (ID's)
+
+La structure des ID's DOIT être commune entre AO agrégées au sein du NETEX régionalisé ET être conservée lors de la production d'un flux temps réel en langage/structure SIRI.
+
+ENTUR (Norvège) propose cette structure : [codespace]:[type]:[identification]
+
+Netex FR v2.2 Eléments communs propose, sans l'imposer, la structure du SIRI IDFM comme structure du Netex profil Français : 
+
+[CODESPACE]:[type d'objet]:[identifiantTechnique]:[LOC ou Nom attributaire] 
+
 ### Organisation
 
 ```XML
