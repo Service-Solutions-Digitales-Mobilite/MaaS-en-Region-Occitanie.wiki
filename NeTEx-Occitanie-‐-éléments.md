@@ -37,13 +37,23 @@ On déclarera également les référentiels de projection géographique si besoi
 
 ### Convention sur la structure des identifiants (ID's)
 
-La structure des ID's DOIT être commune entre AO agrégées au sein du NETEX régionalisé ET être conservée lors de la production d'un flux temps réel en langage/structure SIRI.
+La structure des ID's gagnerait à être commune entre AO agrégées au sein du NETEX régionalisé mais DEVRA être conservée lors de la production d'un flux temps réel en langage/structure SIRI.
 
 ENTUR (Norvège) propose cette structure : [codespace]:[type]:[identification]
 
 Netex FR v2.2 Eléments communs propose, sans l'imposer, la structure du SIRI IDFM comme structure du Netex profil Français : 
 
 [CODESPACE]:[type d'objet]:[identifiantTechnique]:[LOC ou Nom attributaire] 
+Ces deux structure sont équivalentes.
+
+Cela donnerai en contexte régional : 
+
+Object | ID examples:
+-- | --
+Route | FR-OCC:Route:123:LOC
+Operator | FR-OCC:operator:BusAzur:LOC
+StopPlace | FR-OCC:StopPlace:30340:LOC
+StopPlace | FR-OCC:StopPlace:99123:FR-OCC:449:CPFV <br /> _c'est un arrêt du Pays-Foix-Varilhes_
 
 ### Organisation
 
