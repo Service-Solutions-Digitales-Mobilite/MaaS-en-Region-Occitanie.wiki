@@ -46,7 +46,7 @@ Netex FR v2.2 Eléments communs propose, sans l'imposer, la structure du SIRI ID
 
 [CODESPACE]:[type d'objet]:[identifiantTechnique]:[LOC ou Nom attributaire] 
 
-Ces deux structure sont équivalentes.
+Ces deux structures sont équivalentes. Netex FR propose d'ajouter systématiquement la source de l'ID, soit LOC pour local soit un 'nom attributaire' qui renvoi vers un codespace. De facto, il n'existe que très peu d’annuaire nationaux en France, comme par exemple un base arrêt nationale. La plupart des entités seront donc d'origine LOC.
 
 Cela donnerai en contexte régional : 
 
@@ -56,11 +56,11 @@ Route | FR-OCC:Route:123:LOC |
 Operator | FR-OCC:operator:BusAzur:LOC | 
 StopPlace | FR-OCC:StopPlace:30S340:LOC | StopPlace = Arrêt commercial ou lieu d'arrêt en langage Netex
 Quay | FR-OCC:StopPlace:30340:LOC | Quay = Arrêt physique ou zone d'embarquement en langage Netex
-StopPlace | FR-OCC:StopPlace:99123:FR-OCC:449:CPFV  | c'est un arrêt du Pays-Foix-Varilhes d’où la valeur portée dans "Nom Attributaire"
+StopPlace | FR-OCC:449:CPFV:StopPlace:99123:LOC  | c'est un arrêt du Pays-Foix-Varilhes Cf. le codespace
 
 A voir le besoin de renvoyer ou pas à un CodeSpace pour les éléments fournis par les AO entre eux.
 
-Pour les StopPlace, un besoin de codifier avec une structure plus complexe est également à évaluer.
+Pour les StopPlace, un besoin de codifier avec une structure plus complexe est également à évaluer, mais la proposition faites par Netex profil Français n'est pas satisfaisante, qui consiste dans l'ID d'un arrêt a injecter des données qui relèvent par ailleurs d'autre entité netex comme le code INSEE qui est une notion a relier à ZONE
 
 ### Organisation
 
