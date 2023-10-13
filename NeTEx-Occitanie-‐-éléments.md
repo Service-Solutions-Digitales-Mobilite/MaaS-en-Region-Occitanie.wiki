@@ -45,16 +45,18 @@ ENTUR (Norvège) propose cette structure : [codespace]:[type]:[identification]
 Netex FR v2.2 Eléments communs propose, sans l'imposer, la structure du SIRI IDFM comme structure du Netex profil Français : 
 
 [CODESPACE]:[type d'objet]:[identifiantTechnique]:[LOC ou Nom attributaire] 
+
 Ces deux structure sont équivalentes.
 
 Cela donnerai en contexte régional : 
 
-Object | ID examples:
--- | --
-Route | FR-OCC:Route:123:LOC
-Operator | FR-OCC:operator:BusAzur:LOC
-StopPlace | FR-OCC:StopPlace:30340:LOC
-StopPlace | FR-OCC:StopPlace:99123:FR-OCC:449:CPFV <br /> _c'est un arrêt du Pays-Foix-Varilhes_
+Object | ID examples | Notes
+-- | -- | --
+Route | FR-OCC:Route:123:LOC | 
+Operator | FR-OCC:operator:BusAzur:LOC | 
+StopPlace | FR-OCC:StopPlace:30S340:LOC | StopPlace = Arrêt commercial ou lieu d'arrêt en langage Netex
+Quay | FR-OCC:StopPlace:30340:LOC | Quay = Arrêt physique ou zone d'embarquement en langage Netex
+StopPlace | FR-OCC:StopPlace:99123:FR-OCC:449:CPFV  | c'est un arrêt du Pays-Foix-Varilhes d’où la valeur portée dans "Nom Attributaire"
 
 A voir le besoin de renvoyer ou pas à un CodeSpace pour les éléments fournis par les AO entre eux.
 
