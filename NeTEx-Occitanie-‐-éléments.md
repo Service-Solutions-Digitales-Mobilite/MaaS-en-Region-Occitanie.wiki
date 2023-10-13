@@ -4,7 +4,15 @@ La référence normative pour ce travail est NeTEX - Profil Français de NeTEx V
 
 ### Codespace
 
-Pour la Région, comme en GTFS on prend le code ISO 3166-2.
+#### Fournisseurs de référentiels
+A priori on conserve les Id's définis en gtfs.
+
+Name of entity | Codespace | Namespace
+-- | -- | --
+Région_Occitanie | FR-OCC | https://www.lio-occitanie.fr
+Région_Provence_Alpes_Côte_d'azur | FR-PAC | https://zou.maregionsud.fr/se-deplacer-en-bus/
+CA Pays Foix-Varilhes | FR-OCC:449:CPFV | https://lagglobus.fr/
+etc.  |  |  |  
 
 ```XML
 <Codespace id="FR-OCC">
@@ -13,9 +21,19 @@ Pour la Région, comme en GTFS on prend le code ISO 3166-2.
   <Description>Région Occitanie Midi-Pyrénées</Description>
 </Codespace>
 ```
-La valeur [CODESPACE]``FR-OCC`` servira donc systématiquement de valeur de début de chaine de caractère pour tous les identifiants (exception des arrêts, à voir).
+La valeur [CODESPACE] exemple ``FR-OCC`` servira donc systématiquement de valeur de début de chaine de caractère pour tous les identifiants (exception des arrêts, à voir).
 
-Penser à déclarer également en Codespace un référentiel de projection géographique 'ex : OSM, IGN etc.)
+#### Opérateurs de mobilité
+Les opérateurs de services de mobilités indépendants désireux d'être agrégés dans un Netex régional en Occitanie fourniront leurs Codespace.
+
+#### Données utilitaires
+
+Name of entity | Codespace | Namespace
+-- | -- | --
+OpenStreetMap  | OSM | https://www.openstreetmap.org/
+etc.  |  |  |
+
+On déclarera également les référentiels de projection géographique si besoin.
 
 ### Organisation
 
