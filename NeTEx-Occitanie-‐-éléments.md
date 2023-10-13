@@ -31,6 +31,7 @@ Les opérateurs de services de mobilités indépendants désireux d'être agrég
 Name of entity | Codespace | Namespace
 -- | -- | --
 OpenStreetMap  | OSM | https://www.openstreetmap.org/
+ISO | ISO | https://www.iso.org/fr
 etc.  |  |  |
 
 On déclarera également les référentiels de projection géographique si besoin.
@@ -54,6 +55,10 @@ Route | FR-OCC:Route:123:LOC
 Operator | FR-OCC:operator:BusAzur:LOC
 StopPlace | FR-OCC:StopPlace:30340:LOC
 StopPlace | FR-OCC:StopPlace:99123:FR-OCC:449:CPFV <br /> _c'est un arrêt du Pays-Foix-Varilhes_
+
+A voir le besoin de renvoyer ou pas à un CodeSpace pour les éléments fournis par les AO entre eux.
+
+Pour les StopPlace, un besoin de codifier avec une structure plus complexe est également à évaluer.
 
 ### Organisation
 
