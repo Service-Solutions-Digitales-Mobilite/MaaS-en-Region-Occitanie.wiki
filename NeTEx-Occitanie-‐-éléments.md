@@ -48,11 +48,14 @@ Netex FR v2.2 Eléments communs propose, sans l'imposer, la structure du SIRI ID
 
 Ces deux structures sont équivalentes. Netex FR propose d'ajouter systématiquement la source de l'ID, soit LOC pour local soit un 'nom attributaire' qui renvoi vers un codespace. De facto, il n'existe que très peu d’annuaire nationaux en France, comme par exemple un base arrêt nationale. La plupart des entités seront donc d'origine LOC.
 
+La valeur ``LOC`` est-elle par la même obligatoire ? On peut décider que la dernière partie de l'ID local soit vide, avec vide signifiant local.
+
 Cela donnerai en contexte régional : 
 
 Object | ID examples | Notes
 -- | -- | --
 Route | FR-OCC:Route:123:LOC | 
+Route | ou FR-OCC:Route:123: | id avec valeur d'origine vide => LOC
 Operator | FR-OCC:operator:BusAzur:LOC | 
 StopPlace | FR-OCC:StopPlace:30S340:LOC | StopPlace = Arrêt commercial ou lieu d'arrêt en langage Netex
 Quay | FR-OCC:StopPlace:30340:LOC | Quay = Arrêt physique ou zone d'embarquement en langage Netex
