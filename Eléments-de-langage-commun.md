@@ -308,8 +308,8 @@ Distribution | onBoard | A bord |   |  DistributionChannel::Distribution-Channe
   | other | Dépositaire, etc. | dépositaire peut être commerce ou entité touristique. Tout vendeur externe à un réseau / AO de transport | DistributionChannel::Distribution-ChannelType. On verra s'il faut traiter les dépositaires comme Part de Agency
 _  | onlineAccount | Télévente | eboutique avec compte client | DistributionChannel::Distribution-ChannelType
   | mobileDevice | sur terminal mobile | m-ticket, SMS+, etc. | DistributionChannel::Distribution-ChannelType
-  | tripTrack | Trace GPS | Reconstitution du voyage par GPS sur le référentiel GTFS. | Le profil Netex tarifs FR v1.3 ne traite pas ce cas. <br /> **Nlle valeur de MediaType**
-  | openPayment | Open Payment |  | Le profil Netex tarifs FR v1.3 ne traite pas de l'OP (sauf erreur). <br /> **Nlle valeur de MediaType**
+  | tripTrack | Trace GPS | Reconstitution du voyage par GPS sur le référentiel statique. | Le profil Netex tarifs FR v1.3 ne traite pas ce cas. <br /> **Nlle valeur de MediaType**
+  | openPayment | Open Payment | techniquement : contactless Europay-Mastercard-Visa, cEMV | Le profil Netex tarifs FR v1.3 ne traite pas de l'OP (sauf erreur). <br /> **Nlle valeur de MediaType**
   |   |   |  |
 
 ![](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/da85daad-2d3d-42c3-9c7a-ba16bedbab03)
