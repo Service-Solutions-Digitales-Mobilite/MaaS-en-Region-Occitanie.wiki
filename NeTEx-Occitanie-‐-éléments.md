@@ -79,3 +79,8 @@ Pour les StopPlace, un besoin de codifier avec une structure plus complexe est �
         </Authority>       
 ```
 
+### Sujets à étudier
+
+liO = 1 seul réseau monolithique ou 1 réseau avec groupes de ligne, 1 groupe équivalant aux valeurs de sous-entités définie en "langage commun" ?
+
+
