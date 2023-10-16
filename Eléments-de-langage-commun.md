@@ -303,7 +303,7 @@ _  | week  | Valeur réservée pour les periodPass hebdomadaire  | en clair : ``
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
-Canal de vente | onBoard | A bord |   |  DistributionChannel::Distribution-ChannelType
+Distribution | onBoard | A bord |   |  DistributionChannel::Distribution-ChannelType
   | agency | Agence |  | DistributionChannel::Distribution-ChannelType
   | other | Dépositaire, etc. | dépositaire peut être commerce ou entité touristique. Tout vendeur externe à un réseau / AO de transport | DistributionChannel::Distribution-ChannelType. On verra s'il faut traiter les dépositaires comme Part de Agency
 _  | onlineAccount | Télévente | eboutique avec compte client | DistributionChannel::Distribution-ChannelType
@@ -329,15 +329,15 @@ Ordre de codage des valeurs :
 
 ``titre:validité:format:colisage:canal de vente:statut client``
 
-``t:v:f:c:v:s``
+``t:v:f:c:d:s``
 
 Exemples : 
 fare_id | explication littérale
 -- | --
-U:D:PAP:001:AB:TP | 1 ticket unitaire à décompte vendu à bord   sur papier thermique
-U:D:NFC:001:AG:TP | 1 ticket unitaire à décompte vendu en agence sur carte sans contact
-J:G:PAP:001:AG:AS | 1 pass valable un jour à la 1er validation pour les ayant droit sociaux et vendu en agence
-A:G:MTIK:000:TR:JE | abonnement annuel jeune glissant au premier usage virtuel en post paiement par reconstitution de voyages par traces GPS (ie : FairTiq +=)
+singleTrip:D:paperTicket:001:onBoard:anyone | 1 ticket unitaire à décompte vendu à bord sur papier thermique
+singleTrip:D:nfc:001:agency:anyone | 1 ticket unitaire à décompte vendu en agence sur carte sans contact mifare
+_ | 1 pass valable un jour à la 1er validation pour les ayant droit sociaux et vendu en agence
+_ | abonnement annuel jeune glissant au premier usage virtuel en post paiement par reconstitution de voyages par traces GPS (ie : FairTiq +=)
 
 Une même fare_id peut être commune à n réseaux, fare_attributes porte également la valeur d'agency_id.
 
