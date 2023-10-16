@@ -6,3 +6,5 @@
 ![clipboard](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/ca46f005-1f0d-41df-8a89-8c735a9b2cd5)
 
 ![edit](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/4fcd8473-06ca-423c-aba9-32e9a5875391)
+
+![arrow-right-circle](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/a98abdf7-1146-4ac6-8d9b-23c02e8025a5)
