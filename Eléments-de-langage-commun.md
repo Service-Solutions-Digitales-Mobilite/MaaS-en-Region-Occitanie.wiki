@@ -327,7 +327,7 @@ Statut client | anyone | Tout Public |  | tarifs FR v1.3 A.2.4 UserProfile::Use
   
 Ordre de codage des valeurs : 
 
-``titre:validité:format:colisage:canal de vente:statut client``
+``titre:validité:format:colisage:canal de distribution:statut client``
 
 ``t:v:f:c:d:s``
 
