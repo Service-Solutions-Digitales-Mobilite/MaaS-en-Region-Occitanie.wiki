@@ -195,6 +195,7 @@ Prendre le code agency_id et ajouter la balise operator de la manière suivante 
 
 ``agency_id`` = ``FR-OCC:449:CPFV:Operator:xxxxxxxxxxx``
 
+![](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/da85daad-2d3d-42c3-9c7a-ba16bedbab03)
 Reste à normaliser le codage  des operators, le mélange chiffre et texte au sein d'un même agrégat ne semble pas la meilleure option.
 Un codage chiffré nécessite par ailleurs une table de correspondance et des valeurs textuelles probablement aussi, afin de garantir la compatibilité ascendance vers Netex.
 A ma connaissance cette table n'existe pas en référence GTFS, pas même en extensions candidates.
