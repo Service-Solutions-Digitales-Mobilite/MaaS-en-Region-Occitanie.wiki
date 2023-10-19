@@ -251,7 +251,8 @@ Si la Région estime nécessaire de coder des zones par départements, on code a
 * stops.zone_id = ``FR-OCC:924:0000:082``, pour le Tarn et Garonne
 
 
-Schéma explicatif du codage des zones : 
+**Schéma explicatif du codage des zones :** 
+
 ![Schéma du zonage](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/60386d16-6fc4-4607-a308-918adbfccaec)
 
 
