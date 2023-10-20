@@ -22,7 +22,13 @@ Il existe la norme NF P 99-502 dont la dernière version serait celle de 2020. C
 
 A des fins de rétro-compatibilité on injecte dans l'agency_id les codes NAO des AO, comme le code ``924`` pour l'Occitanie ou ``267`` pour Adge par exemple. La norme contient le tableau complet des AO Françaises.
 
-Certaines AO n'ont pas de code NAO, on remplace alors la valeur NAO par ``000`` (le code NAO ``999`` signifiant France entière).
+Certaines AO n'ont pas de code NAO.
+
+(Pamiers, CC Cœur et Côteaux du Comminges, Léguevin, Lunel, SM du grand site de Rocamadour)
+
+Le code NAO ``999`` signifi France entière, le code ``000`` est attribué.
+
+Par conséquent, dans ce contexte particulier, la valeur NAO est laissée vide.
 
 Hormis cela il serait souhaitable de coder les AO sur une chaine de caractère de longueur constante de 4 caractères.
 
