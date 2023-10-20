@@ -77,7 +77,7 @@ Même logique que pour les Régions, mais on ajoute un codage alphabétique sur 
 Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id | proposition agency_name
 -- | -- | -- | -- | -- | --
 09 - Ariège | CA Pays Foix-Varilhes | "FOIX URBAIN" | "Foix Urbain" | FR-OCC:449:CPFV | L'Agglo-bus
-11 - Aude | CA Carcassonne Agglo | 1 | RTCA | FR-OCC:113:CAAG | RTCA
+11 - Aude | CA Carcassonne Agglo | 1 | RTCA | FR-OCC:113:CCAA | RTCA
 11 - Aude | CA Le Grand Narbonne | TAN | Keolis NArbonne | FR-OCC:121:GDNA | Citibus
 12 - Aveyron | CA Rodez Agglomération | 1 | SATAR | FR-OCC:130:ROAG | Agglobus
 12 - Aveyron | CC Decazeville Communauté | TUB | "Transports Urbains du Bassin" | FR-OCC:355:DECO | TUB
