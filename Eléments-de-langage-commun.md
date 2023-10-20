@@ -254,18 +254,19 @@ L'espace hors zones locales, considéré comme espace "Région" est codé ainsi 
 
 stops.zone_id = ``FR-OCC:924:0000:000``
 
-Si la Région estime nécessaire de coder des zones par départements, on code avec le numéro de département, maisour des raisons de lisibilité, on n'utilisera pas la racine d'agency_id avec sous-entité déclarée, mais celle avec le code de sous-entité générique à ``0000``, soit :  
+Si la Région estime nécessaire de coder des zones par départements, on code avec le numéro de département, mais pour des raisons de lisibilité, on n'utilisera pas la racine d'agency_id avec sous-entité déclarée, mais celle avec le code de sous-entité générique à ``0000``, soit :  
 
 * stops.zone_id = ``FR-OCC:924:0000:009``, pour l'Ariège
 
 * stops.zone_id = ``FR-OCC:924:0000:082``, pour le Tarn et Garonne
 
+Cependant, le réseau liO étant unifié, il semble plus rationnel d'utiliser le concept "logique" de sous-entité régionale tel que décrit plus haut plutôt qu'un zonage pur par départements en tant qu'entité géographique.
 
 **Schéma explicatif du codage des zones :** 
 
 ![Schéma du zonage](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/60386d16-6fc4-4607-a308-918adbfccaec)
 
-## 2 table agency_id | zone_id finale
+## 3. table agency_id | zone_id finale
 
 Cette table serait donc la suivante pour l'ensemble des AO : 
 
