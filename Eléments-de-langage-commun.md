@@ -72,7 +72,7 @@ Limite de la norme NF P 99-502 : pas de code pour la Catalogne, dans l'attente o
 Les tableaux suivants portent une proposition de codage des AOMU. 
 Même logique que pour les Régions, mais on ajoute un codage alphabétique sur 4 lettres en fin de valeur.
 
-### 1.2.1 AOMU en Région Occitanie
+### 1.2.1 AOMU en Région Occitanie (qui publient un GTFS)
 
 Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id | proposition agency_name
 -- | -- | -- | -- | -- | --
@@ -178,7 +178,7 @@ A noter que ce code de sous-entité pour la Région Occitanie permettra lors du 
 
 Le réseau du Grand Albigeois peut utiliser ce codage pour spécifier ses niveaux de service.
 
-## 1.4 Sujet des exploitants
+## 1.4 Sujet des exploitants (operator)
 
 Le GTFS ne fait pas de différence entre Autority et Operator au sens Netex.
 
@@ -205,12 +205,13 @@ Prendre le code agency_id et ajouter la balise operator de la manière suivante 
 
 ![](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/da85daad-2d3d-42c3-9c7a-ba16bedbab03)
 Reste à normaliser le codage  des operators, le mélange chiffre et texte au sein d'un même agrégat ne semble pas la meilleure option.
+
 Un codage chiffré nécessite par ailleurs une table de correspondance et des valeurs textuelles probablement aussi, afin de garantir la compatibilité ascendance vers Netex.
-A ma connaissance cette table n'existe pas en référence GTFS, pas même en extensions candidates.
+A ma connaissance cette table n'existe pas en standard GTFS, pas même en extensions candidates.
 
 La table devra être le plus proche possible de celle prévue en Netex pour les organisations avec la valeur ``OrganisationType = operator``
 
-**OBJECTIF : normaliser au niveau régional une base des transporteurs. A FAIRE**
+**OBJECTIF : normaliser au niveau interne Région Occitanie une base des transporteurs. Idem par les AO ? A FAIRE**
 
 
 # 2. stops.zone_id
@@ -263,10 +264,60 @@ Si la Région estime nécessaire de coder des zones par départements, on code a
 
 ![Schéma du zonage](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/60386d16-6fc4-4607-a308-918adbfccaec)
 
+## 2 table agency_id | zone_id finale
 
-# 3. Fare_attributes
+Cette table serait donc la suivante pour l'ensemble des AO : 
 
-## fare_id
+```CSV
+Secteurs,AO,agency_id,zone_id
+           ,Région Occitanie,FR-OCC:924:0000,FR-OCC:924:0000:000
+09 - Ariège,CA Pays Foix-Varilhes,FR-OCC:449:CPFV,FR-OCC:449:CPFV:000
+09 - Ariège,Ville de Pamiers,FR-OCC::CPAM,FR-OCC::CPAM:000 
+11 - Aude,CA Carcassonne Agglo,FR-OCC:113:CCAA,FR-OCC:113:CCAA:000
+11 - Aude,CA Le Grand Narbonne,FR-OCC:121:GDNA,FR-OCC:121:GDNA:000
+12 - Aveyron,CA Rodez Agglomération,FR-OCC:130:ROAG,FR-OCC:130:ROAG:000
+12 - Aveyron,CC Decazeville Communauté,FR-OCC:355:DECO,FR-OCC:355:DECO:000
+12 - Aveyron,CC de Millau Grands Causses,FR-OCC:215:CMGC,FR-OCC:215:CMGC:000
+12 - Bouches du Rhône, CA Arles-Crau-Camargue-Montagnette,FR-PAC:236:ACCM,FR-PAC:236:ACCM:000
+15 - Cantal,CA du Bassin d'Aurillac,FR-ARA:137:CABA,FR-ARA:137:CABA:000
+30 - Gard,CA de Nîmes Métropole,FR-OCC:070:NIMM,FR-OCC:070:NIMM:000
+30 - Gard,SM transports publics du bassin d'Alès,FR-OCC:111:SMTA,FR-OCC:111:SMTA:001
+30 - Gard,SM transports publics du bassin d'Alès,FR-OCC:111:SMTA,FR-OCC:111:SMTA:002
+30 - Gard,SM transports publics du bassin d'Alès,FR-OCC:111:SMTA,FR-OCC:111:SMTA:003
+30 - Gard,Communauté d'Agglomération du Gard Rhodanien,FR-OCC:424:CAGR,FR-OCC:424:CAGR:000
+31 - Haute-Garonne,SM des transports en commun de l'agglomération toulousaine,FR-OCC:095:STLS,FR-OCC:095:STLS:001
+31 - Haute-Garonne,SM des transports en commun de l'agglomération toulousaine,FR-OCC:095:STLS,FR-OCC:095:STLS:002
+31 - Haute-Garonne,CC Cœur et Côteaux du Comminges,FR-OCC::CCCC,FR-OCC::CCCC:000
+31 - Haute-Garonne,Ville de Léguevin,FR-OCC::CLEG,FR-OCC::CLEG:000
+32 - Gers,CA Grand Auch Coeur de Gascogne,FR-OCC:112:GACG,FR-OCC:112:GACG:000
+34 - Hérault,Montpellier Méditerranée Métropole,FR-OCC:064:MMME,FR-OCC:064:MMME:000
+34 - Hérault,CA de Béziers-Méditerranée,FR-OCC:019:BEME,FR-OCC:019:BEME:000
+34 - Hérault,CA Sète Agglopôle Méditerranée,FR-OCC:090:CSAM,FR-OCC:090:CSAM:000
+34 - Hérault,CA du Pays de l'Or,FR-OCC:408:PAOR,FR-OCC:408:PAOR:000
+34 - Hérault,CA Hérault-Méditerranée,FR-OCC:267:HEME,FR-OCC:267:HEME:000
+34 - Hérault,CC du Pays de Lunel,FR-OCC::PLUN,FR-OCC::PLUN:000
+40 - Landes,CA Mont de Marsan Agglomération,FR-NAC:129:MDMA,FR-NAC:129:MDMA:000
+43 - Haute-Loire,CA du Puy-en-Velay,FR-ARA:148:CAPV,FR-ARA:148:CAPV:000
+46 - Lot,Commune de Figeac,FR-OCC:283:CFIG,FR-OCC:283:CFIG:000
+46 - Lot,CA du Grand Cahors,FR-OCC:132:GDCA,FR-OCC:132:GDCA:000
+46 - Lot,SM du grand site de Rocamadour,FR-OCC::SGSR,FR-OCC::SGSR:000
+47 - Lot et Garonne,CA Agglomération d'Agen,FR-NAC:301:CAAG,FR-NAC:301:CAAG:000
+48 - Lozère,Commune de Mende,FR-OCC:282:CMEN,FR-OCC:282:CMEN:000
+64 - Pyrénées Atlantiques,SM Pau Béarn Pyrénées mobilités,FR-NAC:073:PBPM,FR-NAC:073:PBPM:000
+65 - Haute-Pyrénées,CA Tarbes Lourdes Pyrénées,FR-OCC:092:CTLP,FR-OCC:092:CTLP:000
+66 - Pyrénées-Orientales,CU Perpignan Méditerranée Métropole,FR-OCC:075:CPMM,FR-OCC:075:CPMM:000
+66 - Pyrénées-Orientales,Ville d’Argelès sur Mer,FR-OCC:407:ARSM,FR-OCC:407:ARSM:000
+66 - Pyrénées-Orientales,Ville de Sorède,FR-OCC:438:CSOR,FR-OCC:438:CSOR:000
+81 - Tarn,CA de l'Albigeois (C2A),FR-OCC:004:CC2A,FR-OCC:004:CC2A:000
+81 - Tarn,CA de Castres Mazamet,FR-OCC:126:CAMA,FR-OCC:126:CAMA:000
+81 - Tarn,CA Gaillac-Graulhet,FR-OCC:410:CAGG,FR-OCC:410:CAGG:000
+82 - Tarn-et-Garonne,CA Grand Montauban,FR-OCC:128:GDMO,FR-OCC:128:GDMO:000
+84 - Vaucluse,CA Grand Avignon,FR-PAC:013:CAGA,FR-PAC:013:CAGA:000
+```
+
+# 4. Fare_attributes
+
+## 4.1 fare_id
 
 IL est possible de considérer le fare_id comme un identifiant unique brut, sans informations particulières porté par ce champ de donnée.
 
