@@ -36,6 +36,7 @@ La valeur ``agency_id`` n'est jamais exposé au public.
 
 La valeur ``agency_name`` est au contraire exposée au public, il semble logique d'injecter dans ce champ de nom commercial des réseaux.
 
+→ data parsing
 GTFS | NeTEx
 -- | --
 ``agency_`` | ``OrganisationType:Authority`` <br /> ou <br /> ``OrganisationType:Operator`` <br /> Dans notre contexte une agency = Authority
