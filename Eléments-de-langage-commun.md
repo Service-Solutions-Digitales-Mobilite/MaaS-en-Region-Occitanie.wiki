@@ -358,7 +358,7 @@ _  | smartCard | SmartCard | Carte à puce ou sans contact Calypso | Tarifs FR v
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
-Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 pour les singleTrip <br />par défaut à 010 pour les tripCarnet |
+Colisage | 001 à 999 | Nombre de titre vendu pour 1 vente | par défaut à 001 pour les singleTrip <br />par défaut à 010 pour les tripCarnet | AmountOfPriceUnitProduct::Amount=1<br />AmountOfPriceUnitProduct::Amount=10
   | 000 | Valeur réservée pour les canaux de vente TR, OP |
   | month  | Valeur réservée pour les periodPass mensuels  | en clair : ``periodPass:month`` = ABO mensuel | Tarifs FR v1.3 A.1.7 UsageValidityPeriod::ValidityType
 _  | annual  | Valeur réservée pour les periodPass annuels  | en clair : ``periodPass:annual`` = ABO mensuel | Tarifs FR v1.3 A.1.7 UsageValidityPeriod::ValidityType
@@ -369,7 +369,7 @@ Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
 Distribution | onBoard | A bord |   |  DistributionChannel::Distribution-ChannelType
   | agency | Agence |  | DistributionChannel::Distribution-ChannelType
-  | other | Dépositaire, etc. | dépositaire peut être commerce ou entité touristique. Tout vendeur externe à un réseau / AO de transport | DistributionChannel::Distribution-ChannelType. On verra s'il faut traiter les dépositaires comme Part de Agency
+  | other | • Dépositaires<br />• SNM<br />• Office Tourisme | dépositaire peut être commerce ou entité touristique. Tout vendeur externe à un réseau / AO de transport | DistributionChannel::Distribution-ChannelType. On verra s'il faut traiter les dépositaires comme Part de Agency
 _  | onlineAccount | Télévente | eboutique avec compte client | DistributionChannel::Distribution-ChannelType
   | mobileDevice | sur terminal mobile | • m-ticket<br />• SMS+<br />• FairTiq - a noter que le système FairTiq repose sur un tracking des déplacements du client "tripTrack". | DistributionChannel::Distribution-ChannelType
   | openPayment | Open Payment | techniquement repose sur : contactless Europay-Mastercard-Visa, cEMV | Le profil Netex tarifs FR v1.3 ne traite pas de l'OP (sauf erreur). <br /> **Nlle valeur de MediaType**
@@ -378,7 +378,7 @@ _  | onlineAccount | Télévente | eboutique avec compte client | DistributionCh
 ![](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/da85daad-2d3d-42c3-9c7a-ba16bedbab03)
 A noter que NETEX ne semble pas avoir pris en compte dans les canaux physiques de distributions les DAT.
 
-Également, le NEXTEX FR V 1.2/1.3 Offre tarifaire ne prend pas en compte la notion de SNM.
+Également, le NEXTEX FR V 1.2/1.3 Offre tarifaire ne prend pas en compte directement la notion de SNM, on passe par la valeur other.
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
