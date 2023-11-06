@@ -10,7 +10,7 @@ On expose ainsi ces sujets ici.
 
 # 1. Agency_id & agency_name
 
-Les valeurs dites "actuelles" sont celles présentent dans les gtfs disponibles en Opendata.
+Les valeurs dites "actuelles" sont celles présentes dans les gtfs disponibles en Opendata.
 
 Principe de normalisation : 
 
