@@ -12,7 +12,7 @@ On expose ainsi ces sujets ici.
 
 Les valeurs dites "actuelles" sont celles présentes dans les gtfs disponibles en Opendata.
 
-Principe de normalisation : 
+**Principe de normalisation:**
 
 L'agency_id est forgé à partir du code [ISO 3166-2:FR](https://www.iso.org/obp/ui/#iso:code:3166:FR) des Régions, puis d'un code de la Collectivité AO concernée.
 
@@ -22,21 +22,17 @@ Il existe la norme NF P 99-502 dont la dernière version serait celle de 2020. C
 
 A des fins de rétro-compatibilité on injecte dans l'agency_id les codes NAO des AO, comme le code ``924`` pour l'Occitanie ou ``267`` pour Adge par exemple. La norme contient le tableau complet des AO Françaises.
 
-Certaines AO n'ont pas de code NAO.
-
-(Pamiers, CC Cœur et Côteaux du Comminges, Léguevin, Lunel, SM du grand site de Rocamadour)
-
-Le code NAO ``999`` signifi France entière, le code ``000`` est attribué.
-
-Par conséquent, dans ce contexte particulier, la valeur NAO est laissée vide.
+Certaines AO n'ont pas de code NAO (Pamiers, CC Cœur et Côteaux du Comminges, Léguevin, Lunel, SM du grand site de Rocamadour).
+Le code NAO ``999`` signifie France entière, le code ``000`` est attribué. Par conséquent, dans ce contexte particulier, la valeur NAO est laissée vide.
 
 Hormis cela il serait souhaitable de coder les AO sur une chaine de caractère de longueur constante de 4 caractères.
 
-La valeur ``agency_id`` n'est jamais exposé au public.
+La valeur ``agency_id`` n'est jamais exposée au public.
 
-La valeur ``agency_name`` est au contraire exposée au public, il semble logique d'injecter dans ce champ de nom commercial des réseaux.
+La valeur ``agency_name`` est au contraire exposée au public, il semble logique d'injecter dans ce champ le nom commercial des réseaux.
 
-→ data parsing
+**Data parsing**
+
 GTFS | NeTEx
 -- | --
 ``agency_`` | ``OrganisationType:Authority`` <br /> ou <br /> ``OrganisationType:Operator`` <br /> Dans notre contexte une agency = Authority
@@ -62,13 +58,13 @@ Nouvelle Aquitaine | FR-NAC:921:0000 | FR-NAC:921::
 Auvergne-Rhône-Alpes | FR-ARA:502:0000 | FR-ARA:502::
 Catalogne | ES-CT::0000 | ES-CT:::
 
-Au sein d'une Région, en l'absence d'entité sous-régionales connues ou déclarées, le code de sous-entité est ``0000`` ou vide ``::``. A choisir ultérieurement.
+Au sein d'une Région, en l'absence d'entités sous-régionales connues ou déclarées, le code de sous-entité est ``0000`` ou vide ``::``. A choisir ultérieurement.
 
 A priori la Région Occitanie utilisera ce codage de sous-entité, voir plus bas.
 
 Limite de la norme NF P 99-502 : pas de code pour la Catalogne, dans l'attente (?) on laisse la valeur NAO vide ``::``
 
-## 1.2 AOMU
+## 1.2 AOMU (Autorité Organisatrice de la Mobilité Urbaine)
 
 Les tableaux suivants portent une proposition de codage des AOMU. 
 Même logique que pour les Régions, mais on ajoute un codage alphabétique sur 4 lettres en fin de valeur.
@@ -156,14 +152,14 @@ n'existe pas | liO Occitanie 81 TAD | FR-OCC:924:0381
 ***
 
 Codage actuel à abandonner : 
-* TS = Transports Scolaires
+* TS : Transports Scolaires
 * TAD : Transport à la demande
 
 Futur codage : 
 
-* 01xx = sous-réseau de Ligne Régulières
+* 01xx = sous-réseau de Lignes Régulières
 
-* 02xx = sous réseau de SATPS ou équivalent
+* 02xx = sous-réseau de SATPS ou équivalent
 
 * 03xx = sous-réseau de TAD (pour usage futur)
 
@@ -171,7 +167,7 @@ Futur codage :
 
 Et xx = numéro du département.
 
-Par conséquent ``0248`` signifie : sous entité géographique du 48, réseau scolaire.
+Par conséquent ``0248`` signifie : sous-entité géographique du 48, réseau scolaire.
 
 Ce codage permet donc également d'embarquer dans l'agency_id les types de service pour la Région.
 
@@ -192,7 +188,7 @@ AURA code de la manière suivante dans son agrégat :
 * ``ARDECHE:Company:0``
 * ``ARLYSERE:Operator:ARB``
 
-NAQ Code ainsi : 
+NAQ code ainsi : 
 * ``CA_DU_MARSAN:Operator:M2M``
 * ``CA_DU_NIORTAIS:Operator:TAN``
 * ``GRAND_POITIERS:Operator:1``
@@ -207,7 +203,7 @@ Prendre le code agency_id et ajouter la balise operator de la manière suivante 
 ![](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/da85daad-2d3d-42c3-9c7a-ba16bedbab03)
 Reste à normaliser le codage  des operators, le mélange chiffre et texte au sein d'un même agrégat ne semble pas la meilleure option.
 
-Un codage chiffré nécessite par ailleurs une table de correspondance et des valeurs textuelles probablement aussi, afin de garantir la compatibilité ascendance vers Netex.
+Un codage chiffré nécessite par ailleurs une table de correspondance et des valeurs textuelles probablement aussi, afin de garantir la compatibilité ascendante vers Netex.
 A ma connaissance cette table n'existe pas en standard GTFS, pas même en extensions candidates.
 
 La table devra être le plus proche possible de celle prévue en Netex pour les organisations avec la valeur ``OrganisationType = operator``
