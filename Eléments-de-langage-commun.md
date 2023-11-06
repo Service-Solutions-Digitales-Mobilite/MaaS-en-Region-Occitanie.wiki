@@ -1,6 +1,6 @@
 Afin de garantir la cohérence des données entre les référentiels de réseau, il semble indispensable de "normaliser" certaines données, ce qui facilitera par ailleurs l'agrégation des réseaux locaux et régionaux (en GTFS dans un premier temps) et la transposition ultérieure vers NETEX.
 
-Les exemples de mapping gtfs vers Netex sont documenté officiellement ici : [NeTEx-CEN exemples gtfs-netex](https://github.com/NeTEx-CEN/NeTEx/tree/master/examples/standards/gtfs)
+Les exemples de mapping gtfs vers Netex sont documentés officiellement ici : [NeTEx-CEN exemples gtfs-netex](https://github.com/NeTEx-CEN/NeTEx/tree/master/examples/standards/gtfs)
 
 Dans certains cas le mapping gtfs vers Netex sera proposé afin de lever toute ambiguïté.
 
