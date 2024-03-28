@@ -268,7 +268,7 @@ Cette table serait donc la suivante pour l'ensemble des AO :
 
 ```CSV
 Secteurs,AO,agency_id,zone_id
-           ,Région Occitanie,FR-OCC:924:0000,FR-OCC:924:0000:000
+__,Région Occitanie,FR-OCC:924:0000,FR-OCC:924:0000:000
 09 - Ariège,CA Pays Foix-Varilhes,FR-OCC:449:CPFV,FR-OCC:449:CPFV:000
 09 - Ariège,Ville de Pamiers,FR-OCC::CPAM,FR-OCC::CPAM:000 
 11 - Aude,CA Carcassonne Agglo,FR-OCC:113:CCAA,FR-OCC:113:CCAA:000
