@@ -18,9 +18,9 @@ L'agency_id est forgé à partir du code [ISO 3166-2:FR](https://www.iso.org/obp
 
 La codification ISO des EPCI ne semble pas exister.
 
-Il existe la norme NF P 99-502 dont la dernière version serait celle de 2020. Cette norme est étroitement liée à l'écosystème des standards de billettique Français (au sens billettiques avec contrat écrit dans la carte porteuse i.e. Calypso). Cette norme attribue à chaque AO un code **NAO** (Numéro d'identification des Autorités Organisatrices de la mobilité et des bassins d'interopérabilité). 
+Il existe la norme NF P 99-502 dont la dernière version serait celle de 2020. Cette norme est étroitement liée à l'écosystème des standards de billettique Français (au sens billettiques avec contrat écrit dans la carte porteuse i.e. Intercode+Calypso). Cette norme attribue à chaque AO un code **NAO** (Numéro d'identification des Autorités Organisatrices de la mobilité et des bassins d'interopérabilité). 
 
-A des fins de rétro-compatibilité on injecte dans l'agency_id les codes NAO des AO, comme le code ``924`` pour l'Occitanie ou ``267`` pour Adge par exemple. La norme contient le tableau complet des AO Françaises.
+A des fins de rétro-compatibilité éventuelle on injecte dans l'agency_id les codes NAO des AO, comme le code ``924`` pour l'Occitanie ou ``267`` pour Adge par exemple. La norme contient le tableau complet des AO Françaises.
 
 Certaines AO n'ont pas de code NAO (Pamiers, CC Cœur et Côteaux du Comminges, Léguevin, Lunel, SM du grand site de Rocamadour).
 Le code NAO ``999`` signifie France entière, le code ``000`` est attribué. Par conséquent, dans ce contexte particulier, la valeur NAO est laissée vide.
