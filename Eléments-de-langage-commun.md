@@ -176,7 +176,7 @@ Ce codage permet donc également d'embarquer dans l'agency_id les types de servi
 
 A noter que ce code de sous-entité pour la Région Occitanie permettra lors du parsing GTFS → NETEX de passer du code de sous-entité à ``OrganisationPart:organisationnalUnit``
 
-Le réseau du Grand Albigeois peut utiliser ce codage pour spécifier ses niveaux de service.
+Le réseau du Grand Albigeois pourrait, par exemple, utiliser ce codage pour spécifier ses niveaux de service.
 
 ## 1.4 Sujet des exploitants (operator)
 
