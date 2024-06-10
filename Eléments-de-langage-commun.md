@@ -68,7 +68,9 @@ Limite de la norme NF P 99-502 : c'est une norme Française, donc pas de code po
 
 Les tableaux suivants portent une proposition de codage des AOMU. 
 Même logique que pour les Régions, mais on ajoute un codage alphabétique sur 4 lettres en fin de valeur.
-Les 4 lettres permettent de coder toutes les combinaisons sans risque de collision. Ces abréviations codées ainsi ne sont pas nécessairement les abréviations habituelles des AOMU. Dans tous les cas il s'agit de valeurs informatiques qui ne sont jamais exposées au public.
+Les 4 lettres permettent de coder toutes les combinaisons sans risque de collision. Ces abréviations codées ainsi ne sont pas nécessairement les abréviations habituelles des AOMU.
+
+Dans tous les cas il s'agit de valeurs informatiques qui ne sont jamais exposées au public.
 
 ### 1.2.1 AOMU en Région Occitanie (qui publient un GTFS)
 
