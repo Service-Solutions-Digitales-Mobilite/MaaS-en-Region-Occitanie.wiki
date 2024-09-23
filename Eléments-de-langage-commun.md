@@ -83,7 +83,7 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 12 - Aveyron | CC Decazeville Communauté | TUB | "Transports Urbains du Bassin" | FR-OCC:355:DECO | TUB
 30 - Gard | CA de Nîmes Métropole | non fourni | TANGO | FR-OCC:070:NIMM | TANGO
 30 - Gard | SM transports publics du bassin d'Alès | non fourni | ville d'Alès | FR-OCC:111:SMTA | Ales'Y
-30 - Gard | Communauté d'Agglomération du Gard Rhodanien | non fourni | non fourni | FR-OCC:424:CAGR | UGGO
+30 - Gard | CA du Gard Rhodanien | non fourni | non fourni | FR-OCC:424:CAGR | UGGO
 31 - Haute-Garonne | SM des transports en commun de l'agglomération toulousaine | network:1 | Tisséo | FR-OCC:095:STLS | Tisséo
 32 - Gers | CA Grand Auch Coeur de Gascogne | non fourni | Alliance | FR-OCC:112:GACG | Alliance
 34 - Hérault | Montpellier Méditerranée Métropole | 1 | "TAM" | FR-OCC:064:MMME | TAM
@@ -94,6 +94,7 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 46 - Lot | Commune de Figeac | non fourni | Cars Delbos | FR-OCC:283:CFIG | Le bus Figeac
 46 - Lot | CA du Grand Cahors | 10189408 | Évidence Grand Cahors | FR-OCC:132:GDCA | Evidence
 48 - Lozère | Commune de Mende | non fourni | TUM | FR-OCC:282:CMEN | TUM
+65 - Hautes-Pyrénées | CA Tarbes-Lourdes-Pyrénées |  |  | FR-OCC:092:CTLP |  |  | |
 66 - Pyrénées-Orientales | CU Perpignan Méditerranée Métropole | 1 | Sankéo | FR-OCC:075:CPMM | Sankéo
 81 - Tarn | CA de l'Albigeois (C2A) | 1 | Grand Albigeois | FR-OCC:004:CC2A | libéA
 81 - Tarn | CA de Castres Mazamet | non fourni | Transports publics Libellus | FR-OCC:126:CAMA | Libellus
