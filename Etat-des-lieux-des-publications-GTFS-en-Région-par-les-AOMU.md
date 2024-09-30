@@ -17,14 +17,14 @@ Jeux de données collecté et agrégé depuis transport.data.gouv.fr
 | oui                                          | beeMob                                            | CA de Béziers-Méditerranée                                 |   x  |         |
 | oui                                          | Cap’Bus                                           | CA Hérault-Méditerranée                                    |   x  |    x    |
 | oui                                          | Evidence                                          | CA du Grand Cahors                                         |   x  |         |
-| oui                                          | L'AggloBus                                             | CA Pays Foix-Varilhes                                      |   x  |         |
-| oui                                          |     Figeac - Le Bus                               | CC Grand-Figeac                                            |   x  |    x    |
+| oui                                          | L'AggloBus                                        | CA Pays Foix-Varilhes                                      |   x  |         |
+| oui                                          | Figeac - Le Bus                               | CC Grand-Figeac                                            |   x  |    x    |
 | oui                                          | LibéA                                   | CA de l'Albigeois                                          |   x  |         |
 | oui                                          | Citibus                                     | CA Le Grand Narbonne                                       |   x  |         |
-| oui                                          | La Navette (Gaillac)                              | CA Gaillac-Graulhet                                        |   x  |         |
+| non                                          | La Navette (Gaillac)                              | CA Gaillac-Graulhet                                        |   x  |         |
 | oui                                          | Libellus                                          | CA de Castres Mazamet                                      |   x  |         |
-| oui                                          | Lislenbus                                         | CA Gaillac-Graulhet                                        |   x  |         |
-| oui                                          | Mio                                               | CC de Millau Grands Causses                                |   x  |         |
+| non                                          | Lislenbus                                         | CA Gaillac-Graulhet                                        |   x  |         |
+| non                                          | Mio                                               | CC de Millau Grands Causses                                |   x  |         |
 | oui                                          |     Navettes   Bagnères-de-Bigorre - La Mongie    | CC de la Haute-Bigorre                                     |   x  |    x    |
 | oui                                          | RTCA                                              | CA Carcassonne Agglo                                       |   x  |         |
 | oui                                          | Sankéo                                            | CU Perpignan Méditerranée Métropole                        |   x  |    x    |
