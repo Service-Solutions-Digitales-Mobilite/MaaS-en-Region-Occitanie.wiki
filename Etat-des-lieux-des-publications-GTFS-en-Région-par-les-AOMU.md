@@ -19,7 +19,7 @@ Jeux de données collecté et agrégé depuis transport.data.gouv.fr
 | oui                                          | Evidence                                          | CA du Grand Cahors                                         |   x  |         |
 | oui                                          | L'AggloBus                                             | CA Pays Foix-Varilhes                                      |   x  |         |
 | oui                                          |     Figeac - Le Bus                               | CC Grand-Figeac                                            |   x  |    x    |
-| oui                                          | Grand Albigeois                                   | CA de l'Albigeois                                          |   x  |         |
+| oui                                          | LibéA                                   | CA de l'Albigeois                                          |   x  |         |
 | oui                                          | Citibus                                     | CA Le Grand Narbonne                                       |   x  |         |
 | oui                                          | La Navette (Gaillac)                              | CA Gaillac-Graulhet                                        |   x  |         |
 | oui                                          | Libellus                                          | CA de Castres Mazamet                                      |   x  |         |
