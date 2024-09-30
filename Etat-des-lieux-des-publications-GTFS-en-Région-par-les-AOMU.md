@@ -17,7 +17,7 @@ Jeux de données collecté et agrégé depuis transport.data.gouv.fr
 | oui                                          | beeMob                                            | CA de Béziers-Méditerranée                                 |   x  |         |
 | oui                                          | Cap’Bus                                           | CA Hérault-Méditerranée                                    |   x  |    x    |
 | oui                                          | Evidence                                          | CA du Grand Cahors                                         |   x  |         |
-| oui                                          | F'Bus                                             | CA Pays Foix-Varilhes                                      |   x  |         |
+| oui                                          | L'AggloBus                                             | CA Pays Foix-Varilhes                                      |   x  |         |
 | oui                                          |     Figeac - Le Bus                               | CC Grand-Figeac                                            |   x  |    x    |
 | oui                                          | Grand Albigeois                                   | CA de l'Albigeois                                          |   x  |         |
 | oui                                          | Citibus                                     | CA Le Grand Narbonne                                       |   x  |         |
