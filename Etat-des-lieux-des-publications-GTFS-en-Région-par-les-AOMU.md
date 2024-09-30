@@ -9,8 +9,8 @@ Jeux de données collecté et agrégé depuis transport.data.gouv.fr
 
 # 2. Tables des gtfs agrégés dans l'appli liO au 30/09/2024
 
-| Gtfs   shedule       agrégé |                       Réseau                      |                            AOMU                            | Gtfs | Gtfs-RT |
-|--------------------------------------------|-------------------------------------------------|----------------------------------------------------------|----|-------|
+| Gtfs shedule agrégé |  Réseau  |  AOMU  | Gtfs | Gtfs-RT |
+|--|--|--|----|-------|
 | oui                                          | Agglobus                                          | CA Rodez Agglomération                                     |   x  |         |
 | oui                                          | Alesy                                             | SM transports publics du bassin d'Alès                     |   x  |    x    |
 | oui                                          | Alliance                                          | CA Grand Auch Coeur de Gascogne                            |   x  |    x    |
@@ -25,7 +25,7 @@ Jeux de données collecté et agrégé depuis transport.data.gouv.fr
 | oui                                          | Libellus                                          | CA de Castres Mazamet                                      |   x  |         |
 | non                                          | Lislenbus                                         | CA Gaillac-Graulhet                                        |   x  |         |
 | non                                          | Mio                                               | CC de Millau Grands Causses                                |   x  |         |
-| oui                                          |     Navettes   Bagnères-de-Bigorre - La Mongie    | CC de la Haute-Bigorre                                     |   x  |    x    |
+| non                                          |     Navettes   Bagnères-de-Bigorre - La Mongie    | CC de la Haute-Bigorre                                     |   x  |    x    |
 | oui                                          | RTCA                                              | CA Carcassonne Agglo                                       |   x  |         |
 | oui                                          | Sankéo                                            | CU Perpignan Méditerranée Métropole                        |   x  |    x    |
 | oui                                          | Sète Agglopole Mobilité                           | CA Sète Agglopôle Méditerranée                             |   x  |    x    |
