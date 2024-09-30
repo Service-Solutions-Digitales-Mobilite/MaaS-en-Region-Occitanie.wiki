@@ -34,7 +34,7 @@ Jeux de données collecté et agrégé depuis transport.data.gouv.fr
 | oui                                          |     Tisséo                                        | SM des transports en commun de l'agglomération toulousaine |   x  |         |
 | oui                                          | TLP                                               | CA Tarbes-Lourdes-Pyrénées                                 |   x  |    x    |
 | oui                                          | Transp’Or                                         | CA du Pays de l'Or                                         |   x  |    x    |
-| oui                                          | Transports Montalbanais                           | CA Grand Montauban                                         |   x  |         |
+| oui                                          | Le Bus TM                           | CA Grand Montauban                                         |   x  |         |
 | oui                                          | TUB                                               | CC Decazeville Communauté                                  |   x  |         |
 | oui                                          |     TUM                                           | CC Coeur de Lozère                                         |   x  |    x    |
 | oui                                          |     ORIZO                                           | CA du Grand AVIGNON                                         |   x  |    ?    |
