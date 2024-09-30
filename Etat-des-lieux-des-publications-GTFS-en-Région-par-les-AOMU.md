@@ -2,7 +2,7 @@ Jeux de données collecté et agrégé depuis transport.data.gouv.fr
 
 # 1. Synthèse 
 
-|  | Nb de Lignes (routes) | Nb de PA | Nb de courses (trips)
+|  | Nb de Lignes (routes) | Nb de Points d'arrêts physiques (stops) | Nb de courses (trips)
 -- | --: | --: | --:
 Σ | 1 674 | 24 438 | 123 108
 
