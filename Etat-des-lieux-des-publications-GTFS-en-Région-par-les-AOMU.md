@@ -38,5 +38,5 @@ Jeux de données collecté et agrégé depuis transport.data.gouv.fr
 | oui                                          | Transports Montalbanais                           | CA Grand Montauban                                         |   x  |         |
 | oui                                          | TUB                                               | CC Decazeville Communauté                                  |   x  |         |
 | oui                                          |     TUM                                           | CC Coeur de Lozère                                         |   x  |    x    |
-
-
+| oui                                          |     ORIZO                                           | CA du Grand AVIGNON                                         |   x  |    ?    |
+| oui                                          |       Réseau de Catalogne                                         | CATALOGNE (ES)                                        |   x  |    ?    |
