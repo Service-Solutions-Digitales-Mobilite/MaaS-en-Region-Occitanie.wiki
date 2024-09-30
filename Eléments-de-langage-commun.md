@@ -75,7 +75,7 @@ Dans tous les cas il s'agit de valeurs informatiques qui ne sont jamais exposée
 ### 1.2.1 AOMU en Région Occitanie (qui publient un GTFS)
 
 Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id (valeur technique) | proposition agency_name (valeur publique)
--- | -- | -- | -- | -- | --
+---- | -- | -- | -- | -- | --
 09 - Ariège | CA Pays Foix-Varilhes | "FOIX URBAIN" | "Foix Urbain" | FR-OCC:449:CPFV | L'Agglo-bus
 11 - Aude | CA Carcassonne Agglo | 1 | RTCA | FR-OCC:113:CCAA | RTCA
 11 - Aude | CA Le Grand Narbonne | TAN | Keolis NArbonne | FR-OCC:121:GDNA | Citibus
