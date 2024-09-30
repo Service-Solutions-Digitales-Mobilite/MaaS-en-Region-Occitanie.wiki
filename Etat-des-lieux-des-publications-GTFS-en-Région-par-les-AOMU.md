@@ -4,7 +4,7 @@ Jeux de données collecté et agrégé depuis transport.data.gouv.fr
 
 |  | Nb de Lignes (routes) | Nb de PA | Nb de courses (trips)
 -- | --: | --: | --:
-Σ | 1674 | 24 438 | 123 108
+Σ | 1 674 | 24 438 | 123 108
 
 
 # 2. Tables des gtfs agrégés dans l'appli liO au 30/09/2024
