@@ -1,6 +1,6 @@
 Jeux de données collecté et agrégé depuis transport.data.gouv.fr 
 
-# 1. Synthèse 
+# 1. Synthèse au 30/09/2024 
 
 |  | Nb de Lignes (routes) | Nb de Points d'arrêts physiques (stops) | Nb de courses (trips)
 -- | --: | --: | --:
