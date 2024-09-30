@@ -1,6 +1,4 @@
-Jeux de données collecté depuis transport.data.gouv.fr 
-
-Date collecte et analyse : **le 25 avril 2023**
+Jeux de données collecté et agrégé depuis transport.data.gouv.fr 
 
 # 1. Synthèse 
 
