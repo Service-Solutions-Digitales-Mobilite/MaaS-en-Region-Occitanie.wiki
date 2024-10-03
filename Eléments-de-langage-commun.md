@@ -114,14 +114,16 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 81- Tarn | CA Gaillac-Graulhet | _ | _ | FR-OCC:410:CAGG |  Lislenbus La navette Le passe pont
 82 - Tarn-et-Garonne | CA Grand Montauban | non fourni | SEMTM | FR-OCC:128:GDMO | TM
 
-**Ces réseaux ne disposent pas d'un code NAO et sont donc codés comme sous-jacentes à la Région `OCC`.**
+### **Ces réseaux ne disposent pas d'un code NAO et sont donc codés comme sous-jacentes à la Région `OCC`.**
 
 Secteurs | AOMU | proposition agency_id (valeur technique) | proposition agency_name (valeur publique)
 ---- | -- | -- | --
 09 - Ariège |  Pamiers  | FR-OCC:924:sj:002 | Pamiers |
 31 - Haute-Garonne | CC Cœur et Côteaux du Comminges | FR-OCC:924:sj:003 | Movibus
+31 - Haute-Garonne | Léguevin | FR-OCC:924:sj:004 | LEGOBUS |
+34 - Hérault | CA Lunel Agglo | FR-OCC:924:sj:005 | Lunel Agglo |
+46 - Lot | SM du grand site de Rocamadour | FR-OCC:924:sj:006 | ? |
 81 - Tarn | Lavaur | FR-OCC:924:sj:001 | Isatis |
-
 
 ### 1.2.2 AOMU hors Région Occitanie
 
