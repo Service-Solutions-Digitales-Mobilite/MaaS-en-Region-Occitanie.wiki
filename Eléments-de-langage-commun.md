@@ -22,14 +22,14 @@ Il existe la norme NF P 99-502 dont la dernière version serait celle de 2020. C
 
 A des fins de rétro-compatibilité éventuelle on injecte dans l'agency_id les codes NAO des AO, comme le code ``924`` pour l'Occitanie ou ``267`` pour Adge par exemple. La norme contient le tableau complet des AO Françaises.
 
-Certaines AO n'ont pas de code NAO (Pamiers, CC Cœur et Côteaux du Comminges, Léguevin, Lunel, SM du grand site de Rocamadour).
+Certaines AO n'ont pas de code NAO (Pamiers, CC Cœur et Côteaux du Comminges, Léguevin, Lunel, SM du grand site de Rocamadour, etc.).
 Le code NAO ``999`` signifie France entière, le code ``000`` est attribué.
  
 Dans l'attente de l'attribution hypothétique des codes NAO manquants, la valeur NAO ne peut pas être laissée vide.
 
 Par conséquent, on considèrera, très arbitrairement, les AOMU sans code NAO comme des divisions sous-jacentes du code NAO régional.
 
-Ainsi pour le micro réseau Isatis de Lavaur (81), le code agency_id sera : FR-OCC:924:0001. Voir plus bas pour les explications détaillées. 
+Ainsi pour le micro réseau Isatis de Lavaur (81), le code agency_id sera : FR-OCC:924:sj:0001. Voir plus bas pour les explications détaillées. 
 
 Hormis cela il serait souhaitable de coder les AO sur une chaine de caractère de longueur constante de 4 caractères.
 
@@ -114,12 +114,14 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 81- Tarn | CA Gaillac-Graulhet | _ | _ | FR-OCC:410:CAGG |  Lislenbus La navette Le passe pont
 82 - Tarn-et-Garonne | CA Grand Montauban | non fourni | SEMTM | FR-OCC:128:GDMO | TM
 
-**Ces AOMU ne disposent pas d'un code NAO et sous donc codés comme sous-jacentes à la Région `OCC`.**
+**Ces réseaux ne disposent pas d'un code NAO et sont donc codés comme sous-jacentes à la Région `OCC`.**
 
 Secteurs | AOMU | proposition agency_id (valeur technique) | proposition agency_name (valeur publique)
 ---- | -- | -- | --
+09 - Ariège |  Pamiers  | FR-OCC:924:sj:002 | Pamiers |
+31 - Haute-Garonne | CC Cœur et Côteaux du Comminges | FR-OCC:924:sj:003 | Movibus
 81 - Tarn | Lavaur | FR-OCC:924:sj:001 | Isatis |
-xx - xxxx |  xxxx  | FR-OCC:924:sj: | xxxx |
+
 
 ### 1.2.2 AOMU hors Région Occitanie
 
