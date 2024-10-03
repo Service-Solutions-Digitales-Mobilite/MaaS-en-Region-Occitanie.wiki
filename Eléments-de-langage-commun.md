@@ -23,7 +23,13 @@ Il existe la norme NF P 99-502 dont la dernière version serait celle de 2020. C
 A des fins de rétro-compatibilité éventuelle on injecte dans l'agency_id les codes NAO des AO, comme le code ``924`` pour l'Occitanie ou ``267`` pour Adge par exemple. La norme contient le tableau complet des AO Françaises.
 
 Certaines AO n'ont pas de code NAO (Pamiers, CC Cœur et Côteaux du Comminges, Léguevin, Lunel, SM du grand site de Rocamadour).
-Le code NAO ``999`` signifie France entière, le code ``000`` est attribué. Par conséquent, dans ce contexte particulier, la valeur NAO est laissée vide.
+Le code NAO ``999`` signifie France entière, le code ``000`` est attribué.
+ 
+Dans l'attente de l'attribution hypothétique des codes NAO manquants, la valeur NAO ne peut pas être laissée vide.
+
+Par conséquent, on considèrera les AOMU sans code NAO comme des divisions sous-jacente du code NAO régional.
+
+Ainsi pour le micro réseau Isatis de Lavaur (81), le code agency_id sera : FR-OCC:924:0001. Voir plus bas pour les explications détaillées. 
 
 Hormis cela il serait souhaitable de coder les AO sur une chaine de caractère de longueur constante de 4 caractères.
 
