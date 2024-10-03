@@ -56,13 +56,15 @@ Pour définir une Région en tant que telle, on concatène donc le code ISO 3166
 
 Ce qui donne : 
 
-Régions | Code | Code court
--- | -- | --
-Occitanie | FR-OCC:924:0000 | FR-OCC:924::
-PACA | FR-PAC:920:0000 | FR-PAC:920::
-Nouvelle Aquitaine | FR-NAC:921:0000 | FR-NAC:921::
-Auvergne-Rhône-Alpes | FR-ARA:502:0000 | FR-ARA:502::
-Catalogne | ES-CT::0000 | ES-CT:::
+Régions | Code long | Code court | Code très court 
+-- | -- | -- | --
+Occitanie | FR-OCC:924:0000 | FR-OCC:924:: | FR-OCC:924
+PACA | FR-PAC:920:0000 | FR-PAC:920:: | FR-PAC:920
+Nouvelle Aquitaine | FR-NAC:921:0000 | FR-NAC:921:: | FR-NAC:921
+Auvergne-Rhône-Alpes | FR-ARA:502:0000 | FR-ARA:502:: | FR-ARA:502
+Catalogne | ES-CT::0000 | ES-CT::: | ES-CT
+
+Les trois versions des codes, long, court, très court sont admisibles.
 
 Au sein d'une Région, en l'absence d'entités sous-régionales connues ou déclarées, le code de sous-entité est ``0000`` ou vide ``::``. Les codes court sont acceptés.
 
