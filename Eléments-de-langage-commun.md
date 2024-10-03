@@ -118,8 +118,8 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 
 Secteurs | AOMU | proposition agency_id (valeur technique) | proposition agency_name (valeur publique)
 ---- | -- | -- | --
-81 - Tarn | Lavaur | FR-OCC:924: | Isatis |
-xx - xxxx |  xxxx  | FR-OCC:924: | xxxx |
+81 - Tarn | Lavaur | FR-OCC:924:sj:001 | Isatis |
+xx - xxxx |  xxxx  | FR-OCC:924:sj: | xxxx |
 
 ### 1.2.2 AOMU hors Région Occitanie
 
