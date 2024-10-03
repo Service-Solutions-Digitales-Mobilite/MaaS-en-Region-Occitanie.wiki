@@ -80,7 +80,9 @@ Les 4 lettres permettent de coder toutes les combinaisons sans risque de collisi
 
 Dans tous les cas il s'agit de valeurs informatiques qui ne sont jamais exposées au public.
 
-### 1.2.1 AOMU en Région Occitanie (qui publient un GTFS)
+### 1.2.1 AOMU en Région Occitanie
+
+Ces AOMU disposent déjà d'un code NAO et publient un gtfs 
 
 Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id (valeur technique) | proposition agency_name (valeur publique)
 ---- | -- | -- | -- | -- | --
@@ -111,6 +113,13 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 81 - Tarn | CA de l'Albigeois (C2A) | 4 | Grand Albigeois_Périurbain | FR-OCC:004:CC2A | libéA
 81- Tarn | CA Gaillac-Graulhet | _ | _ | FR-OCC:410:CAGG |  Lislenbus La navette Le passe pont
 82 - Tarn-et-Garonne | CA Grand Montauban | non fourni | SEMTM | FR-OCC:128:GDMO | TM
+
+**Ces AOMU ne disposent pas d'un code NAO et sous donc codés comme sous-jacentes à la Région `OCC`.**
+
+Secteurs | AOMU | proposition agency_id (valeur technique) | proposition agency_name (valeur publique)
+---- | -- | -- | --
+81 - Tarn | Lavaur | FR-OCC:924: | Isatis |
+xx - xxxx |  xxxx  | FR-OCC:924: | xxxx |
 
 ### 1.2.2 AOMU hors Région Occitanie
 
