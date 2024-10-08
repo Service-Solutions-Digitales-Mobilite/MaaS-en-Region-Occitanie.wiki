@@ -60,8 +60,8 @@ Les fichiers fare_* sont exploitables soit pour un calculateur d’itinéraire, 
 
 ## 3.2.	Contenu pour les systèmes billettique
 Spécificités pour UBI Transport
-Il est nécessaire d’exporter des jeux de donnée GTFS pour les territoires du 30, 48, 65, 66 et 82
-UBI a besoin de séparer les sous-réseaux liO par l’agency_id.
+Il est nécessaire d’exporter des jeux de donnée GTFS pour les territoires équipés en billettique Matawan.
+Ce système a besoin de séparer les sous-réseaux liO par l’agency_id.
 
 Fichier spécifique non normalisé à déposer en complément de ceux listés pour l’application liO: 
 -	trips_extensions.txt :  
@@ -86,7 +86,7 @@ Régie régionale des transports;2
 Transporteur interurbain abc;7
 ```
 
-UBI demande 2 flux distincts pour 2Place et 2School
+Matawan demande 2 flux distincts pour 2Place et 2School
 
 # 4. Description des fichiers GTFS
 
@@ -94,7 +94,7 @@ Convention de lecture des tableaux :
 
 | Nom du champ | Obligatoire/Facultatif | Description | Valeur pour la Région Occitanie |
 | -- | -- | -- | -- |
-Nom normé GTFS | Au sens de la norme GTFS | Celle de la norme GTFS | <ul><li>Si vide = pas de valeur produite</li><li>**Si indication** = valeur à produire telle que définie obligatoirement, même si le champ est optionnel au sens GTFS</li></ul>
+Nom normé GTFS | Au sens du standard GTFS | Celle du standard GTFS | <ul><li>Si vide = pas de valeur produite</li><li>**Si indication** = valeur à produire telle que définie obligatoirement, même si le champ est optionnel au sens GTFS</li></ul>
 
 ## 4.1.	agency.txt
 
