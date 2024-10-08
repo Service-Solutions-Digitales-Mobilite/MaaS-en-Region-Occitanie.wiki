@@ -64,7 +64,7 @@ Nouvelle Aquitaine | FR-NAC:921:0000 | FR-NAC:921:: | FR-NAC:921
 Auvergne-Rhône-Alpes | FR-ARA:502:0000 | FR-ARA:502:: | FR-ARA:502
 Catalogne | ES-CT::0000 | ES-CT::: | ES-CT
 
-Les trois versions des codes, long, court, très court sont admisibles.
+Les trois versions des codes, long, court, très court sont admissibles.
 
 Au sein d'une Région, en l'absence d'entités sous-régionales connues ou déclarées, le code de sous-entité est ``0000`` ou vide ``::``. Les codes court sont acceptés.
 
