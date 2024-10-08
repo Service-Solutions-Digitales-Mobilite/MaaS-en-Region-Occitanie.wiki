@@ -27,7 +27,7 @@ Le principe affirmé par la Région OCCITANIE est toutefois que la spécificatio
 La Région publie son référentiel en Open Data sur https://data.laregion.fr/pages/accueil/ et sur le [P.A.N.](https://transport.data.gouv.fr/datasets/reseau-lio-occitanie)
 
 # 2.	Outils de production du GTFS
-En janvier 2023 :
+Depuis janvier 2023 :
 Le GTFS agrégé du réseau liO est produit via les solutions Urbineris et Urbiplan de la société MECATRAN. Les réutilisateurs peuvent accéder aux jeux de données via des URL d’API.
 # 3.	Contenu des jeux de données GTFS
 ## 3.1.	Contenu générique
