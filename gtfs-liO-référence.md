@@ -11,21 +11,20 @@ Le contexte de réutilisation du référentiel est celui d’échanges M2M. Dans
 
 La Région génère des GTFS aux usages suivants : 
 ## 1.1.	Information aux voyageurs
--	Alimenter l’appli mobile liO, information aux voyageurs, calculateur d’itinéraire
--	Alimenter la solution MOBILINOV (société ESOPE) de génération automatique de Fiches Horaires et fiches poteaux
--	Alimenter l’info voyageur des panneaux d’affichage multimodaux en gares SNCF
+-	Appli mobile liO, information aux voyageurs, calculateur d’itinéraire
+-	Solution interne à la Région, MOBILINOV (société ESOPE) de génération automatique de Fiches Horaires papier et PDF et fiches poteaux
+-	Info voyageur des panneaux d’affichage multimodaux en gares SNCF
 -	Alimenter SNCF V
-
 ## 1.2.	Systèmes billettique
--	Alimenter en topologie le système UBI Transport 2PLACE ou 2SCHOOL dans le 30, 31, 48, 65, 66 et 82
--	Alimenter en topologie le système FairTiq sur le périmètre régional
+-	Topologie des systèmes Matawan 2PLACE ou 2SCHOOL
+-	Topologie du système/appli mobile FairTiq sur le périmètre régional
 ## 1.3.	Systèmes métier
 -	Alimenter INETUM PEGASE 3 pour le référentiel des lignes régulières et arrêts associés
 Certains champs ou fichiers diffèrent selon les exports en fonction des besoins des réutilisateurs.
 
 Le principe affirmé par la Région OCCITANIE est toutefois que la spécification s’impose aux réutilisateurs.
 ## 1.4.	OpenData
-La Région publie son référentiel en Open Data sur https://data.laregion.fr/pages/accueil/
+La Région publie son référentiel en Open Data sur https://data.laregion.fr/pages/accueil/ et sur le [P.A.N.](https://transport.data.gouv.fr/datasets/reseau-lio-occitanie)
 
 # 2.	Outils de production du GTFS
 En janvier 2023 :
