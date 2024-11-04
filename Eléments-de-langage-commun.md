@@ -143,11 +143,22 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 
 Actuellement (08/2023) la Région Occitanie ne code pas ses agency_id selon la future norme commune.
 
-La Région devra évoluer selon ce tableau, avec un codage de sous-entités régionale comme exposé plus haut :  
+La Région devra évoluer avec le codage suivant : 
+
+### Futur codage du réseau liO agrégé : 
+
+agency_id liO | agency_name | Commentaire
+-- | -- | -- 
+FR-OCC:924:1000 | liO Occitanie | correspond a tout le réseau liO, LR+SATPS+TAD+Covoiturage
+FR-OCC:924:0100 | liO Lignes régulières | Toutes les lignes régulières
+FR-OCC:924:0200 | liO Services scolaires | Tous les services scolaires
+FR-OCC:924:0300 | liO TAD | Tous les TAD
+FR-OCC:924:0400 | liO Covoiturage | Tous le covoiturage liO 
+
+### Futur codage des sous-entités liO :
 
 agency_id liO actuel | agency_name | agency_id liO futur
 -- | -- | --
-000 | n'existe pas | FR-OCC:924:0000  => correspond a tout le réseau liO
 109 | liO Occitanie 09 | FR-OCC:924:0109
 209 | liO Occitanie 09 TS | FR-OCC:924:0209
 111 | liO Occitanie 11 | FR-OCC:924:0111
@@ -175,24 +186,6 @@ agency_id liO actuel | agency_name | agency_id liO futur
 n'existe pas | liO Occitanie 81 TAD | FR-OCC:924:0381
 182 | liO Occitanie 82 | FR-OCC:924:0182
 282 | liO Occitanie 82 TS | FR-OCC:924:0282
-
-***
-
-Codage actuel à abandonner : 
-* TS : Transports Scolaires
-* TAD : Transport à la demande
-
-Futur codage : 
-
-* 01xx = sous-réseau de Lignes Régulières
-
-* 02xx = sous-réseau de SATPS ou équivalent
-
-* 03xx = sous-réseau de TAD (pour usage futur)
-
-* 04xx = sous-réseau de Covoiturage (pour usage futur)
-
-Et xx = numéro du département.
 
 Par conséquent ``0248`` signifie : sous-entité géographique du 48, réseau scolaire.
 
