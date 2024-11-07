@@ -70,7 +70,9 @@ Au sein d'une Région, en l'absence d'entités sous-régionales connues ou décl
 
 A priori la Région Occitanie utilisera ce codage de sous-entité, voir plus bas.
 
-Limite de la norme NF P 99-502 : c'est une norme Française, donc pas de code pour la Catalogne, on laisse la valeur NAO vide ``::``
+Limites de la norme NF P 99-502 : 
+* C'est une norme Française, donc pas de code pour la Catalogne, on laisse la valeur NAO vide ``::``
+* Il existe depuis la dernière version de la norme des nouveaux réseaux non pris en compte
 
 ## 1.2 AOMU (Autorité Organisatrice de la Mobilité Urbaine)
 
@@ -114,7 +116,7 @@ Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id
 81- Tarn | CA Gaillac-Graulhet | _ | _ | FR-OCC:410:CAGG |  Lislenbus La navette Le passe pont
 82 - Tarn-et-Garonne | CA Grand Montauban | non fourni | SEMTM | FR-OCC:128:GDMO | TM
 
-### **Ces réseaux ne disposent pas d'un code NAO et sont donc codés comme sous-jacentes à la Région `OCC`.**
+### **Les réseaux ci-dessous ne disposent pas d'un code NAO et sont donc codés comme sous-jacents à la Région `OCC`.**
 
 Secteurs | AOMU | proposition agency_id (valeur technique) | proposition agency_name (valeur publique)
 ---- | -- | -- | --
