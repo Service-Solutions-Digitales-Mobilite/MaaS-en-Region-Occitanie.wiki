@@ -7,6 +7,11 @@ La seule référence au GTFS utilisée par la Région est la référence en lign
 Ce document est conçu pour être indépendant de tout système de production du référentiel réseau métier.
 Le contexte de réutilisation du référentiel est celui d’échanges M2M. Dans certains cas, des champs de données sont lus au travers d’une IHM et doivent donc être humainement et directement compréhensible.
 
+![](https://private-user-images.githubusercontent.com/129402905/275432784-da85daad-2d3d-42c3-9c7a-ba16bedbab03.svg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzE0ODYxMjYsIm5iZiI6MTczMTQ4NTgyNiwicGF0aCI6Ii8xMjk0MDI5MDUvMjc1NDMyNzg0LWRhODVkYWFkLTJkM2QtNDJjMy05YzdhLWJhMTZiZWRiYWIwMy5zdmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMTEzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTExM1QwODE3MDZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kYjRhMDI4Yzc1N2FhNDFhZmQ4MjAyMjRmNjA3NDkyYWQ3MWY4OGNjYWY2MTNiM2UyYjExNmU3MmJkMjdiNDNhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.3DIESY2Ju5wUUc-Jw1CdXERbFgO3ARpUF2QuQZPQX9s) **TRAVAIL en cours fin 2024 :** 
+
+* Préparation de la production des fichiers GTFS Fares V2
+* Analyse en cours pour production des champs additionnels FLEX V2.
+
 # 1.	Utilisation des GTFS
 
 La Région génère des GTFS aux usages suivants : 
