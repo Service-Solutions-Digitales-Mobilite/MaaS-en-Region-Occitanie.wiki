@@ -32,8 +32,12 @@ Le principe affirmé par la Région OCCITANIE est toutefois que la spécificatio
 La Région publie son référentiel en Open Data sur https://data.laregion.fr/pages/accueil/ et sur le [P.A.N.](https://transport.data.gouv.fr/datasets/reseau-lio-occitanie)
 
 # 2.	Outils de production du GTFS
+## Lignes régulières
 Depuis janvier 2023 :
 Le GTFS agrégé du réseau liO est produit via les solutions Urbineris et Urbiplan de la société MECATRAN. Les réutilisateurs peuvent accéder aux jeux de données via des URL d’API.
+## Services scolaires (SATPS)
+Les GTFS sont produits par la solution PEGASE 3 de INETUM.
+INETUM ne respecte dans le format d'export pas la norme GTFS LR de la Région.
 # 3.	Contenu des jeux de données GTFS
 ## 3.1.	Contenu générique
 C’est un fichier compressé contenant les fichiers texte suivant :
@@ -264,7 +268,7 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 | service_id | Obligatoire | Définit les dates auxquelles le service est disponible pour un ou plusieurs itinéraires. | = calendar.txt_service_id |
 | trip_id | Obligatoire | Définit un trajet. | = valeur d'unicité arbitraire sur n caractères |
 | trip_headsign | Facultatif | Texte qui apparaît sur la signalétique indiquant aux usagers la destination du trajet. | Valeur publique = Commune d'arrivée - dernier arrêt <br />Pour INETUM P3 (non public)  = Nom Commune départ - Nom Commune arrivée de la course |
-| trip_short_name | Facultatif | Texte affiché qui permet aux usagers d'identifier le trajet (par exemple, les numéros de train pour les trajets en train de banlieue). | Concaténation de :<br/> **Route_short_name-direction_id+numero itineraire+stops_time_departure_time+numéro d'incrément**.<br/> Le numéro d'itinéraire alphanumérique sera identique pour chaque enchainement ordonné de point d'arrêt physiques strictement identique.<br/> Il sera externe au gtfs, produit à partir d'un logiciel métier tiers.<br/> En prenant departure-time du stop_sequence = 1.<br/> Avec mapping de la valeur de direction_id avec 0=A et 1=R. A signifie sens Aller, R signifie sens Retour.<br/> Si plusieurs valeurs de trip_short_name forgée après cette concaténation apparaissent comme identiques, ajout d'un incrément décimal sur 1 chiffre de 1 à 9. L'incrémenté est généré arbitrairement |
+| trip_short_name | Facultatif | Texte affiché qui permet aux usagers d'identifier le trajet (par exemple, les numéros de train pour les trajets en train de banlieue). | Concaténation de :<br/> **Route_short_name-direction_id+numero itineraire+stops_time_departure_time+numéro d'incrément**.<br/> Le numéro d'itinéraire alphanumérique sera identique pour chaque enchainement ordonné de point d'arrêt physiques strictement identique.<br/> Il sera externe au gtfs, produit à partir d'un logiciel métier tiers.<br/> En prenant departure-time du stop_sequence = 1.<br/> Avec mapping de la valeur de direction_id avec 0=A et 1=R. A signifie sens Aller, R signifie sens Retour.<br/> Si plusieurs valeurs de trip_short_name forgée après cette concaténation apparaissent comme identiques, ajout d'un incrément décimal sur 1 chiffre de 1 à 9. L'incrémenté est généré arbitrairement. <br/> Pour les numéros relatifs au SATPS, même logique, mais uniquement avec numéro de service sur 5 digits et code itinéraire "A01, R03, etc." |
 | direction_id | Facultatif | Indique la direction du trajet. Ce champ n'est pas utilisé pour les itinéraires, mais il permet de distinguer les trajets en fonction de leur direction lors de la publication des horaires. Les options suivantes sont acceptées : 0 : trajet dans un sens (trajet aller, par exemple). 1 : trajet dans le sens opposé (trajet retour, par exemple). | Sens itinéraire : Aller =0 / Retour =1 |
 | block_id | Facultatif | Identifie le bloc auquel appartient le trajet. Un bloc comprend un seul trajet ou de nombreux trajets séquentiels effectués par le même véhicule. Les trajets sont regroupés dans un bloc en fonction de journées de service partagées et du champ block_id. Un champ block_id peut inclure des trajets associés à plusieurs journées de service, qui constituent alors des blocs distincts. | Vide |
 | shape_id | Obligatoire | Définit une forme géospatiale décrivant le parcours du véhicule lors d'un trajet. | = trips.txt_shapes_id |
@@ -279,7 +283,11 @@ route_id,service_id,trip_id,trip_headsign,trip_short_name,direction_id,block_id,
 881,6,xxxxxxxx, "Varaire - Cahors",,0,, 881-A1-09:35-1,0,0
 881,6,xxxxxxxx, " Cahors - Varaire",,0,, 881-R3-15:22,0,0
 ```
-
+Pour SATPS : 
+```
+route_id,service_id,trip_id,trip_headsign,trip_short_name,direction_id,block_id,shape_id,wheelchair_accessible,bikes_allowed
+4800121,5,xxxxxxxx,"LAJO - Le Malzieu - APPROCHE",,0,, 4800121A01,0,0
+```
 ## 4.9 fare_attributes.txt
 
 | Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
