@@ -36,8 +36,8 @@ La Région publie son référentiel en Open Data sur https://data.laregion.fr/pa
 Depuis janvier 2023 :
 Le GTFS agrégé du réseau liO est produit via les solutions Urbineris et Urbiplan de la société MECATRAN. Les réutilisateurs peuvent accéder aux jeux de données via des URL d’API.
 ## Services scolaires (SATPS)
-Les GTFS sont produits par la solution PEGASE 3 de INETUM.
-INETUM ne respecte dans le format d'export pas la norme GTFS LR de la Région.
+Les GTFS sont produits par la solution PEGASE 3 de la société NexPublica.
+NexPublica ne respecte dans le format d'export pas la norme GTFS LR de la Région.
 # 3.	Contenu des jeux de données GTFS
 ## 3.1.	Contenu générique
 C’est un fichier compressé contenant les fichiers texte suivant :
