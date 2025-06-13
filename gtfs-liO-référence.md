@@ -68,7 +68,7 @@ Fichier produit si besoin :
 Les fichiers fare_* sont exploitables soit pour un calculateur d’itinéraire, soit pour les calculs en post-paiement de FairTiq.
 
 ## 3.2.	Contenu pour les systèmes billettique
-Spécificités pour UBI Transport
+Spécificités pour Matawan
 Il est nécessaire d’exporter des jeux de donnée GTFS pour les territoires équipés en billettique Matawan.
 Ce système a besoin de séparer les sous-réseaux liO par l’agency_id.
 
@@ -95,7 +95,7 @@ Régie régionale des transports;2
 Transporteur interurbain abc;7
 ```
 
-Matawan demande 2 flux distincts pour 2Place et 2School
+Matawan demande 2 flux distincts pour 2Place, le réseau de LR, et pour 2School, le réseau des SATPS.
 
 # 4. Description des fichiers GTFS
 
@@ -110,7 +110,7 @@ Nom normé GTFS | Au sens du standard GTFS | Celle du standard GTFS | <ul><li>Si
 | Nom du champ | Obligatoire/Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
 | agency_id | Obligatoire | Indique la marque du réseau de transports en commun (souvent identique au nom de l'agence). | <ul><li>Lignes régulières : « 1XX » pour tous les SRM et la SPL81</li><li>SATPS : « 2XX » pour tous les SRM et la FEDERTEEP</li><li>TAD : « 3XX » pour tous les SRM</li><li>nota : XX étant le numéro du secteur liO (département) exception : « 18 » pour Hérault transport |
-| agency_name | Obligatoire | Nom complet de l'agence de transports en commun | LR ou SATPS : « liO Occitanie »« Hérault transport » pour le 34 |
+| agency_name | Obligatoire | Nom complet de l'agence de transports en commun | LR ou SATPS : « liO Occitanie»« Hérault transport » pour le 34.|
 | agency_url | Obligatoire | URL de l'agence de transports en commun | https://www.lio-occitanie.fr/ |
 | agency_timezone | Obligatoire | Fuseau horaire de la zone où se trouve l'agence de transports en commun. | Europe/Paris |
 | agency_lang | Facultatif | Langue principale utilisée par cette agence de transports en commun. | fr |
