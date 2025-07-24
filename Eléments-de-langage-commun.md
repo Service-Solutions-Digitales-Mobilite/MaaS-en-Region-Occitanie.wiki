@@ -197,6 +197,14 @@ A noter que ce code de sous-entité pour la Région Occitanie permettra lors du 
 
 Le réseau du Grand Albigeois pourrait, par exemple, utiliser ce codage pour spécifier ses niveaux de service.
 
+### Cas particulier de la sous-entité liO TAD :
+
+Secteur TAD | agency_id liO | agency_name | Commentaire
+-- | -- | -- | --
+Actuellement +/- 70 secteurs | FR-OCC:924:03XX:nnn à FR-OCC:924:03XX:nnn | Nom commercial | Valeurs génériques. La racine FR-OCC:924:03[…] est fixe Les valeurs XX sont les numéros de départements de référence des zones de TAD. Département de la Lozère=48 par exemple, donc 0348 Donc FR-OCC:924:0348:[…] Les valeurs nnn sont incrémentales par n+1, TAD par TAD, peut importe par qui commencer. Ce qui compte c’est que chaque zone DOIT avoir une valeur unique et non réutilisable
+30 Gard Pays d’Uzès | FR-OCC:924:0330:001 | Pays d'Uzès | exemple
+66 Pyrénées Orientales : Fenouillèdes-Agly | FR-OCC:924:0366:002 | Fenouillèdes-Agly | exemple
+
 ## 1.4 Sujet des exploitants (operator)
 
 Le GTFS ne fait pas de différence entre Autority et Operator au sens Netex.
