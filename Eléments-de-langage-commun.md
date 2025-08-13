@@ -27,7 +27,7 @@ Le code NAO ``999`` signifie France entière, le code ``000`` est attribué.
  
 Dans l'attente de l'attribution hypothétique des codes NAO manquants, la valeur NAO ne peut pas être laissée vide.
 
-Par conséquent, on considèrera, très arbitrairement, les AOMU sans code NAO comme des divisions sous-jacentes du code NAO régional.
+Par conséquent, on considèrera, très arbitrairement, les AOMU sans code NAO comme des valeurs sous-jacentes [sj] du code NAO régional.
 
 Ainsi pour le micro réseau Isatis de Lavaur (81), le code agency_id sera : FR-OCC:924:sj:0001. Voir plus bas pour les explications détaillées. 
 
