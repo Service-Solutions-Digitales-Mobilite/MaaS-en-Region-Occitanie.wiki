@@ -15,4 +15,6 @@
 03/01/2023 | 1.1g | § 1 Ajout SNCF V & Pegase 3 comme systèmes   réutilisateurs   § 4.2 modification Calendar_service_id   § 4.5 modification shape_id
 15/03/2023 | 1.2 | Mise à jour globale 2023   § 1.4 ajouté   § 2 mise à jour   § 3.1 mise à jour et suppression référence au   fichier fare_extension   § 3.2 mise à jour   § 4.11 fare_extension supprimé
 29/03/2023 | 1.2| Publication sur Github
- |  |  
+01/01/2024 - 31/12/2024 | 1.2  |  Modifications mineures de la documentation
+26/08/2025 | 1.2  |  modif trip_short_name pour ajouter les tirets entre numéro iti et stop_time_departure_time et entre stop_time_departure_time et numéro d'incrément
+07/10/2025 | 1.2  |  Modifications mineures et modif méthode de génération de calendar.service_id
