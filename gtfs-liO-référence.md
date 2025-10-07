@@ -119,7 +119,7 @@ Exemple de fichier attendu :
 
 ```
 agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency_fare_url,agency_email
-132,"liO Occitanie",[https://www.lio.laregion.fr/](https://www.lio-occitanie.fr/),Europe/Paris,fr,0806800350,https://www.lio-occitanie.fr/,
+132,".liO 32",[https://www.lio.laregion.fr/](https://www.lio-occitanie.fr/),Europe/Paris,fr,0806800350,https://www.lio-occitanie.fr/,
 ```
 
 ## 4.2 Calendar.txt
