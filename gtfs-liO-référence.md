@@ -1,3 +1,5 @@
+[version 1.2.1](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/wiki/gtfs-liO-versionning)
+
 La Région Occitanie emploie le standard GTFS pour décrire son référentiel réseau de transport.
  
 Ce document a pour vocation la définition précise du contenu du jeu de données vis-à-vis des ré utilisateurs de ce jeu de données. C’est la seule documentation à laquelle les ré utilisateurs doivent se référer.
