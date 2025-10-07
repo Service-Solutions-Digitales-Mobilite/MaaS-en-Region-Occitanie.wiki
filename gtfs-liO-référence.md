@@ -48,6 +48,10 @@ C’est un fichier compressé contenant les fichiers texte suivant :
 -	stop_times.txt
 -	stops.txt
 -	trips.txt
+-	fare_media.txt
+-	fare_products.txt
+-	fare_leg_rules.txt
+-	rider_categories.txt
 
 Les fichiers facultatifs suivant ne sont pas produits actuellement :
 -	frequencies.txt : sans objet pour la Région
@@ -57,14 +61,8 @@ Les fichiers facultatifs suivant ne sont pas produits actuellement :
 -	translations.txt : sans objet pour la Région
 -	attributions.txt : sans objet pour la Région
 
-Fichiers facultatifs produit pour FairTiq :
--	fare_attributes.txt
--	fare_rules.txt
-
 Fichier produit si besoin :
 -	transferts.txt : pour des cas locaux spécifiques
-
-Les fichiers fare_* sont exploitables soit pour un calculateur d’itinéraire, soit pour les calculs en post-paiement de FairTiq.
 
 ## 3.2.	Contenu pour les systèmes billettique
 Spécificités pour UBI Transport
