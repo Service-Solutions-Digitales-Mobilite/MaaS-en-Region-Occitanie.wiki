@@ -125,7 +125,7 @@ agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency
 ## 4.2 Calendar.txt
 | Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
-| service_id | Obligatoire | Définit de façon unique les dates auxquelles le service est disponible pour un ou plusieurs itinéraires. Chaque valeur du champ service_id peut apparaître au maximum une fois dans un fichier calendar.txt. | préfixe avec code SRM [1..99] + Identifiant de série unique comprenant des caractères alphanumériques et des caractères spéciaux |
+| service_id | Obligatoire | Définit de façon unique les dates auxquelles le service est disponible pour un ou plusieurs itinéraires. Chaque valeur du champ service_id peut apparaître au maximum une fois dans un fichier calendar.txt. | Identifiant unique alphanumérique résultant d'un Hash SHA de la valeur métier source |
 | monday | Obligatoire | Indique si le service est proposé tous les lundis de la plage de dates spécifiée par les champs start_date et end_date. Sachez que vous pouvez répertorier des exceptions pour des dates particulières dans le fichier [calendar_dates.txt](https://developers.google.com/transit/gtfs/reference/#calendar_datestxt). Les options suivantes sont acceptées : <ul><li>1 : le service est disponible tous les lundis de la plage de dates.</li><li>0 : le service n'est pas disponible les lundis de la plage de dates.</li></ul>  | 1 ou 0 |
 | tuesday | Obligatoire | Fonctionne comme le champ monday, mais pour les mardis | 1 ou 0 |
 | wednesday | Obligatoire | Fonctionne comme le champ monday, mais pour les mercredis | 1 ou 0 |
