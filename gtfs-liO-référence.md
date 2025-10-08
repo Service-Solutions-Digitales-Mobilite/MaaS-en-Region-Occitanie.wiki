@@ -391,17 +391,18 @@ fare_leg_rules.txt
 Fichier optionnel mais utilisé par la Région pour tenir compte des dernières disarités tarifaires et de l'exception du 34.
 La compréhension de ce fichier nécessite la lecture de la référence
 [référence sur gtfs.org](https://gtfs.org/documentation/schedule/reference/#fare_leg_rulestxt) 
+La notion de "leg" se traduit par "segment" de réseau ou "tronçon", mais peut faire référence à une ligne ou un réseau dans sa totalité.
 
 | Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
-| leg_group_id | --- | --- | --- |
-| network_id | --- | --- | --- |
-| from_area_id | --- | --- | --- |
-| to_area_id | --- | --- | --- |
-| from_timeframe_group_id | --- | --- | --- |
-| to_timeframe_group_id | --- | --- | --- |
-| fare_product_id | --- | --- | --- |
-| rule_priority | --- | --- | --- |
+| leg_group_id | Facultatif | Identifie un groupe d'entrée dans ce fichier | Valeur unique : `leg:lio:lr` sauf exception provioire pour le 66 et exception perenne pour le 34 |
+| network_id | Facultatif | = routes.network_id or networks.network_id | = networks.network_id |
+| from_area_id | Facultatif | = areas.area_id | non utilisé |
+| to_area_id | Facultatif | = areas.area_id | non utilisé |
+| from_timeframe_group_id | Facultatif | = timeframes.timeframe_group_id | non utilisé |
+| to_timeframe_group_id | Facultatif | = timeframes.timeframe_group_id| non utilisé |
+| fare_product_id | Requit | Produit tarifaire nécessaire pour voyager sur le segment <br> = fare_products.fare_product_id | =fare_products.fare_product_id |
+| rule_priority | Facultatif | --- | --- |
 
 Exemple sortie attendue :
 
