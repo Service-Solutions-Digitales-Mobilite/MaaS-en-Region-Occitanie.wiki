@@ -303,14 +303,20 @@ Ces fichiers sont les suivants :
 * fare_leg_join_rules.txt (non utilisé par la Région)
 * fare_transfer_rules.txt (non utilisé par la Région)
 
+networks.txt
 | Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
+| network_id | Required | Id unique de réseau | Réseau liO entier : `FR-OCC:924:0100`. <br>Si besoin d'une sous-entité : `FR-OCC:924:0134` |
+| network_name | Optional | Nom du réseau pour fare leg rules |  Réseau liO : `liO Lignes régulières` <br>Si besoin d'une sous-entité : `liO Lignes régulières 34` |
 
 
 Exemple sortie attendue :
 
 ```
-fare_
+network_id,network_name
+FR-OCC:924:0100,liO Lignes régulières
+FR-OCC:924:0166,liO Occitanie 66
+FR-OCC:924:0134,liO Occitanie 34
 ```
 
 
