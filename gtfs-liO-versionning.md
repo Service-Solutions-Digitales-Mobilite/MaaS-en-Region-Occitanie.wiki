@@ -18,3 +18,4 @@
 01/01/2024 - 31/12/2024 | 1.2  |  Modifications mineures de la documentation
 26/08/2025 | 1.2  |  modif trip_short_name pour ajouter les tirets entre numéro iti et stop_time_departure_time et entre stop_time_departure_time et numéro d'incrément
 07/10/2025 | 1.2.1  |  Modifications mineures et modif méthode de génération de calendar.service_id
+08/10/2025 | 1.2.1 | Réécriture complète de la section 4.9 fare
