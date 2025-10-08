@@ -377,7 +377,7 @@ fare_products.txt
 | fare_product_name | Facultatif | Nom du produit tarifaire affiché | --- |
 | rider_category_id | Facultatif | = rider_categories.rider_category_id | = rider_categories.rider_category_id |
 | fare_media_id | Facultatif | = fare_media.fare_media_id | = fare_media.fare_media_id |
-| amount | Requit | Montant en device (prix) | --- |
+| amount | Requit | Montant en device (prix) | Valeur décimale |
 | currency | Requit | Devise | `EUR` |
 
 Exemple sortie attendue :
@@ -386,7 +386,12 @@ Exemple sortie attendue :
 fare_product_id,fare_product_name,amount,currency,fare_media_id,rider_category_id
 product:lio:TU,Ticket unitaire,2.00,EUR,media:lio:app:mticket,rider:lio:TP
 ```
-.txt
+fare_leg_rules.txt
+
+Fichier optionnel mais utilisé par la Région pour tenir compte des dernières disarités tarifaires et de l'exception du 34.
+La compréhension de ce fichier nécessite la lecture de la référence
+[référence sur gtfs.org](https://gtfs.org/documentation/schedule/reference/#fare_leg_rulestxt) 
+
 | Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
 | --- | --- | --- | --- |
