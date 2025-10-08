@@ -303,12 +303,11 @@ Ces fichiers sont les suivants :
 * fare_leg_join_rules.txt (non utilisé par la Région)
 * fare_transfer_rules.txt (non utilisé par la Région)
 
-networks.txt
+### networks.txt
 | Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
 | network_id | Required | Requit. Id unique de réseau | Réseau liO entier : `FR-OCC:924:0100`. <br>Si besoin d'une sous-entité : `FR-OCC:924:0134` |
 | network_name | Optional | Nom du réseau pour fare leg rules |  Réseau liO : `liO Lignes régulières` <br>Si besoin d'une sous-entité : `liO Lignes régulières 34` |
-
 
 Exemple sortie attendue :
 
@@ -319,7 +318,7 @@ FR-OCC:924:0166,liO Occitanie 66
 FR-OCC:924:0134,liO Occitanie 34
 ```
 
-route_networks.txt
+### route_networks.txt
 | Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
 | network_id | Requit.  | Identifies a network to which one or multiple route_ids belong. <br>A route_id can only be defined in one network_id. | `networks.network_id` |
@@ -333,7 +332,7 @@ FR-OCC:924:0100,101
 FR-OCC:924:0100,102
 FR-OCC:924:0100,103
 ```
-rider_categories.txt
+### rider_categories.txt
 | Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
 | rider_category_id | Requit. Id unique | Identifie une catégorie de passager | préfixe de catégorie : `rider:lio:` suivi d'une valeur. L'Id est donc de type : `rider:lio:xxx` |
@@ -352,7 +351,7 @@ rider:lio:J26,Jeunes jusqu'à 26 ans,0,https://www.lio-occitanie.fr/titres-et-ta
 rider:lio:TP,Tout public,1,https://www.lio-occitanie.fr/titres-et-tarifs/
 ```
 
-fare_media.txt
+### fare_media.txt
 | Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
 | fare_media_id | Requit | Id qui identifie un support tarifaire | Préfixe en `media:lio:` \| `type:` \| `nom court`. Exemple : `media:lio:csc:lio`  |
@@ -370,7 +369,7 @@ media:lio:csc:lio,Carte liO,2
 media:lio:csc:pastel,Carte Pastel,2
 media:lio:phy,Support papier,1
 ```
-fare_products.txt
+### fare_products.txt
 | Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
 | fare_product_id | Requit. Enregistrements multiples autorisés conditionnellement, voir gtfs.org | Id du produit tarifaire | Préfixe en `product:lio:` \| `nom court:` \| `rider court ou vide`. Exemple : `product:lio:ABOM:TP` |
@@ -386,9 +385,9 @@ Exemple sortie attendue :
 fare_product_id,fare_product_name,amount,currency,fare_media_id,rider_category_id
 product:lio:TU,Ticket unitaire,2.00,EUR,media:lio:app:mticket,rider:lio:TP
 ```
-fare_leg_rules.txt
+### fare_leg_rules.txt
 
-Fichier optionnel mais utilisé par la Région pour tenir compte des dernières disarités tarifaires et de l'exception du 34.
+Fichier optionnel mais utilisé par la Région pour tenir compte des dernières disparités tarifaires et de l'exception du 34.
 La compréhension de ce fichier nécessite la lecture de la référence
 [référence sur gtfs.org](https://gtfs.org/documentation/schedule/reference/#fare_leg_rulestxt)
  
