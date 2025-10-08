@@ -341,7 +341,7 @@ rider_categories.txt
 | is_default_fare_category | Requit | Défini une catégories par défaut (profil implicite) | `0` : pas par défaut<br> `1` : catégorie par défaut |
 | eligibility_url | Facultatif | URL qui détaille les conditions par catégories | `https://www.lio-occitanie.fr/titres-et-tarifs/` |
 
-valeurs pour liO au 08/10/2025 :
+Valeurs pour liO au 08/10/2025 :
 
 ```
 rider_category_id,rider_category_name,is_default_fare_category,eligibility_url
@@ -355,6 +355,24 @@ rider:lio:TP,Tout public,1,https://www.lio-occitanie.fr/titres-et-tarifs/
 fare_media.txt
 | Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
+| fare_media_id | Requit | Id qui identifie un support tarifaire | Préfixe en `media:lio:` \| `type:` \| `nom court`. Exemple : `media:lio:csc:lio`  |
+| fare_media_name | Facultatif | Nom du support tarifaire <br> Indispensable pour les types 2 et 4 | Nom commercial |
+| fare_media_type | Requit | Type de support tarifaire <br> Valeur numérique selon type : 0,1,2,3,4 | Selon type |
+
+Valeurs pour liO au 08/10/2025 :
+
+```
+fare_media_id,fare_media_name,fare_media_type
+media:lio:app:fairtiq,FairTiq,4
+media:lio:app:mticket,m-ticket,4
+media:lio:cemv,Paiement sans contact,3
+media:lio:csc:lio,Carte liO,2
+media:lio:csc:pastel,Carte Pastel,2
+media:lio:phy,Support papier,1
+```
+.txt
+| Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
+| --- | --- | --- | --- |
 | --- | --- | --- | --- |
 | --- | --- | --- | --- |
 | --- | --- | --- | --- |
@@ -364,6 +382,7 @@ Exemple sortie attendue :
 ```
 fare_
 ```
+
 ## 4.10 transfers.txt
 
 | Nom du champ   | Obligatoire/   Facultatif   | Description   | Valeur pour la Région Occitanie   |
