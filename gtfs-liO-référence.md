@@ -370,6 +370,22 @@ media:lio:csc:lio,Carte liO,2
 media:lio:csc:pastel,Carte Pastel,2
 media:lio:phy,Support papier,1
 ```
+fare_products.txt
+| Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
+| --- | --- | --- | --- |
+| fare_product_id | Requit. Enregistrements multiples autorisés conditionnellement, voir gtfs.org | Id du produit tarifaire | Préfixe en `product:lio:` \| `nom court:` \| `rider court ou vide`. Exemple : `product:lio:ABOM:TP` |
+| fare_product_name | Facultatif | Nom du produit tarifaire affiché | --- |
+| rider_category_id | Facultatif | = rider_categories.rider_category_id | = rider_categories.rider_category_id |
+| fare_media_id | Facultatif | = fare_media.fare_media_id | = fare_media.fare_media_id |
+| amount | Requit | Montant en device (prix) | --- |
+| currency | Requit | Devise | `EUR` |
+
+Exemple sortie attendue :
+
+```
+fare_product_id,fare_product_name,amount,currency,fare_media_id,rider_category_id
+product:lio:TU,Ticket unitaire,2.00,EUR,media:lio:app:mticket,rider:lio:TP
+```
 .txt
 | Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
