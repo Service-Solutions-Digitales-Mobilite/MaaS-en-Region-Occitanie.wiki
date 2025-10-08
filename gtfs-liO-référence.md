@@ -289,49 +289,42 @@ route_id,service_id,trip_id,trip_headsign,trip_short_name,direction_id,block_id,
 ou si plusieurs courses de cet itinéraire à la même heure de départ:
 4800121,5,xxxxxxxx,"LAJO - Le Malzieu - APPROCHE",,0,, 4800121-A01-06:40-1,0,0
 ```
-## 4.9 fare_attributes.txt
+## 4.9 fare_
+La gestion des tarifs et données associées en GTFS s'exprime dans une combinaison de fichiers dit "fares V2".
+Par conséquent fare_attributes.txt et fare_rules.txt sont obsolètes.
+
+Ces fichiers sont les suivants : 
+* networks.txt
+* route_networks.txt
+* rider_categories.txt
+* fare_media.txt
+* fare_products.txt
+* fare_leg_rules.txt
+* fare_leg_join_rules.txt (non utilisé par la Région)
+* fare_transfer_rules.txt (non utilisé par la Région)
 
 | Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
-| fare_id | Obligatoire | Identifie une classe tarifaire | Codifié en alphanumérique. <br/> type de titre_public-cible. <br/> Ex : TU_1_TP =  _Ticket Unitaire vendu à l'unité tout public_ <ul><ol>**Valeurs de type de titre :** <ul><li>TU : Ticket Unitaire</li><li>C10 : Carnet de 10 TU</li><li>PJ : Pass Journée</li><li>PH : Pass Hebdomadaire</li><li>ABOM : Abonnement mensuel</li><li>ABOA : Abonnement Annuel</li></ul> </ol><ol>**Valeurs de public-cible :** <ul><li>TP : Tout public</li><li>J : Jeunes</li><li>ADS : Ayant Droit Social</li><li>A définir</li><li></li></ul> </ol></ul> |
-| price | Obligatoire | Tarif du titre de transport dans la devise spécifiée dans le champ currency_type. | Nombre à décimal non négatif correspondant au montant du titreEn contexte Région le prix est exprimé en TTC |
-| currency_type | Obligatoire | Devise utilisée pour régler le titre de transport. | EUR |
-| payment_method | Obligatoire | Indique à quel moment le titre de transport doit être réglé.<br>/ Les options suivantes sont acceptées :<ul><li>0 : les usagers achètent le titre de transport lorsqu'ils montent à bord.</li><li>1 : les usagers doivent acheter le titre de transport avant de monter à bord.</li></ul> | <ul><li>0 : Pour les titre Unitaire</li><li>1 : Pour les autres titres</li></ul> |
-| transfers | Obligatoire | Spécifie le nombre de correspondances autorisées pour ce tarif. Contrairement aux autres champs obligatoires, ce champ spécifique peut rester vide. Les options suivantes sont acceptées :<ul><li>0 : aucune correspondance n'est autorisée pour ce tarif.</li><li>1 : une seule correspondance est autorisée.</li><li>2 : deux correspondances sont autorisées.</li><li>Champ vide : le nombre de correspondances autorisées est illimité.</li></ul> | Vide car illimité |
-| agency_id | Obligatoire | Identifie l'agence qui définit le tarif. Ce champ est obligatoire si le fichier agency.txt des ensembles de données comprend plusieurs agences. Autrement, il est facultatif._ | = agency.txt_agency_id |
-| transfer_duration | Facultatif | Durée, en secondes, avant l'expiration d'une correspondance. Si transfers=0, ce champ peut servir à indiquer la durée de validité d'un titre de transport. Il est également possible de laisser ce champ vide._ | Tu : 7200 Autres titres : vide |
+
 
 Exemple sortie attendue :
 
 ```
-fare_id,price,currency_type,payment_method,transfers,agency_id,transfer_duration
-165_C10,15,EUR,0,,165,7200
-130_ABOM,40,EUR,130,,1,
+fare_
 ```
 
-## 4.10 fare_rules.txt
 
 | Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
-| fare_id | Obligatoire | Identifie une classe tarifaire | = fare_attributes.fare_id |
-| route_id | Obligatoire | Identifie un itinéraire associé à la classe tarifaire. S'il existe plusieurs itinéraires présentant les mêmes attributs de tarif, créez un enregistrement dans le fichier fare_rules.txt pour chaque itinéraire. Par exemple, si la classe tarifaire "b" est valide sur les itinéraires "TSW" et "TSE", le fichier fare_rules.txt contiendra ces lignes pour la classe tarifaire : fare_id,route_id b,TSW__b,TSE_ | = routes.route_id |
-| origin_id | | Identifie une zone de provenance. Si une classe tarifaire comprend plusieurs zones de provenance, créez alors un enregistrement dans le fichier fare_rules.txt pour chaque champ origin_id.Si, par exemple, la classe tarifaire "b" est valide pour tous les trajets en provenance de la zone "2" ou "8", le fichier fare_rules.txt contiendra ces lignes pour la classe tarifaire : __fare_id,...,origin_id__ b,...,2__b,...,8_ | = stops.zone_id |
-| destination_id | | Identifie une zone de destination. Si une classe tarifaire comprend plusieurs zones de destination, créez alors un enregistrement dans le fichier fare_rules.txt pour chaque champ destination_id.Par exemple, vous pouvez utiliser un champ origin_id avec un champ destination_id pour préciser que la classe tarifaire "b" est valable pour les trajets entre les zones 3 et 4, et pour les trajets entre les zones 3 et 5. Dans ce cas, le fichier fare_rules.txt contiendra les enregistrements suivants pour la classe tarifaire : __fare_id,...,origin_id,destination_id__ b,...,3,4__b,...,3,5_ | = stops.zone_id |
-| contains_id | Facultatif | Identifie les zones que l'usager traverse pour une classe tarifaire donnée. Dans certains systèmes, la classe tarifaire est calculée selon cette information. Si, par exemple, la classe tarifaire "c" est associée à tous les trajets de l'itinéraire GRT qui traverse les zones 5, 6 et 7, le fichier fare_rules.txt contiendra ces lignes : __fare_id,route_id,...,contains_id__ c,GRT,...,5 __c,GRT,...,6__ c,GRT,...,7__Étant donné que toutes les zones contains_id doivent avoir une correspondance afin que le tarif soit appliqué, un itinéraire qui traverse les zones 5 et 6, sans passer par la zone 7, ne sera pas associé à la classe tarifaire "c". Pour en savoir plus, consultez la page https://code.google.com/p/googletransitdatafeed/wiki/FareExamples dans le wiki de projet GoogleTransitDataFeed._ | Vide |
+
 
 Exemple sortie attendue :
 
 ```
-fare_id,route_id,origin_id,destination_id
-Ticket 1 trajet »,906,,
-Ticket 1 trajet »,511,,
-abonnement 1 zone »,318,311,311
-abonnement 1 zone »,318,312,312
-abonnement 2 zones »,318,311,312
-abonnement 2 zones »,318,312,311
+fare_
 ```
 
-## 4.11 transfers.txt
+## 4.10 transfers.txt
 
 | Nom du champ   | Obligatoire/   Facultatif   | Description   | Valeur pour la Région Occitanie   |
 | --- | --- | --- | --- |
