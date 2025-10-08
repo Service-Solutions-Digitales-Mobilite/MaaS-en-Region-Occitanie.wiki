@@ -394,14 +394,21 @@ La compréhension de ce fichier nécessite la lecture de la référence
 
 | Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
-| --- | --- | --- | --- |
-| --- | --- | --- | --- |
-| --- | --- | --- | --- |
+| leg_group_id | --- | --- | --- |
+| network_id | --- | --- | --- |
+| from_area_id | --- | --- | --- |
+| to_area_id | --- | --- | --- |
+| from_timeframe_group_id | --- | --- | --- |
+| to_timeframe_group_id | --- | --- | --- |
+| fare_product_id | --- | --- | --- |
+| rule_priority | --- | --- | --- |
 
 Exemple sortie attendue :
 
 ```
-fare_
+leg_group_id,network_id,from_area_id,to_area_id,from_timeframe_group_id,to_timeframe_group_id,fare_product_id,rule_priority
+leg:lio:lr,FR-OCC:924:0100,,,,,product:lio:ABOA:J,2
+leg:lio:lr,FR-OCC:924:0100,,,,,product:lio:TU,2
 ```
 
 ## 4.10 transfers.txt
