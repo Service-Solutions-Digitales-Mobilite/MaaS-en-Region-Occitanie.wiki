@@ -304,9 +304,9 @@ Ces fichiers sont les suivants :
 * fare_transfer_rules.txt (non utilisé par la Région)
 
 networks.txt
-| Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
+| Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
-| network_id | Required | Id unique de réseau | Réseau liO entier : `FR-OCC:924:0100`. <br>Si besoin d'une sous-entité : `FR-OCC:924:0134` |
+| network_id | Required | Requit. Id unique de réseau | Réseau liO entier : `FR-OCC:924:0100`. <br>Si besoin d'une sous-entité : `FR-OCC:924:0134` |
 | network_name | Optional | Nom du réseau pour fare leg rules |  Réseau liO : `liO Lignes régulières` <br>Si besoin d'une sous-entité : `liO Lignes régulières 34` |
 
 
@@ -319,17 +319,31 @@ FR-OCC:924:0166,liO Occitanie 66
 FR-OCC:924:0134,liO Occitanie 34
 ```
 
-
-| Nom du champ | Obligatoire/ Facultatif | Description | Valeur pour la Région Occitanie |
+route_networks.txt
+| Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
+| network_id | Requit.  | Identifies a network to which one or multiple route_ids belong. <br>A route_id can only be defined in one network_id. | `networks.network_id` |
+| route_id | Requit. | Identifie une Ligne | `routes.route_id` |
 
+Exemple sortie attendue :
+
+```
+network_id,route_id
+FR-OCC:924:0100,101
+FR-OCC:924:0100,102
+FR-OCC:924:0100,103
+```
+rider_categories.txt
+| Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
+| --- | --- | --- | --- |
+| --- | --- | --- | --- |
+| --- | --- | --- | --- |
 
 Exemple sortie attendue :
 
 ```
 fare_
 ```
-
 ## 4.10 transfers.txt
 
 | Nom du champ   | Obligatoire/   Facultatif   | Description   | Valeur pour la Région Occitanie   |
