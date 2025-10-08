@@ -390,8 +390,9 @@ fare_leg_rules.txt
 
 Fichier optionnel mais utilisé par la Région pour tenir compte des dernières disarités tarifaires et de l'exception du 34.
 La compréhension de ce fichier nécessite la lecture de la référence
-[référence sur gtfs.org](https://gtfs.org/documentation/schedule/reference/#fare_leg_rulestxt) 
-La notion de "leg" se traduit par "segment" de réseau ou "tronçon", mais peut faire référence à une ligne ou un réseau dans sa totalité.
+[référence sur gtfs.org](https://gtfs.org/documentation/schedule/reference/#fare_leg_rulestxt)
+ 
+La notion de "leg" se traduit par "segment" de réseau, "tronçon" ou "branche", mais peut faire référence à une ligne ou un réseau dans sa totalité.
 
 | Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
