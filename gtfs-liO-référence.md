@@ -395,14 +395,14 @@ La notion de "leg" se traduit par "segment" de réseau ou "tronçon", mais peut 
 
 | Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
-| leg_group_id | Facultatif | Identifie un groupe d'entrée dans ce fichier | Valeur unique : `leg:lio:lr` sauf exception provioire pour le 66 et exception perenne pour le 34 |
+| leg_group_id | Facultatif | Identifie un groupe d'entrée dans ce fichier | Valeur unique : `leg:lio:lr` sauf exception provisoire pour le 66 et exception pérenne pour le 34 |
 | network_id | Facultatif | = routes.network_id or networks.network_id | = networks.network_id |
 | from_area_id | Facultatif | = areas.area_id | non utilisé |
 | to_area_id | Facultatif | = areas.area_id | non utilisé |
 | from_timeframe_group_id | Facultatif | = timeframes.timeframe_group_id | non utilisé |
 | to_timeframe_group_id | Facultatif | = timeframes.timeframe_group_id| non utilisé |
 | fare_product_id | Requit | Produit tarifaire nécessaire pour voyager sur le segment <br> = fare_products.fare_product_id | =fare_products.fare_product_id |
-| rule_priority | Facultatif | --- | --- |
+| rule_priority | Facultatif | Définit l’ordre de priorité dans lequel les règles d’appariement sont appliquées aux branches, permettant à certaines règles de prendre le pas sur d’autres. <br> Lorsque plusieurs entrées dans fare_leg_rules.txt correspondent, la règle ou l’ensemble de règles avec la valeur la plus élevée pour rule_priority sera sélectionné(e). | 1 ou 2 selon le besoin. 1 utilisé uniquement pour la priorité aux produits tarifaires en cours d'alignement dans le sous réeau 66 |
 
 Exemple sortie attendue :
 
@@ -410,6 +410,7 @@ Exemple sortie attendue :
 leg_group_id,network_id,from_area_id,to_area_id,from_timeframe_group_id,to_timeframe_group_id,fare_product_id,rule_priority
 leg:lio:lr,FR-OCC:924:0100,,,,,product:lio:ABOA:J,2
 leg:lio:lr,FR-OCC:924:0100,,,,,product:lio:TU,2
+leg:lio:lr:66,FR-OCC:924:0166,,,,,product:lio66:ABOM:TP,1
 ```
 
 ## 4.10 transfers.txt
