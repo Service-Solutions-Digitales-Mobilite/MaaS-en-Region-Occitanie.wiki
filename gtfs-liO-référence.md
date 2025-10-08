@@ -336,6 +336,26 @@ FR-OCC:924:0100,103
 rider_categories.txt
 | Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
 | --- | --- | --- | --- |
+| rider_category_id | Requit. Id unique | Identifie une catégorie de passager | préfixe de catégorie : `rider:lio:` suivi d'une valeur. L'Id est donc de type : `rider:lio:xxx` |
+| rider_category_name | Requit | Nom de la catégorie telle qu'affichée | Explications textuelle libre |
+| is_default_fare_category | Requit | Défini une catégories par défaut (profil implicite) | `0` : pas par défaut<br> `1` : catégorie par défaut |
+| eligibility_url | Facultatif | URL qui détaille les conditions par catégories | `https://www.lio-occitanie.fr/titres-et-tarifs/` |
+
+valeurs pour liO au 08/10/2025 :
+
+```
+rider_category_id,rider_category_name,is_default_fare_category,eligibility_url
+rider:lio:F0,Formule 12-26 ans,0,https://www.lio-occitanie.fr/titres-et-tarifs/
+rider:lio:Ff,Formule 27-59 ans,0,https://www.lio-occitanie.fr/titres-et-tarifs/
+rider:lio:Fm,Formule 60 ans et plus,0,https://www.lio-occitanie.fr/titres-et-tarifs/
+rider:lio:J26,Jeunes jusqu'à 26 ans,0,https://www.lio-occitanie.fr/titres-et-tarifs/
+rider:lio:TP,Tout public,1,https://www.lio-occitanie.fr/titres-et-tarifs/
+```
+
+fare_media.txt
+| Nom du champ | Obligatoire/ Facultatif - Type | Description | Valeur pour la Région Occitanie |
+| --- | --- | --- | --- |
+| --- | --- | --- | --- |
 | --- | --- | --- | --- |
 | --- | --- | --- | --- |
 
