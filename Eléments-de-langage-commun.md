@@ -343,17 +343,9 @@ Occitanie,Conseil Régionnal d'Occitanie,FR-OCC:924:0000,FR-OCC:924:0000:000
 84 - Vaucluse,CA Grand Avignon,FR-PAC:013:CAGA,FR-PAC:013:CAGA:000
 ```
 
-# 4. Fare_attributes
+# 4. Produits (Fare)
 
-## 4.1 fare_id
-
-IL est possible de considérer le fare_id comme un identifiant unique brut, sans informations particulières porté par ce champ de donnée.
-
-En contexte régional et en attendant (et pour faciliter) la généralisation de NETEX, du Compte Mobilité Standardisé (CMS) et d'autres éléments de standardisation/normalisation on utilisera une Id enrichie afin de faciliter l'interopérabilité des titres.
-
-A noter que le projet de normalisation CMS ne porte pas (ou pas encore ?) de notions de statut client.
-
-Ci-dessous les principes candidats : 
+Ci-dessous les réflexions pour des principes candidats : 
 
 Objet | Valeurs autorisées | Signification | Remarque | référence Netex
 -- | -- | -- | -- | --
