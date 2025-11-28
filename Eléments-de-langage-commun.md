@@ -76,9 +76,18 @@ Limites de la norme NF P 99-502 :
 
 Les tableaux suivants portent une proposition de codage des AOMU. 
 Même logique que pour les Régions, mais on ajoute un codage alphabétique sur 4 lettres en fin de valeur.
-Les 4 lettres permettent de coder toutes les combinaisons sans risque de collision. Ces abréviations codées ainsi ne sont pas nécessairement les abréviations habituelles des AOMU.
+
+Les 4 lettres permettent de coder toutes les combinaisons sans risque de collision. 
+
+Ces abréviations codées ainsi ne sont pas nécessairement les abréviations habituelles des AOMU.
 
 Dans tous les cas il s'agit de valeurs informatiques qui ne sont jamais exposées au public.
+
+On ajoute la valeur de zone_id aux agency_id afin ensuite de pouvoir rattacher les arrêts (stop_id) aux territoires géographiques des AO.
+
+La zone_id est forgé ainsi : agency_id:nnn , avec ``nnn`` = numéro de zone. S'il n'y a pas de zone, la valeur par défaut est ``000``
+
+Voir plus bas les avantages de cette méthode.
 
 ### 1.2.1 AOMU en Région Occitanie ou immédiatement voisines
 
@@ -281,56 +290,7 @@ Cependant, le réseau liO étant unifié, il semble plus rationnel d'utiliser le
 
 ![Schéma du zonage](https://github.com/Service-Solutions-Digitales-Mobilite/MaaS-en-Region-Occitanie/assets/129402905/60386d16-6fc4-4607-a308-918adbfccaec)
 
-## 3. table agency_id | zone_id finale
 
-Cette table serait donc la suivante pour l'ensemble des AO : 
-
-```CSV
-Secteurs,AO,agency_id,zone_id
-Occitanie,Conseil Régionnal d'Occitanie,FR-OCC:924:0000,FR-OCC:924:0000:000
-09 - Ariège,CA Pays Foix-Varilhes,FR-OCC:449:CPFV,FR-OCC:449:CPFV:000
-09 - Ariège,Ville de Pamiers,FR-OCC::CPAM,FR-OCC::CPAM:000 
-11 - Aude,CA Carcassonne Agglo,FR-OCC:113:CCAA,FR-OCC:113:CCAA:000
-11 - Aude,CA Le Grand Narbonne,FR-OCC:121:GDNA,FR-OCC:121:GDNA:000
-12 - Aveyron,CA Rodez Agglomération,FR-OCC:130:ROAG,FR-OCC:130:ROAG:000
-12 - Aveyron,CC Decazeville Communauté,FR-OCC:355:DECO,FR-OCC:355:DECO:000
-12 - Aveyron,CC de Millau Grands Causses,FR-OCC:215:CMGC,FR-OCC:215:CMGC:000
-12 - Bouches du Rhône, CA Arles-Crau-Camargue-Montagnette,FR-PAC:236:ACCM,FR-PAC:236:ACCM:000
-15 - Cantal,CA du Bassin d'Aurillac,FR-ARA:137:CABA,FR-ARA:137:CABA:000
-30 - Gard,CA de Nîmes Métropole,FR-OCC:070:NIMM,FR-OCC:070:NIMM:000
-30 - Gard,SM transports publics du bassin d'Alès,FR-OCC:111:SMTA,FR-OCC:111:SMTA:001
-30 - Gard,SM transports publics du bassin d'Alès,FR-OCC:111:SMTA,FR-OCC:111:SMTA:002
-30 - Gard,SM transports publics du bassin d'Alès,FR-OCC:111:SMTA,FR-OCC:111:SMTA:003
-30 - Gard,Communauté d'Agglomération du Gard Rhodanien,FR-OCC:424:CAGR,FR-OCC:424:CAGR:000
-31 - Haute-Garonne,SM des transports en commun de l'agglomération toulousaine,FR-OCC:095:STLS,FR-OCC:095:STLS:001
-31 - Haute-Garonne,SM des transports en commun de l'agglomération toulousaine,FR-OCC:095:STLS,FR-OCC:095:STLS:002
-31 - Haute-Garonne,CC Cœur et Côteaux du Comminges,FR-OCC::CCCC,FR-OCC::CCCC:000
-31 - Haute-Garonne,Ville de Léguevin,FR-OCC::CLEG,FR-OCC::CLEG:000
-32 - Gers,CA Grand Auch Coeur de Gascogne,FR-OCC:112:GACG,FR-OCC:112:GACG:000
-34 - Hérault,Montpellier Méditerranée Métropole,FR-OCC:064:MMME,FR-OCC:064:MMME:000
-34 - Hérault,CA de Béziers-Méditerranée,FR-OCC:019:BEME,FR-OCC:019:BEME:000
-34 - Hérault,CA Sète Agglopôle Méditerranée,FR-OCC:090:CSAM,FR-OCC:090:CSAM:000
-34 - Hérault,CA du Pays de l'Or,FR-OCC:408:PAOR,FR-OCC:408:PAOR:000
-34 - Hérault,CA Hérault-Méditerranée,FR-OCC:267:HEME,FR-OCC:267:HEME:000
-34 - Hérault,CC du Pays de Lunel,FR-OCC::PLUN,FR-OCC::PLUN:000
-40 - Landes,CA Mont de Marsan Agglomération,FR-NAC:129:MDMA,FR-NAC:129:MDMA:000
-43 - Haute-Loire,CA du Puy-en-Velay,FR-ARA:148:CAPV,FR-ARA:148:CAPV:000
-46 - Lot,Commune de Figeac,FR-OCC:283:CFIG,FR-OCC:283:CFIG:000
-46 - Lot,CA du Grand Cahors,FR-OCC:132:GDCA,FR-OCC:132:GDCA:000
-46 - Lot,SM du grand site de Rocamadour,FR-OCC::SGSR,FR-OCC::SGSR:000
-47 - Lot et Garonne,CA Agglomération d'Agen,FR-NAC:301:CAAG,FR-NAC:301:CAAG:000
-48 - Lozère,Commune de Mende,FR-OCC:282:CMEN,FR-OCC:282:CMEN:000
-64 - Pyrénées Atlantiques,SM Pau Béarn Pyrénées mobilités,FR-NAC:073:PBPM,FR-NAC:073:PBPM:000
-65 - Haute-Pyrénées,CA Tarbes Lourdes Pyrénées,FR-OCC:092:CTLP,FR-OCC:092:CTLP:000
-66 - Pyrénées-Orientales,CU Perpignan Méditerranée Métropole,FR-OCC:075:CPMM,FR-OCC:075:CPMM:000
-66 - Pyrénées-Orientales,Ville d’Argelès sur Mer,FR-OCC:407:ARSM,FR-OCC:407:ARSM:000
-66 - Pyrénées-Orientales,Ville de Sorède,FR-OCC:438:CSOR,FR-OCC:438:CSOR:000
-81 - Tarn,CA de l'Albigeois (C2A),FR-OCC:004:CC2A,FR-OCC:004:CC2A:000
-81 - Tarn,CA de Castres Mazamet,FR-OCC:126:CAMA,FR-OCC:126:CAMA:000
-81 - Tarn,CA Gaillac-Graulhet,FR-OCC:410:CAGG,FR-OCC:410:CAGG:000
-82 - Tarn-et-Garonne,CA Grand Montauban,FR-OCC:128:GDMO,FR-OCC:128:GDMO:000
-84 - Vaucluse,CA Grand Avignon,FR-PAC:013:CAGA,FR-PAC:013:CAGA:000
-```
 
 # 4. Produits (Fare)
 
