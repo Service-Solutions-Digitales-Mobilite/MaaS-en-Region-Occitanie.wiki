@@ -25,13 +25,11 @@ A des fins de rétro-compatibilité éventuelle on injecte dans l'agency_id les 
 Certaines AO n'ont pas de code NAO (Pamiers, CC Cœur et Côteaux du Comminges, Léguevin, Lunel, SM du grand site de Rocamadour, etc.).
 Le code NAO ``999`` signifie France entière, le code ``000`` est attribué.
  
-Dans l'attente de l'attribution hypothétique des codes NAO manquants, la valeur NAO ne peut pas être laissée vide.
+Dans l'attente de l'attribution hypothétique des codes NAO manquants, la valeur NAO sera laissée vide.
 
-Par conséquent, on considèrera, très arbitrairement, les AOMU sans code NAO comme des valeurs sous-jacentes [sj] du code NAO régional.
+Ainsi pour le micro réseau Isatis de Lavaur (81), le code agency_id sera : FR-OCC::CLAV. Voir plus bas pour les explications détaillées. 
 
-Ainsi pour le micro réseau Isatis de Lavaur (81), le code agency_id sera : FR-OCC:924:sj:0001. Voir plus bas pour les explications détaillées. 
-
-Hormis cela il serait souhaitable de coder les AO sur une chaine de caractère de longueur constante de 4 caractères.
+On code les AO sur une chaine de caractère de longueur constante de 4 caractères.
 
 La valeur ``agency_id`` n'est jamais exposée au public.
 
@@ -82,66 +80,57 @@ Les 4 lettres permettent de coder toutes les combinaisons sans risque de collisi
 
 Dans tous les cas il s'agit de valeurs informatiques qui ne sont jamais exposées au public.
 
-### 1.2.1 AOMU en Région Occitanie
+### 1.2.1 AOMU en Région Occitanie ou immédiatement voisines
 
-Ces AOMU disposent déjà d'un code NAO et publient un gtfs 
+#Secteurs | #AO | agency_name | agency_id | zone_id
+-- | -- | -- | -- | --
+00 - Région | Région Occitanie | liO. | FR-OCC:924:0000 | FR-OCC:924:0000:000
+09 - Ariège | Ville de Pamiers | Navette Pamiers | FR-OCC::CPAM | FR-OCC::CPAM:000
+09 - Ariège | CA Pays Foix-Varilhes | L'Agglo-bus | FR-OCC:449:CPFV | FR-OCC:449:CPFV:000
+11 - Aude | CA Carcassonne Agglo | RTCA | FR-OCC:113:CCAA | FR-OCC:113:CCAA:000
+11 - Aude | CA Le Grand Narbonne | Citibus | FR-OCC:121:GDNA | FR-OCC:121:GDNA:000
+12 - Aveyron | Espalion | NAVOLT | FR-OCC::CESP | FR-OCC::CESP:000
+12 - Aveyron | Villefranche de Rouergue | Bastibus | FR-OCC::CVDR | FR-OCC::CVDR:000
+12 - Aveyron | CA Rodez Agglomération | Agglobus | FR-OCC:130:ROAG | FR-OCC:130:ROAG:000
+12 - Aveyron | CC de Millau Grands Causses | MIO | FR-OCC:215:CMGC | FR-OCC:215:CMGC:000
+12 - Aveyron | CC Decazeville Communauté | TUB | FR-OCC:355:DECO | FR-OCC:355:DECO:000
+13 - Bouches du Rhône | CA Arles-Crau-Camargue-Montagnette | Envia | FR-PAC:236:ACCM | FR-PAC:236:ACCM:000
+15 - Cantal | CA du Bassin d'Aurillac | Trans'cab | FR-ARA:137:CABA | FR-ARA:137:CABA:000
+30 - Gard | CA de Nîmes Métropole | TANGO | FR-OCC:070:NIMM | FR-OCC:070:NIMM:000
+30 - Gard | SM transports publics du bassin d'Alès | Ales'Y | FR-OCC:111:SMTA | FR-OCC:111:SMTA:001
+30 - Gard | SM transports publics du bassin d'Alès | Ales'Y | FR-OCC:111:SMTA | FR-OCC:111:SMTA:002
+30 - Gard | Communauté d'Agglomération du Gard Rhodanien | UGGO | FR-OCC:424:CAGR | FR-OCC:424:CAGR:000
+31 - Haute-Garonne | CC Cœur et Côteaux du Comminges | Movibus | FR-OCC::CCCC | FR-OCC::CCCC:000
+31 - Haute-Garonne | SM des transports en commun de l'agglomération toulousaine | TISSEO | FR-OCC:095:STLS | FR-OCC:095:STLS:000
+32 - Gers | CA Grand Auch Coeur de Gascogne | Alliance | FR-OCC:112:GACG | FR-OCC:112:GACG:000
+34 - Hérault | CC du Pays de Lunel | Lunel Agglo | FR-OCC::PLUN | FR-OCC::PLUN:000
+34 - Hérault | CA de Béziers-Méditerranée | beeMob | FR-OCC:019:BEME | FR-OCC:019:BEME:000
+34 - Hérault | Montpellier Méditerranée Métropole | TAM | FR-OCC:064:MMME | FR-OCC:064:MMME:000
+34 - Hérault | CA Sète Agglopôle Méditerranée | SAM | FR-OCC:090:CSAM | FR-OCC:090:CSAM:000
+34 - Hérault | CA Hérault-Méditerranée | CapBus | FR-OCC:267:HEME | FR-OCC:267:HEME:000
+34 - Hérault | CA du Pays de l'Or | Transp'Or | FR-OCC:408:PAOR | FR-OCC:408:PAOR:000
+40 - Landes | CA Mont de Marsan Agglomération | Tma | FR-NAC:129:MDMA | FR-NAC:129:MDMA:000
+43 - Haute-Loire | CA du Puy-en-Velay | TUDIP | FR-ARA:148:CAPV | FR-ARA:148:CAPV:000
+46 - Lot | SM du grand site de Rocamadour |   | FR-OCC::SGSR | FR-OCC::SGSR:000
+46 - Lot | CA du Grand Cahors | Evidence | FR-OCC:132:GDCA | FR-OCC:132:GDCA:000
+46 - Lot | Commune de Figeac | Le Bus Figeac | FR-OCC:283:CFIG | FR-OCC:283:CFIG:000
+47 - Lot et Garonne | CA Agglomération d'Agen | Tempobus | FR-NAC:301:CAAG | FR-NAC:301:CAAG:000
+48 - Lozère | CC Gévaudan |   | FR-OCC::CGEV | FR-OCC::CGEV:000
+48 - Lozère | Commune de Mende | TUM | FR-OCC:282:CMEN | FR-OCC:282:CMEN:000
+64 - Pyrénées Atlantiques | SM Pau Béarn Pyrénées mobilités | Idelis | FR-NAC:073:PBPM | FR-NAC:073:PBPM:000
+65 - Haute-Pyrénées | CA Tarbes Lourdes Pyrénées | TLP Mobilités | FR-OCC:092:CTLP | FR-OCC:092:CTLP:000
+66 - Pyrénées-Orientales | CU Perpignan Méditerranée Métropole | Sankéo | FR-OCC:075:CPMM | FR-OCC:075:CPMM:000
+66 - Pyrénées-Orientales | Ville d’Argelès sur Mer | Aqui | FR-OCC:407:ARSM | FR-OCC:407:ARSM:000
+66 - Pyrénées-Orientales | Ville de Sorède | Sorède | FR-OCC:438:CSOR | FR-OCC:438:CSOR:000
+81 - Tarn | Lavaur | Isatis | FR-OCC::CLAV | FR-OCC::CLAV:000
+81 - Tarn | CA de l'Albigeois | libéA | FR-OCC:004:CC2A | FR-OCC:004:CC2A:000
+81 - Tarn | CA de Castres Mazamet | Libellus | FR-OCC:126:CAMA | FR-OCC:126:CAMA:000
+81 - Tarn | CA Gaillac-Graulhet | Lislenbus | FR-OCC:410:CAGG | FR-OCC:410:CAGG:000
+82 - Tarn-et-Garonne | CA Grand Montauban | TM | FR-OCC:128:GDMO | FR-OCC:128:GDMO:000
+84 - Vaucluse | CA Grand Avignon | Orizo | FR-PAC:013:CAGA | FR-PAC:013:CAGA:000
 
-Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id (valeur technique) | proposition agency_name (valeur publique)
----- | -- | -- | -- | -- | --
-09 - Ariège | CA Pays Foix-Varilhes | "FOIX URBAIN" | "Foix Urbain" | FR-OCC:449:CPFV | L'Agglo-bus
-11 - Aude | CA Carcassonne Agglo | 1 | RTCA | FR-OCC:113:CCAA | RTCA
-11 - Aude | CA Le Grand Narbonne | TAN | Keolis NArbonne | FR-OCC:121:GDNA | Citibus
-12 - Aveyron | CC Millau Grands Causses | _ | _ | FR-OCC:215:CMGC | MIO
-12 - Aveyron | CA Rodez Agglomération | 1 | SATAR | FR-OCC:130:ROAG | Agglobus
-12 - Aveyron | CC Decazeville Communauté | TUB | "Transports Urbains du Bassin" | FR-OCC:355:DECO | TUB
-30 - Gard | CA de Nîmes Métropole | non fourni | TANGO | FR-OCC:070:NIMM | TANGO
-30 - Gard | SM transports publics du bassin d'Alès | non fourni | ville d'Alès | FR-OCC:111:SMTA | Ales'Y
-30 - Gard | CA du Gard Rhodanien | non fourni | non fourni | FR-OCC:424:CAGR | UGGO
-31 - Haute-Garonne | SM des transports en commun de l'agglomération toulousaine | network:1 | Tisséo | FR-OCC:095:STLS | Tisséo
-32 - Gers | CA Grand Auch Coeur de Gascogne | non fourni | Alliance | FR-OCC:112:GACG | Alliance
-34 - Hérault | Montpellier Méditerranée Métropole | 1 | "TAM" | FR-OCC:064:MMME | TAM
-34 - Hérault | CA de Béziers-Méditerranée | 1 | beeMob | FR-OCC:019:BEME | beeMob
-34 - Hérault | CA Sète Agglopôle Méditerranée | 01 | Keolis Bassin de Thau | FR-OCC:090:CSAM | SAM
-34 - Hérault | CA du Pays de l'Or | TRANSPOR | Transp'Or | FR-OCC:408:PAOR | Transp'Or
-34 - Hérault | CA Hérault-Méditerranée | non fourni | Carpostal Agde | FR-OCC:267:HEME | CapBus
-46 - Lot | Commune de Figeac | non fourni | Cars Delbos | FR-OCC:283:CFIG | Le bus Figeac
-46 - Lot | CA du Grand Cahors | 10189408 | Évidence Grand Cahors | FR-OCC:132:GDCA | Evidence
-48 - Lozère | Commune de Mende | non fourni | TUM | FR-OCC:282:CMEN | TUM
-65 - Hautes-Pyrénées | CA Tarbes-Lourdes-Pyrénées |  |  | FR-OCC:092:CTLP | TLP Mobilités 
-66 - Pyrénées-Orientales | CU Perpignan Méditerranée Métropole | 1 | Sankéo | FR-OCC:075:CPMM | Sankéo
-81 - Tarn | CA de l'Albigeois (C2A) | 1 | Grand Albigeois | FR-OCC:004:CC2A | libéA
-81 - Tarn | CA de Castres Mazamet | non fourni | Transports publics Libellus | FR-OCC:126:CAMA | Libellus
-81 - Tarn | CA de l'Albigeois (C2A) | 5 | Grand Albigeois_Navettes | FR-OCC:004:CC2A | libéA
-81 - Tarn | CA de l'Albigeois (C2A) | 4 | Grand Albigeois_Périurbain | FR-OCC:004:CC2A | libéA
-81- Tarn | CA Gaillac-Graulhet | _ | _ | FR-OCC:410:CAGG |  Lislenbus La navette Le passe pont
-82 - Tarn-et-Garonne | CA Grand Montauban | non fourni | SEMTM | FR-OCC:128:GDMO | TM
 
-### **Les réseaux ci-dessous ne disposent pas d'un code NAO et sont donc codés comme sous-jacents à la Région `OCC`.**
-
-Secteurs | AOMU | proposition agency_id (valeur technique) | proposition agency_name (valeur publique)
----- | -- | -- | --
-09 - Ariège |  Pamiers  | FR-OCC:924:sj:002 | Pamiers |
-31 - Haute-Garonne | CC Cœur et Côteaux du Comminges | FR-OCC:924:sj:003 | Movibus
-31 - Haute-Garonne | Léguevin | FR-OCC:924:sj:004 | LEGOBUS |
-34 - Hérault | CA Lunel Agglo | FR-OCC:924:sj:005 | Lunel Agglo |
-46 - Lot | SM du grand site de Rocamadour | FR-OCC:924:sj:006 | ? |
-81 - Tarn | Lavaur | FR-OCC:924:sj:001 | Isatis |
-
-### 1.2.2 AOMU hors Région Occitanie
-
-Il s'agit des AO dont une partie du territoire est sur l'Occitanie, ou strictement limitrophe.
-
-Secteurs | AOMU | actuels agency_id | actuel agency_name | proposition agency_id | proposition agency_name | Spécificité
--- | -- | -- | -- | -- | -- | --
-84 - Vaucluse | CA du Grand Avignon | 1 | CAA | FR-PAC:013:CAGA | Orizo | partie du territoire en Occitanie
-13 - Bouches du Rhône | CA Arles-Crau-Camargue-Montagnette | 1 | ENVIA | FR-PAC:236:ACCM | Envia | terminus de LR liO
-64 - Pyrénées Atlantiques | SM Pau Béarn Pyrénées mobilités | IDE_PlEsp1 | IDELIS (Pau) | FR-NAC:073:PBPM | Idelis | terminus de LR liO
-40 - Landes  | CA Mont de Marsan Agglomération | nd | TMA | FR-NAC:129:MDMA | -- | terminus de LR liO
-47 - Lot et Garonne | CA Agglomération d'Agen | Urbain | Urbain | FR-NAC:301:CAAG | Tempobus | terminus de LR liO
-15 - Cantal | CA du Bassin d'Aurillac | AURILLAC:Operator:1 | STABUS | FR-ARA:137:CABA | -- | terminus de LR liO. gtfs dans le dataset ARA
-43 - Haute-Loire | CA du Puy-en-Velay | PUY_EN_VELAY:Operator:1 | RTCA URBAIN MOBILITE EN VELAY | FR-ARA:148:CAPV | -- | terminus de LR liO. gtfs dans le dataset ARA
-
-## 1.3 Réseau liO (Région Occitanie)
+## 1.2.2 Réseau liO (Région Occitanie)
 
 Actuellement (08/2023) la Région Occitanie ne code pas ses agency_id selon la future norme commune.
 
